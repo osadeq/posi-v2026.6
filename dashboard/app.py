@@ -364,76 +364,296 @@ def importer():
 
 @app.route('/generer-pdf/<programme_id>')
 def generer_pdf(programme_id):
-    """Génère un PDF du programme"""
+    """Génère un PDF du programme avec compétences par domaine"""
     data = load_data()
     programme = next((p for p in data.get('programmes_generes', []) if p.get('id') == programme_id), None)
-    
+
     if not programme:
         return "Programme non trouvé", 404
-    
+
+    # Style minimaliste - papier de riz
     html = f"""<!DOCTYPE html>
 <html>
 <head>
     <meta charset="UTF-8">
-    <title>Programme de formation - {programme.get('candidat', {}).get('nom', '')}</title>
+    <title>Programme - {programme.get('candidat', {}).get('nom', '')}</title>
     <style>
-        body {{ font-family: Arial, sans-serif; padding: 40px; }}
-        h1 {{ color: #2563EB; }}
-        table {{ width: 100%; border-collapse: collapse; margin-top: 20px; }}
-        th, td {{ border: 1px solid #ddd; padding: 12px; text-align: left; }}
-        th {{ background: #2563EB; color: white; }}
-        .badge {{ padding: 4px 8px; border-radius: 4px; font-size: 12px; }}
+        * {{ margin: 0; padding: 0; }}
+        body {{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 50px 40px;
+            background: #FAFAF8;
+            color: #333;
+            line-height: 1.6;
+        }}
+        .header {{
+            border-bottom: 1px solid #DDD;
+            padding-bottom: 30px;
+            margin-bottom: 40px;
+        }}
+        h1 {{
+            font-size: 28px;
+            font-weight: 700;
+            color: #1F2937;
+            margin-bottom: 15px;
+        }}
+        .meta {{
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            font-size: 14px;
+            color: #666;
+        }}
+        .meta-item {{
+            display: flex;
+            flex-direction: column;
+        }}
+        .meta-label {{
+            font-weight: 600;
+            color: #111;
+            margin-bottom: 3px;
+        }}
+
+        h2 {{
+            font-size: 18px;
+            font-weight: 600;
+            color: #1F2937;
+            margin-top: 50px;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #2563EB;
+            display: inline-block;
+        }}
+
+        .section {{
+            margin-bottom: 50px;
+        }}
+
+        .domaine-section {{
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            margin-top: 20px;
+        }}
+
+        .domaine-card {{
+            padding: 20px;
+            background: white;
+            border-left: 4px solid #2563EB;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+        }}
+
+        .domaine-title {{
+            font-weight: 700;
+            color: #2563EB;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 12px;
+        }}
+
+        .competence-list {{
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }}
+
+        .competence-list li {{
+            font-size: 13px;
+            color: #444;
+            margin-bottom: 8px;
+            padding-left: 12px;
+            position: relative;
+        }}
+
+        .competence-list li:before {{
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: #2563EB;
+            font-weight: bold;
+        }}
+
+        table {{
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }}
+
+        th {{
+            background: #F3F4F6;
+            border: 1px solid #E5E7EB;
+            padding: 12px;
+            text-align: left;
+            font-weight: 600;
+            font-size: 13px;
+            color: #374151;
+            text-transform: uppercase;
+        }}
+
+        td {{
+            border: 1px solid #E5E7EB;
+            padding: 12px;
+            font-size: 13px;
+            color: #555;
+        }}
+
+        tr:nth-child(even) {{
+            background: #F9FAFB;
+        }}
+
+        .badge {{
+            display: inline-block;
+            padding: 4px 8px;
+            border-radius: 3px;
+            font-size: 11px;
+            font-weight: 600;
+        }}
+
         .fort {{ background: #FEE2E2; color: #991B1B; }}
         .moyen {{ background: #FEF3C7; color: #92400E; }}
         .faible {{ background: #D1FAE5; color: #065F46; }}
+
+        .resume {{
+            background: #F8FAFC;
+            padding: 20px;
+            border-radius: 4px;
+            margin-top: 20px;
+            display: flex;
+            gap: 40px;
+            font-size: 14px;
+        }}
+
+        .resume-item {{
+            display: flex;
+            flex-direction: column;
+        }}
+
+        .resume-value {{
+            font-size: 20px;
+            font-weight: 700;
+            color: #2563EB;
+            margin-top: 5px;
+        }}
+
+        .page-break {{
+            page-break-before: always;
+            margin-top: 50px;
+        }}
+
+        @media print {{
+            body {{ padding: 20px; }}
+            .page-break {{ margin-top: 30px; }}
+        }}
     </style>
 </head>
 <body>
-    <h1>Programme de Formation</h1>
-    <p><strong>Candidat:</strong> {programme.get('candidat', {}).get('nom', '')} {programme.get('candidat', {}).get('prenom', '')}</p>
-    <p><strong>Formation:</strong> {programme.get('formation', '').upper()}</p>
-    <p><strong>Date:</strong> {programme.get('timestamp', '')[:10]}</p>
-    
-    <h2>Themes</h2>
-    <table>
-        <tr>
-            <th>Theme</th>
-            <th>Description</th>
-            <th>Durée</th>
-            <th>Coût</th>
-            <th> Niveau Besoin</th>
-        </tr>
+    <div class="header">
+        <h1>Programme de Formation</h1>
+        <div class="meta">
+            <div class="meta-item">
+                <span class="meta-label">Candidat</span>
+                <span>{programme.get('candidat', {}).get('nom', '')} {programme.get('candidat', {}).get('prenom', '')}</span>
+            </div>
+            <div class="meta-item">
+                <span class="meta-label">Formation</span>
+                <span>{programme.get('formation', '').upper()}</span>
+            </div>
+            <div class="meta-item">
+                <span class="meta-label">Date</span>
+                <span>{programme.get('timestamp', '')[:10]}</span>
+            </div>
+            <div class="meta-item">
+                <span class="meta-label">Niveau détecté</span>
+                <span>{programme.get('level_name', '')}</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Compétences à acquérir</h2>
+        <div class="domaine-section">
 """
-    
+
+    # Générer la section domaines
+    themes_par_domaine = programme.get('themes_par_domaine', [])
+
+    if themes_par_domaine:
+        for domaine in themes_par_domaine:
+            nom_domaine = domaine.get('nom_domaine', 'Domaine')
+            # Utiliser competences_noms si disponible, sinon competences_tosa
+            comp_list = domaine.get('competences_noms', domaine.get('competences_tosa', []))
+
+            html += f"""        <div class="domaine-card">
+                <div class="domaine-title">{nom_domaine}</div>
+                <ul class="competence-list">
+"""
+            for comp in comp_list[:10]:  # Limiter à 10 per domaine pour lisibilité
+                html += f"""                    <li>{comp}</li>\n"""
+
+            html += """                </ul>
+            </div>
+"""
+
+    html += """        </div>
+    </div>
+
+    <div class="section">
+        <h2>Thèmes de formation</h2>
+        <table>
+            <tr>
+                <th>Thème</th>
+                <th>Description</th>
+                <th>Durée</th>
+                <th>Coût</th>
+                <th>Besoin</th>
+            </tr>
+"""
+
     total_duree = 0
     total_cout = 0
-    
+
     for theme in programme.get('themes', []):
         duree = theme.get('duree_estimee', 0) or 0
         cout = duree * 45
         total_duree += duree
         total_cout += cout
         besoin = theme.get('niveau_besoin', 'moyen')
-        desc = theme.get('description', '')[:100] if theme.get('description') else ''
-        
-        html += f"""        <tr>
-            <td>{theme.get('nom', '')}</td>
-            <td>{desc}...</td>
-            <td>{duree}h</td>
-            <td>{cout}€</td>
-            <td><span class="badge {besoin}">{besoin.upper()}</span></td>
-        </tr>
+        desc = theme.get('description', '')[:80] if theme.get('description') else ''
+
+        html += f"""            <tr>
+                <td style="font-weight: 600;">{theme.get('nom', '')}</td>
+                <td>{desc}...</td>
+                <td>{duree}h</td>
+                <td>{cout}€</td>
+                <td><span class="badge {besoin}">{besoin.upper()}</span></td>
+            </tr>
 """
-    
+
     total_cout = total_duree * 45
-    html += f"""    </table>
-    <h3 style="margin-top: 20px;">Total: {total_duree}h - {total_cout}€</h3>
+
+    html += f"""        </table>
+        <div class="resume">
+            <div class="resume-item">
+                <span>Durée totale</span>
+                <span class="resume-value">{total_duree}h</span>
+            </div>
+            <div class="resume-item">
+                <span>Coût estimé</span>
+                <span class="resume-value">{total_cout}€</span>
+            </div>
+            <div class="resume-item">
+                <span>Nombre de thèmes</span>
+                <span class="resume-value">{len(programme.get('themes', []))}</span>
+            </div>
+        </div>
+    </div>
 </body>
 </html>"""
-    
+
     from flask import make_response
     response = make_response(html)
-    response.headers['Content-Type'] = 'text/html'
+    response.headers['Content-Type'] = 'text/html; charset=utf-8'
     response.headers['Content-Disposition'] = f'attachment; filename=programme_{programme_id}.html'
     return response
 
