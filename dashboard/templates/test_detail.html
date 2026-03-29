@@ -118,36 +118,12 @@
                         <div><strong>Thèmes:</strong> {{ programme.themes|length if programme.themes else 0 }}</div>
                     </div>
 
-                    {# Section Domaines - Vue structurée minimaliste #}
-                    {% if programme.themes_par_domaine %}
-                    <div style="padding: 1.5rem; border-bottom: 1px solid var(--border);">
-                        <h3 style="font-size: 1rem; margin-bottom: 1.5rem; color: var(--text-main); font-weight: 600;">Compétences par domaine</h3>
-                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem;">
-                            {% for domaine in programme.themes_par_domaine %}
-                            <div style="padding: 1rem; border-left: 3px solid var(--primary); background: rgba(37, 99, 235, 0.02);">
-                                <div style="font-weight: 600; color: var(--primary); margin-bottom: 0.75rem; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.5px;">
-                                    {{ domaine.nom_domaine }}
-                                </div>
-                                <ul style="margin: 0; padding-left: 0; list-style: none; font-size: 0.875rem;">
-                                    {% set comp_list = domaine.get('competences_noms', domaine.get('competences_tosa', [])) %}
-                                    {% for comp in comp_list %}
-                                    <li style="margin-bottom: 0.5rem; color: var(--text-main); line-height: 1.4;">
-                                        {{ comp }}
-                                    </li>
-                                    {% endfor %}
-                                </ul>
-                            </div>
-                            {% endfor %}
-                        </div>
-                    </div>
-                    {% endif %}
-
                     {# Lignes thèmes détaillés #}
                     {% if programme.themes %}
                     <div style="padding: 1.5rem;">
                         {% for theme in programme.themes %}
-                        <div style="margin-bottom: 1.5rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border);">
-                            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+                        <div style="margin-bottom: 2rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border);">
+                            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
                                 <strong style="font-size: 1.1rem;">{{ theme.nom }}</strong>
                                 <span style="background: {% if theme.niveau_besoin|default('moyen') == 'fort' %}#FEE2E2{% elif theme.niveau_besoin|default('moyen') == 'moyen' %}#FEF3C7{% else %}#D1FAE5{% endif %}; padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.75rem; font-weight: 600;">
                                     Besoin: {{ theme.niveau_besoin|default('moyen')|upper }}
@@ -156,28 +132,37 @@
                             <div style="color: var(--text-muted); font-size: 0.875rem; margin-bottom: 0.75rem;">
                                 Durée: {{ theme.duree_estimee|default(0) }}h | {{ theme.nb_questions|default(0) }} compétences à acquérir
                             </div>
-                            
-                            {# Compétences #}
-                            {% if theme.competences_noms %}
-                            <div style="margin-bottom: 0.75rem;">
-                                <strong style="font-size: 0.875rem;">Compétences à acquérir:</strong>
-                                <ul style="margin: 0.5rem 0 0 1.5rem; font-size: 0.875rem;">
-                                    {% for comp in theme.competences_noms %}
-                                    <li>{{ comp }}</li>
+
+                            {# Contenu Programme #}
+                            {% if theme.contenu_programme %}
+                            <div style="margin-bottom: 1rem;">
+                                <strong style="font-size: 0.875rem;">Contenu du programme:</strong>
+                                <ul style="margin: 0.5rem 0 0 1.5rem; font-size: 0.875rem; color: var(--text-muted);">
+                                    {% for activite in theme.contenu_programme[:3] %}
+                                    <li>{{ activite }}</li>
                                     {% endfor %}
                                 </ul>
                             </div>
                             {% endif %}
-                            
-                            {# Activités #}
-                            {% if theme.contenu_programme %}
-                            <div style="margin-top: 0.75rem;">
-                                <strong style="font-size: 0.875rem;">Activités:</strong>
-                                <ul style="margin: 0.5rem 0 0 1.5rem; font-size: 0.875rem; color: var(--text-muted);">
-                                    {% for activite in theme.contenu_programme[:5] %}
-                                    <li>{{ activite }}</li>
+
+                            {# Compétences par Domaine #}
+                            {% if theme.comp_par_domaine %}
+                            <div style="margin-top: 1rem;">
+                                <strong style="font-size: 0.875rem; display: block; margin-bottom: 0.75rem;">Compétences à acquérir:</strong>
+                                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem;">
+                                    {% for domaine in theme.comp_par_domaine %}
+                                    <div style="padding: 0.75rem; background: rgba(37, 99, 235, 0.02); border-left: 2px solid var(--primary); border-radius: 0.25rem;">
+                                        <div style="font-weight: 600; color: var(--primary); font-size: 0.75rem; text-transform: uppercase; margin-bottom: 0.5rem; letter-spacing: 0.3px;">
+                                            {{ domaine.nom_domaine }}
+                                        </div>
+                                        <ul style="margin: 0; padding-left: 1rem; font-size: 0.8rem; color: var(--text-main);">
+                                            {% for comp in domaine.competences %}
+                                            <li style="margin-bottom: 0.3rem; line-height: 1.3;">{{ comp }}</li>
+                                            {% endfor %}
+                                        </ul>
+                                    </div>
                                     {% endfor %}
-                                </ul>
+                                </div>
                             </div>
                             {% endif %}
                         </div>
