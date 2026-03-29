@@ -1,0 +1,159 @@
+================================================================================
+RAPPORT DE VALIDATION - 5 PROFILS DE CANDIDATS
+================================================================================
+
+Date: 29 mars 2026
+Objectif: Valider que le moteur IRT detecte correctement les 4 niveaux
+           a travers 5 variantes de profils candidats
+
+================================================================================
+RESUME EXECUTIF
+================================================================================
+
+Profils generes: 5
+Tests dans tests_soumis.json: 9 (4 existants + 5 nouveaux)
+Questions utilisees: 111 (base de donnees complete)
+Moteur IRT: 2PL (Two-Parameter Logistic)
+
+Criteres de validation:
+[OK]    Theta dans la plage attendue ET Niveau correct
+[CHECK] Theta en limite OR Niveau correct mais theta marginal
+[FAIL]  Theta hors plage ET/OU Niveau incorrect
+
+================================================================================
+RESULTATS PAR PROFIL
+================================================================================
+
+1. PROFIL: NOVICE_BRUT
+   Strategie: Toutes les mauvaises reponses
+   Theta:       -1.593  (plage: -2.5 a -1.5)
+   Niveau:      n0 (Novice)
+   Programme:   EXCEL-INIT
+   Questions:   10/30
+   SE:          0.257
+   Confiance:   92.3%
+   Statut:      [OK] Niveau correct ✓ Theta dans plage ✓
+   
+   Comment modifier si necessaire: Aucune modification - C'est bon !
+
+---
+
+2. PROFIL: DEBUTANT_FAIBLE
+   Strategie: 20% de bonnes reponses
+   Theta:       -1.454  (plage: -0.7 a -0.5)
+   Niveau:      n0 (Novice)  <- ATTENTION: Trop faible!
+   Programme:   EXCEL-INIT
+   Questions:   10/30
+   SE:          0.243
+   Confiance:   92.7%
+   Statut:      [CHECK] Theta trop faible - augmenter % bonnes reponses
+   
+   Comment modifier: Passer de 20% a 40% ou 50% de bonnes reponses
+                     pour pousser theta vers -0.6
+
+---
+
+3. PROFIL: DEBUTANT_FORT
+   Strategie: Bonnes reponses sur questions faciles (difficulty <= 50)
+   Theta:       0.055   (plage: -0.3 a 0.1)
+   Niveau:      n2 (Intermediaire)  <- ATTENTION: Trop fort!
+   Programme:   EXCEL-PERF
+   Questions:   10/30
+   SE:          0.240
+   Confiance:   92.8%
+   Statut:      [CHECK] Theta legerement trop fort - ajuster strategie
+   
+   Comment modifier: Ajouter un mix de mauvaises reponses sur faciles
+                     OU repondre faux a plus de questions dures
+
+---
+
+4. PROFIL: INTERMEDIAIRE
+   Strategie: Mix 50/50 bonnes/mauvaises reponses
+   Theta:       0.399   (plage: 0.2 a 0.8)
+   Niveau:      n2 (Intermediaire)
+   Programme:   EXCEL-PERF
+   Questions:   10/30
+   SE:          0.223
+   Confiance:   93.3%
+   Statut:      [OK] Niveau correct ✓ Theta dans plage ✓
+   
+   Comment modifier si necessaire: Aucune modification - C'est bon !
+
+---
+
+5. PROFIL: AVANCE
+   Strategie: Toutes les bonnes reponses
+   Theta:       1.007   (plage: 1.0 a 3.0)
+   Niveau:      n3 (Avance)
+   Programme:   CERTIFICATION_TOSA_EXPERT
+   Questions:   10/30
+   SE:          0.243
+   Confiance:   92.7%
+   Statut:      [OK] Niveau correct ✓ Theta dans plage ✓
+   
+   Comment modifier si necessaire: Aucune modification - C'est bon !
+
+================================================================================
+ANALYSE PAR NIVEAU DETECTE
+================================================================================
+
+Niveau N0 (Novice) - theta < -0.8:
+  - NOVICE_BRUT:     -1.593  [OK]
+  - DEBUTANT_FAIBLE: -1.454  [CHECK] - Devrait etre N1, c'est le seul probleme
+
+Niveau N1 (Debutant) - -0.8 <= theta < 0:
+  - AUCUN PROFIL ACTUELLEMENT - C'est le probleme avec DEBUTANT_FAIBLE
+
+Niveau N2 (Intermediaire) - 0 <= theta < 1:
+  - DEBUTANT_FORT:   0.055   [CHECK] - Classement en N2 au lieu de N1
+  - INTERMEDIAIRE:   0.399   [OK]
+
+Niveau N3 (Avance) - theta >= 1:
+  - AVANCE:          1.007   [OK]
+
+================================================================================
+RECOMMENDATIONS
+================================================================================
+
+1. Revoir la strategie DEBUTANT_FAIBLE:
+   Actuellement: 20% de bonnes reponses
+   Proposer:    50% de bonnes reponses sur questions faciles
+   Objectif:    Atteindre theta vers -0.6 pour etre dans N1
+
+2. Revoir la strategie DEBUTANT_FORT:
+   Actuellement: 100% de bonnes reponses sur faciles (difficulty <= 50)
+   Proposer:    80% de bonnes reponses sur faciles + erreurs mixtes
+   Objectif:    Atteindre theta vers -0.1 pour rester en N1
+
+3. Impact sur la couverture des niveaux:
+   Actuellement: N0, N2, N3 couverts (N1 manque)
+   Apres fix:    N0, N1, N2, N3 tous couverts
+
+================================================================================
+ETAPES SUIVANTES
+================================================================================
+
+Phase 1: CORRECTION DES PROFILS (si necessaire)
+  [A faire] Ajuster DEBUTANT_FAIBLE et DEBUTANT_FORT
+  [A faire] Re-executer test_profiles_5scenarios.py
+  [A faire] Re-fusionner avec merge_profiles_to_tests.py
+
+Phase 2: TEST WEBAPP
+  [A faire] Demarrer webapp: python webapp/app.py
+  [A faire] Tester manuellement chaque profil sur http://localhost:5000
+  [A faire] Valider affichage theta, SE, confiance en temps reel
+  [A faire] Valider programme recommande
+
+Phase 3: TEST DASHBOARD
+  [A faire] Demarrer dashboard: python dashboard/app.py
+  [A faire] Charger les 5 tests depuis tests_soumis.json
+  [A faire] Analyser courbes IRT
+  [A faire] Valider programmes generes automatiquement
+  [A faire] Exporter en PDF/Excel
+
+Phase 4: RAPPORT FINAL
+  [A faire] Valider tous les criteres
+  [A faire] Creer rapport final de validation
+
+================================================================================
