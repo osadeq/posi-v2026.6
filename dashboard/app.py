@@ -46,10 +46,26 @@ def load_question(question_id):
 
 def build_programme_from_test(test):
     """Construit un programme de formation basé sur les résultats du test"""
-    niveau = test.get('level', test.get('niveau', 'n1'))
+    type_test = test.get('type_test', 'Questionnaire IRT')  # Par défaut IRT
+    niveau_detected = test.get('level', test.get('niveau', 'n1'))
     formation = test.get('formation', 'excel')
     reponses = test.get('reponses', [])
     theta = test.get('theta', 0)
+
+    # Pour IRT : proposer le niveau+1
+    # Pour Auto-positionnement : proposer le niveau choisi par le candidat
+    if type_test == 'Questionnaire IRT':
+        # Promotion au niveau+1
+        level_progression = {
+            'n0': 'n1',  # Novice → Débutant
+            'n1': 'n2',  # Débutant → Intermédiaire
+            'n2': 'n3',  # Intermédiaire → Avancé
+            'n3': 'n3'   # Avancé reste Avancé (certification proposée)
+        }
+        niveau_proposed = level_progression.get(niveau_detected, 'n1')
+    else:
+        # Auto-positionnement : utiliser le niveau choisi
+        niveau_proposed = niveau_detected
 
     level_map = {
         'novice': 'EXCEL-INIT',
@@ -60,7 +76,7 @@ def build_programme_from_test(test):
         'n3': 'CERTIFICATION_TOSA_EXPERT'
     }
 
-    prog_id = level_map.get(niveau, 'EXCEL-INTER')
+    prog_id = level_map.get(niveau_proposed, 'EXCEL-INTER')
 
     programmes = load_db('programmes.json') or []
     target_prog = next((p for p in programmes if p.get('id') == prog_id), None)
@@ -108,7 +124,6 @@ def build_programme_from_test(test):
 
     for theme in target_prog.get('themes', []):
         theme_competences = []
-        theme_code = theme.get('id', '')
 
         for cibl in theme.get('competencesCibles', []):
             if cibl not in correct_competences:
@@ -176,11 +191,13 @@ def build_programme_from_test(test):
     cout_total = duree_totale * 45
 
     programme = {
-        'id': f"PROG-{datetime.now().strftime('%Y%m%d-%H%M%S')}",
+        'id': f"PROG-{type_test[:4].upper()}-{datetime.now().strftime('%Y%m%d-%H%M%S')}",
+        'type_test': type_test,
         'test_id': test.get('id', ''),
         'candidat': test.get('candidat', {}),
         'formation': formation,
-        'niveau': niveau,
+        'niveau_detected': niveau_detected,
+        'niveau_proposed': niveau_proposed,
         'theta': theta,
         'level_name': test.get('level_name', ''),
         'score': test.get('score', 0),

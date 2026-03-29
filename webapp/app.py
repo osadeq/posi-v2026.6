@@ -331,9 +331,11 @@ def resultats():
         'formation': candidat.get('formation', 'excel'),
         'niveau': candidat.get('niveau', 'debutant'),
         'type': 'testPositionnement',
+        'type_test': 'Questionnaire IRT',
         'reponses': [{'questionId': qid, 'reponse': ans.get('answer', '')} for qid, ans in irt.answers.items()],
         'theta': results.get('theta', 0),
         'level': results.get('level', 'n1'),
+        'level_name': results.get('level_name', ''),
         'timestamp': datetime.now().isoformat()
     }
     
@@ -380,7 +382,8 @@ def soumettre():
         'candidat': data.get('candidat', {}),
         'formation': data.get('formation', ''),
         'niveau': data.get('niveau', ''),
-        'type': data.get('type', 'testPositionnement'),
+        'type': data.get('type', 'autoPositionnement'),
+        'type_test': 'Auto-Positionnement',
         'reponses': data.get('reponses', []),
         'timestamp': datetime.now().isoformat()
     }

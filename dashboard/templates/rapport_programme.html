@@ -241,7 +241,11 @@
                 <span class="meta-value">{{ formation|upper }}</span>
             </div>
             <div class="meta-item">
-                <span class="meta-label">Niveau détecté</span>
+                <span class="meta-label">Type de Test</span>
+                <span class="meta-value">{{ type_test|default('IRT') }}</span>
+            </div>
+            <div class="meta-item">
+                <span class="meta-label">Niveau</span>
                 <span class="meta-value">{{ level_name|default('') }} (θ = {{ theta }})</span>
             </div>
             <div class="meta-item">

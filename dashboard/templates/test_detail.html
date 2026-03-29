@@ -70,7 +70,18 @@
                     <div class="info-value" style="font-size: 1.25rem;">{{ test.formation|upper }}</div>
                 </div>
                 <div class="info-item">
-                    <div class="info-label">Niveau détecté</div>
+                    <div class="info-label">Type de test</div>
+                    {% set type_t = test.type_test|default(test.type|default('IRT')) %}
+                    {% if type_t == 'Questionnaire IRT' %}
+                    <div class="info-value" style="font-size: 1.25rem; color: #3730A3;">Questionnaire IRT</div>
+                    <div style="font-size: 0.75rem; color: #3730A3;">Test adaptatif</div>
+                    {% elif type_t == 'Auto-Positionnement' %}
+                    <div class="info-value" style="font-size: 1.25rem; color: #6B21A8;">Auto-Positionnement</div>
+                    <div style="font-size: 0.75rem; color: #6B21A8;">Auto-évaluation</div>
+                    {% else %}
+                    <div class="info-value" style="font-size: 1.25rem;">{{ type_t }}</div>
+                    {% endif %}
+                </div>
                     {% set lvl = test.level|default(test.niveau) %}
                     {% if lvl == 'n0' %}
                     <div class="info-value" style="font-size: 1.25rem; color: #991B1B;">Novice</div>

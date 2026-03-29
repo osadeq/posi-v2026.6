@@ -109,7 +109,12 @@
                                 {% elif lvl == 'n3' %}<span class="badge" style="background: #FEF3C7; color: #92400E;">Avancé</span>
                                 {% else %}<span class="badge">{{ lvl|upper }}</span>{% endif %}
                             </td>
-                                <td>{{ test.type }}</td>
+                                <td>
+                                {% set type_t = test.type_test|default(test.type|default('IRT')) %}
+                                {% if type_t == 'Questionnaire IRT' %}<span class="badge" style="background: #E0E7FF; color: #3730A3;">IRT</span>
+                                {% elif type_t == 'Auto-Positionnement' %}<span class="badge" style="background: #F3E8FF; color: #6B21A8;">Auto</span>
+                                {% else %}<span class="badge">{{ type_t }}</span>{% endif %}
+                                </td>
                                 <td>{{ test.timestamp[:19]|replace('T', ' ') if test.timestamp else '-' }}</td>
                                 <td>
                                     <a href="/analyser/{{ test.id }}" class="btn btn-primary btn-sm">Analyser</a>
