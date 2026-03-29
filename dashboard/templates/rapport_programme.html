@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Programme de Formation</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #FAFAF8;
+            color: #333;
+            line-height: 1.6;
+            padding: 60px 50px;
+        }
+
+        .header {
+            margin-bottom: 50px;
+            padding-bottom: 30px;
+            border-bottom: 2px solid #E5E7EB;
+        }
+
+        h1 {
+            font-size: 32px;
+            font-weight: 700;
+            color: #1F2937;
+            margin-bottom: 20px;
+        }
+
+        .meta {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            font-size: 14px;
+            color: #666;
+        }
+
+        .meta-item {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .meta-label {
+            font-weight: 600;
+            color: #111;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+            font-size: 12px;
+            letter-spacing: 0.5px;
+        }
+
+        .meta-value {
+            font-size: 16px;
+            color: #1F2937;
+        }
+
+        .programmes-section {
+            margin-top: 50px;
+        }
+
+        .programme-header {
+            background: #F3F4F6;
+            padding: 20px;
+            border-radius: 4px;
+            margin-bottom: 30px;
+            border-left: 4px solid #2563EB;
+        }
+
+        .programme-title {
+            font-size: 18px;
+            font-weight: 600;
+            color: #1F2937;
+            margin-bottom: 10px;
+        }
+
+        .programme-meta {
+            display: flex;
+            gap: 30px;
+            font-size: 13px;
+            color: #666;
+        }
+
+        .theme-item {
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 1px solid #E5E7EB;
+        }
+
+        .theme-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: start;
+            margin-bottom: 15px;
+        }
+
+        .theme-title {
+            font-size: 16px;
+            font-weight: 600;
+            color: #1F2937;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 4px 8px;
+            border-radius: 3px;
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .badge-fort {
+            background: #FEE2E2;
+            color: #991B1B;
+        }
+
+        .badge-moyen {
+            background: #FEF3C7;
+            color: #92400E;
+        }
+
+        .badge-faible {
+            background: #D1FAE5;
+            color: #065F46;
+        }
+
+        .theme-meta {
+            display: flex;
+            gap: 20px;
+            font-size: 13px;
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        .contenu-programme {
+            background: #F9FAFB;
+            padding: 15px;
+            border-radius: 3px;
+            margin-bottom: 15px;
+        }
+
+        .contenu-programme h4 {
+            font-size: 12px;
+            font-weight: 600;
+            color: #374151;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+            letter-spacing: 0.5px;
+        }
+
+        .contenu-programme ul {
+            margin-left: 20px;
+            font-size: 13px;
+            color: #555;
+        }
+
+        .contenu-programme li {
+            margin-bottom: 6px;
+        }
+
+        .domaine-group {
+            margin-bottom: 15px;
+        }
+
+        .domaine-title {
+            font-weight: 600;
+            color: #2563EB;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 8px;
+            padding-bottom: 6px;
+            border-bottom: 1px solid #E5E7EB;
+        }
+
+        .competence-list {
+            margin-left: 16px;
+            font-size: 13px;
+            color: #555;
+        }
+
+        .competence-list li {
+            margin-bottom: 4px;
+            list-style: disc;
+        }
+
+        .resume {
+            margin-top: 50px;
+            padding: 20px;
+            background: #F8FAFC;
+            border-radius: 4px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .resume-item {
+            text-align: center;
+        }
+
+        .resume-label {
+            font-size: 12px;
+            font-weight: 600;
+            color: #666;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 8px;
+        }
+
+        .resume-value {
+            font-size: 24px;
+            font-weight: 700;
+            color: #2563EB;
+        }
+
+        @media print {
+            body {
+                padding: 30px;
+            }
+
+            .theme-item {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Programme de Formation</h1>
+        <div class="meta">
+            <div class="meta-item">
+                <span class="meta-label">Candidat</span>
+                <span class="meta-value">{{ candidat.nom|default('-') }} {{ candidat.prenom|default('') }}</span>
+            </div>
+            <div class="meta-item">
+                <span class="meta-label">Formation</span>
+                <span class="meta-value">{{ formation|upper }}</span>
+            </div>
+            <div class="meta-item">
+                <span class="meta-label">Niveau détecté</span>
+                <span class="meta-value">{{ level_name|default('') }} (θ = {{ theta }})</span>
+            </div>
+            <div class="meta-item">
+                <span class="meta-label">Date</span>
+                <span class="meta-value">{{ timestamp[:10] }}</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="programmes-section">
+        <div class="programme-header">
+            <div class="programme-title">{{ programme_nom }}</div>
+            <div class="programme-meta">
+                <span><strong>Durée:</strong> {{ duree_estimee }}h</span>
+                <span><strong>Coût:</strong> {{ cout_estime }}€</span>
+                <span><strong>Thèmes:</strong> {{ themes|length }}</span>
+            </div>
+        </div>
+
+        {% for theme in themes %}
+        <div class="theme-item">
+            <div class="theme-header">
+                <div class="theme-title">{{ theme.nom }}</div>
+                <span class="badge badge-{{ theme.niveau_besoin|default('moyen') }}">
+                    Besoin: {{ theme.niveau_besoin|default('moyen')|upper }}
+                </span>
+            </div>
+
+            <div class="theme-meta">
+                <span><strong>Durée:</strong> {{ theme.duree_estimee }}h</span>
+                <span><strong>Compétences:</strong> {{ theme.nb_questions }}</span>
+            </div>
+
+            {% if theme.contenu_programme %}
+            <div class="contenu-programme">
+                <h4>Contenu du programme</h4>
+                <ul>
+                    {% for activite in theme.contenu_programme[:5] %}
+                    <li>{{ activite }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+            {% endif %}
+
+            {% if theme.comp_par_domaine %}
+            <div>
+                <h4 style="font-size: 12px; font-weight: 600; color: #374151; text-transform: uppercase; margin: 15px 0 10px; letter-spacing: 0.5px;">Compétences à acquérir</h4>
+                {% for domaine in theme.comp_par_domaine %}
+                <div class="domaine-group">
+                    <div class="domaine-title">{{ domaine.nom_domaine }}</div>
+                    <ul class="competence-list">
+                        {% for comp in domaine.competences %}
+                        <li>{{ comp }}</li>
+                        {% endfor %}
+                    </ul>
+                </div>
+                {% endfor %}
+            </div>
+            {% endif %}
+        </div>
+        {% endfor %}
+    </div>
+
+    <div class="resume">
+        <div class="resume-item">
+            <div class="resume-label">Durée totale</div>
+            <div class="resume-value">{{ duree_estimee }}h</div>
+        </div>
+        <div class="resume-item">
+            <div class="resume-label">Coût estimé</div>
+            <div class="resume-value">{{ cout_estime }}€</div>
+        </div>
+        <div class="resume-item">
+            <div class="resume-label">Nombre de thèmes</div>
+            <div class="resume-value">{{ themes|length }}</div>
+        </div>
+    </div>
+</body>
+</html>
