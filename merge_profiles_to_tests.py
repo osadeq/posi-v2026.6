@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """
 Fusionner les tests générés avec tests_soumis.json
+Ajoute type_test si absent pour compatibilité
 """
 import json
 import os
@@ -19,6 +20,12 @@ with open(target_file, 'r', encoding='utf-8') as f:
 
 # Ajouter les tests générés (convertir le dict en list)
 profile_tests = list(generated_data.values())
+
+# Assurer que tous les tests ont type_test
+for test in existing_tests:
+    if 'type_test' not in test:
+        test['type_test'] = 'Questionnaire IRT' if test.get('type') == 'testPositionnement' else 'Auto-Positionnement'
+
 all_tests = existing_tests + profile_tests
 
 # Sauvegarder

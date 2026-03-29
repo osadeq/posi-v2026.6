@@ -164,6 +164,7 @@ def generate_test_profile(profile, questions_path):
         'formation': 'excel',
         'niveau': 'debutant',
         'type': 'testPositionnement',
+        'type_test': 'Questionnaire IRT',
         'reponses': answers_log,
         'theta': results['theta'],
         'level': results['level'],
