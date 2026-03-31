@@ -1,0 +1,17 @@
+{
+  "question": "<p>Quelle est la bonne méthode pour utiliser un contact comme destinataire ?</p>",
+  "reponses": {
+    "A": "<p>Via le clavier</p>",
+    "B": "<p>Via le menu approprié</p>",
+    "C": "<p>Ce n'est pas possible</p>",
+    "D": "<p>Via la souris uniquement</p>"
+  },
+  "reponseCorrecte": "B",
+  "feedbackPedagogique": "Votre réponse est correcte. Utiliser un contact comme destinataire est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "OUTLOOK-N1-CONT-C19"
+  ],
+  "difficulty": 41,
+  "discrimination": 1.2,
+  "guessing": 0.25
+}

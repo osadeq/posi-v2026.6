@@ -1,0 +1,17 @@
+{
+  "question": "<p>Quelle est la bonne méthode pour personnaliser le ruban ?</p>",
+  "reponses": {
+    "A": "<p>Via le menu approprié</p>",
+    "B": "<p>Via la souris uniquement</p>",
+    "C": "<p>Via le clavier</p>",
+    "D": "<p>Ce n'est pas possible</p>"
+  },
+  "reponseCorrecte": "A",
+  "feedbackPedagogique": "Votre réponse est correcte. Personnaliser le ruban est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "WORD-N2-ENV-C01"
+  ],
+  "difficulty": 54,
+  "discrimination": 1.4,
+  "guessing": 0.25
+}

@@ -1,0 +1,17 @@
+{
+  "question": "<p>Dans PowerPoint, que permettent les 'Déclencheurs d'animation'?</p>",
+  "reponses": {
+    "A": "<p>Démarrer automatiquement PowerPoint</p>",
+    "B": "<p>Lancer une animation uniquement lorsqu'on clique sur un objet spécifique</p>",
+    "C": "<p>Créer des macros automatiques</p>",
+    "D": "<p>Planifier le démarrage d'une présentation</p>"
+  },
+  "reponseCorrecte": "B",
+  "feedbackPedagogique": "Votre réponse est correcte. Les déclencheurs permettent de lier une animation à un clic sur un objet spécifique, créant ainsi des présentations interactives où les animations répondent aux actions de l'utilisateur.",
+  "competencesCibles": [
+    "POWERPOINT-N3-CONT-C11"
+  ],
+  "difficulty": 65,
+  "discrimination": 1.6,
+  "guessing": 0.25
+}

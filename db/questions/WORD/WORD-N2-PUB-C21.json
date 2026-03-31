@@ -1,0 +1,17 @@
+{
+  "question": "<p>Où trouver l'option pour créer une table des matières ?</p>",
+  "reponses": {
+    "A": "<p>N'existe pas</p>",
+    "B": "<p>Dans les préférences</p>",
+    "C": "<p>Dans le menu concerné</p>",
+    "D": "<p>Dans la barre d'outils</p>"
+  },
+  "reponseCorrecte": "C",
+  "feedbackPedagogique": "Votre réponse est correcte. Créer une table des matières est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "WORD-N2-PUB-C21"
+  ],
+  "difficulty": 49,
+  "discrimination": 1.4,
+  "guessing": 0.25
+}

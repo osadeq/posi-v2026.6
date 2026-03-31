@@ -1,0 +1,17 @@
+{
+  "question": "<p>Quelle est la bonne méthode pour enregistrer une présentation ?</p>",
+  "reponses": {
+    "A": "<p>Via le clavier</p>",
+    "B": "<p>Via la souris uniquement</p>",
+    "C": "<p>Via le menu approprié</p>",
+    "D": "<p>Ce n'est pas possible</p>"
+  },
+  "reponseCorrecte": "C",
+  "feedbackPedagogique": "Votre réponse est correcte. Enregistrer une présentation est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "POWERPOINT-N1-ENV-C02"
+  ],
+  "difficulty": 45,
+  "discrimination": 1.2,
+  "guessing": 0.25
+}

@@ -1,0 +1,17 @@
+{
+  "question": "<p>Pour configurer les options d'affichage, quel raccourci est utile ?</p>",
+  "reponses": {
+    "A": "<p>Aucun</p>",
+    "B": "<p>Celui qui correspond à l'action</p>",
+    "C": "<p>Ctrl+C</p>",
+    "D": "<p>Ctrl+V</p>"
+  },
+  "reponseCorrecte": "B",
+  "feedbackPedagogique": "Votre réponse est correcte. Configurer les options d'affichage est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "OUTLOOK-N1-ENV-C03"
+  ],
+  "difficulty": 43,
+  "discrimination": 1.2,
+  "guessing": 0.25
+}

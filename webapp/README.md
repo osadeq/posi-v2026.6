@@ -1,4 +1,4 @@
-# TOSA - Test de Positionnement Webapp
+# TOSA - Test de Positionnement Webapp (v2.2)
 
 ## Description
 Application web candidate pour les tests de positionnement TOSA.
@@ -28,12 +28,18 @@ python app.py
   - `/auto-positionnement` - Auto-évaluation
   - `/confirmation` - Confirmation après soumission
 
-## Niveaux IRT (v1.4)
-Le test adaptatif détecte 4 niveaux :
+## Niveaux IRT (v2.2)
+Le test adaptatif détecte 4 niveaux pour chaque logiciel (Excel, Word, PowerPoint, Outlook) :
 - **Novice** : theta < -0.8 (Aucune connaissance du logiciel)
 - **Débutant** : -0.8 ≤ theta < 0 (Connaît les bases essentielles)
 - **Intermédiaire** : 0 ≤ theta < 1 (Maîtrise les fonctions courantes)
 - **Avancé** : theta ≥ 1 (Expert, certification recommandée)
+
+## Logiciels supportés
+- **Excel** : Tableur (111 questions IRT disponibles)
+- **Word** : Traitement de texte (structure complète, questions en cours)
+- **PowerPoint** : Présentation (structure complète, questions en cours)
+- **Outlook** : Messagerie (structure complète, questions en cours)
 
 ## Moteur IRT et Banque de Questions
 - **Algorithme Aléatoire Pondéré** : Le moteur IRT choisit les questions au hasard parmi les 5 meilleures adaptées au niveau.
@@ -56,6 +62,34 @@ Les résultats sont sauvegardés dans `../tests_soumis.json` avec :
 - réponses
 - theta, level (n0/n1/n2/n3)
 - timestamp
+
+## Points Forts du Projet
+
+Ce module represente la **face candidat** d'un systeme de positionnement TOSA professionnel :
+
+1. **Test Adaptatif IRT** - Algorithme de selection intelligente des questions base sur la theorie de reponse aux items (modele 3PL)
+2. **Visualisation Temps Reel** - Courbe d'evolution Chart.js montrant la progression theta
+3. **Auto-Positionnement Premium** - Interface matricielle avec selecteurs circulaires colorés pour evaluation declarative
+4. **Experience Candidat** - UI responsive, animations, feedback pedagogique
+5. **Mode Debug** - Outils QA integres pour validation des questions
+6. **Stateless** - Fonctionne sans stockage serveur, compatible Vercel/Moodle
+
+## Roadmap et Evolutions
+
+### Court terme
+- [ ] Externaliser SECRET_KEY (securite)
+- [ ] Tests unitaires IRT Engine
+- [ ] Dockerfile pour deploiement facilite
+
+### Moyen terme  
+- [ ] Support i18n (FR/EN/ES)
+- [x] Extension Word, PowerPoint et Outlook
+- [ ] Mode hors-ligne (Service Worker)
+
+### Long terme
+- [ ] Calibration automatique IRT via ML
+- [ ] Application mobile native
+- [ ] Integration LMS (Moodle, Teams)
 
 ## Configuration pour Vercel
 Déployer sur Vercel en ajoutant un fichier `vercel.json`:

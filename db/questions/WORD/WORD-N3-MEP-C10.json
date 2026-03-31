@@ -1,0 +1,17 @@
+{
+  "question": "<p>Quelle est la bonne méthode pour insérer des notes de bas de page ?</p>",
+  "reponses": {
+    "A": "<p>Ce n'est pas possible</p>",
+    "B": "<p>Via la souris uniquement</p>",
+    "C": "<p>Via le menu approprié</p>",
+    "D": "<p>Via le clavier</p>"
+  },
+  "reponseCorrecte": "C",
+  "feedbackPedagogique": "Votre réponse est correcte. Insérer des notes de bas de page est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "WORD-N3-MEP-C10"
+  ],
+  "difficulty": 62,
+  "discrimination": 1.6,
+  "guessing": 0.25
+}

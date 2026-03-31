@@ -151,6 +151,11 @@
 
         <main class="main-content">
             <div class="container">
+                <!-- Titre et Formation -->
+                <div style="text-align: center; margin-bottom: 1rem;">
+                    <h2>Test de Positionnement {{ candidat.formation|upper if candidat else 'TOSA' }}</h2>
+                </div>
+
                 <!-- IRT History Chart -->
                 <div class="irt-info" style="display: block; padding: 1.5rem;">
                     <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 0.5rem;">

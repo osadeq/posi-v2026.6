@@ -1,0 +1,17 @@
+{
+  "question": "<p>Où trouver l'option pour lancer un diaporama ?</p>",
+  "reponses": {
+    "A": "<p>Dans la barre d'outils</p>",
+    "B": "<p>Dans le menu concerné</p>",
+    "C": "<p>Dans les préférences</p>",
+    "D": "<p>N'existe pas</p>"
+  },
+  "reponseCorrecte": "B",
+  "feedbackPedagogique": "Votre réponse est correcte. Lancer un diaporama est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "POWERPOINT-N1-DIFF-C16"
+  ],
+  "difficulty": 42,
+  "discrimination": 1.2,
+  "guessing": 0.25
+}

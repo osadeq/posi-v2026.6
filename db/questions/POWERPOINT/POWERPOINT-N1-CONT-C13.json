@@ -1,0 +1,17 @@
+{
+  "question": "<p>Où trouver l'option pour insérer des formes ?</p>",
+  "reponses": {
+    "A": "<p>Dans la barre d'outils</p>",
+    "B": "<p>Dans le menu concerné</p>",
+    "C": "<p>Dans les préférences</p>",
+    "D": "<p>N'existe pas</p>"
+  },
+  "reponseCorrecte": "B",
+  "feedbackPedagogique": "Votre réponse est correcte. Insérer des formes est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "POWERPOINT-N1-CONT-C13"
+  ],
+  "difficulty": 44,
+  "discrimination": 1.2,
+  "guessing": 0.25
+}

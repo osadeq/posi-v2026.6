@@ -1,0 +1,17 @@
+{
+  "question": "<p>Pour présenter à distance via teams/zoom, quel raccourci est utile ?</p>",
+  "reponses": {
+    "A": "<p>Ctrl+V</p>",
+    "B": "<p>Ctrl+C</p>",
+    "C": "<p>Celui qui correspond à l'action</p>",
+    "D": "<p>Aucun</p>"
+  },
+  "reponseCorrecte": "C",
+  "feedbackPedagogique": "Votre réponse est correcte. Présenter à distance via Teams/Zoom est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "POWERPOINT-N2-DIFF-C19"
+  ],
+  "difficulty": 57,
+  "discrimination": 1.5,
+  "guessing": 0.25
+}

@@ -1,0 +1,17 @@
+{
+  "question": "<p>Où trouver l'option pour ouvrir powerpoint et créer une présentation ?</p>",
+  "reponses": {
+    "A": "<p>Dans le menu concerné</p>",
+    "B": "<p>Dans les préférences</p>",
+    "C": "<p>Dans la barre d'outils</p>",
+    "D": "<p>N'existe pas</p>"
+  },
+  "reponseCorrecte": "A",
+  "feedbackPedagogique": "Votre réponse est correcte. Ouvrir PowerPoint et créer une présentation est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "POWERPOINT-N1-ENV-C01"
+  ],
+  "difficulty": 44,
+  "discrimination": 1.2,
+  "guessing": 0.25
+}

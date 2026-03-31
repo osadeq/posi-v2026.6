@@ -1,0 +1,17 @@
+{
+  "question": "<p>Quelle est la bonne méthode pour naviguer dans le calendrier ?</p>",
+  "reponses": {
+    "A": "<p>Ce n'est pas possible</p>",
+    "B": "<p>Via le menu approprié</p>",
+    "C": "<p>Via le clavier</p>",
+    "D": "<p>Via la souris uniquement</p>"
+  },
+  "reponseCorrecte": "B",
+  "feedbackPedagogique": "Votre réponse est correcte. Naviguer dans le calendrier est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "OUTLOOK-N1-CAL-C15"
+  ],
+  "difficulty": 46,
+  "discrimination": 1.2,
+  "guessing": 0.25
+}

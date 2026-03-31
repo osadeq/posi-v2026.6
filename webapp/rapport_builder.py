@@ -15,8 +15,15 @@ def build_auto_rapport(data):
     niveau_id = data.get('niveau', '')
     reponses = data.get('reponses', [])
 
-    level_map = {'n1': 'EXCEL-INIT', 'n2': 'EXCEL-INTER', 'n3': 'EXCEL-PERF'}
-    prog_id = level_map.get(niveau_id, 'EXCEL-INIT')
+    # Détermination dynamique du programme recommandé
+    base_prog = formation_id.upper()
+    level_suffix = {'n1': 'INIT', 'n2': 'INTER', 'n3': 'PERF'}
+    
+    # Word, PPT, et Outlook utilisent INTRO au lieu de INIT pour le niveau 1
+    if formation_id.lower() in ['word', 'powerpoint', 'outlook'] and niveau_id == 'n1':
+        prog_id = f"{base_prog}-INTRO"
+    else:
+        prog_id = f"{base_prog}-{level_suffix.get(niveau_id, 'INIT')}"
 
     prog_path = os.path.join(DB_DIR, 'programmes.json')
     all_progs = []
@@ -26,7 +33,8 @@ def build_auto_rapport(data):
 
     target_prog = next((p for p in all_progs if p['id'] == prog_id), None)
     if not target_prog and all_progs:
-        target_prog = all_progs[0]
+        # Fallback intelligent
+        target_prog = next((p for p in all_progs if p['id'].startswith(base_prog)), all_progs[0])
     elif not target_prog:
         target_prog = {}
 
@@ -36,21 +44,29 @@ def build_auto_rapport(data):
         with open(db_path, 'r', encoding='utf-8') as f:
             database = json.load(f)
 
-    # Charger database.json pour accéder aux intitulés des compétences
+    # Charger database.json pour accéder aux intitulés des compétences et construire la map des domaines
     comp_intitles = {}
+    domaines_map = {'AUTRE': {'id': 'UNK', 'nom': 'Autres'}}
+    
     for formation_item in database.get('formations', []):
-        for niveau_item in formation_item.get('niveaux', []):
-            for domaine in niveau_item.get('domaines', []):
-                for comp in domaine.get('competences', []):
-                    comp_intitles[comp.get('code', '')] = comp.get('nom', '')
-
-    domaines_map = {
-        'ENV': {'id': 'D1', 'nom': 'Environnement / Méthodes'},
-        'CALCUL': {'id': 'D2', 'nom': 'Calculs & Formules'},
-        'MFORME': {'id': 'D3', 'nom': 'Mise en forme'},
-        'GDONNEES': {'id': 'D4', 'nom': 'Gestion des données'},
-        'AUTRE': {'id': 'UNK', 'nom': 'Autres'}
-    }
+        if formation_item['id'].lower() == formation_id.lower():
+            # Construction de la map des domaines pour ce logiciel spécifique
+            d_idx = 1
+            for niveau_item in formation_item.get('niveaux', []):
+                for domaine in niveau_item.get('domaines', []):
+                    # Trouver le code du domaine via une de ses compétences
+                    for comp in domaine.get('competences', []):
+                        comp_code = comp.get('code', '')
+                        comp_intitles[comp_code] = comp.get('nom', '')
+                        parts = comp_code.split('-')
+                        if len(parts) > 2:
+                            dom_code = parts[2]
+                            if dom_code not in domaines_map:
+                                domaines_map[dom_code] = {
+                                    'id': f'D{d_idx}',
+                                    'nom': domaine.get('nom', dom_code)
+                                }
+                                d_idx += 1
 
     # "Besoins" = Souhait Oui et Maitrise != Acquise
     reponses_a_former = [r for r in reponses if r.get('souhait') == 'Oui' and r.get('maitrise') != 'Acquise']

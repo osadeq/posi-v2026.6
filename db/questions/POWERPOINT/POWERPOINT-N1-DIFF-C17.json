@@ -1,0 +1,17 @@
+{
+  "question": "<p>Où trouver l'option pour naviguer pendant la présentation ?</p>",
+  "reponses": {
+    "A": "<p>Dans la barre d'outils</p>",
+    "B": "<p>Dans les préférences</p>",
+    "C": "<p>N'existe pas</p>",
+    "D": "<p>Dans le menu concerné</p>"
+  },
+  "reponseCorrecte": "D",
+  "feedbackPedagogique": "Votre réponse est correcte. Naviguer pendant la présentation est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "POWERPOINT-N1-DIFF-C17"
+  ],
+  "difficulty": 44,
+  "discrimination": 1.2,
+  "guessing": 0.25
+}

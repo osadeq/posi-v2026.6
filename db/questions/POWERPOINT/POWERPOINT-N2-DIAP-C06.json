@@ -1,0 +1,17 @@
+{
+  "question": "<p>Pour créer des sections, quel raccourci est utile ?</p>",
+  "reponses": {
+    "A": "<p>Ctrl+C</p>",
+    "B": "<p>Celui qui correspond à l'action</p>",
+    "C": "<p>Ctrl+V</p>",
+    "D": "<p>Aucun</p>"
+  },
+  "reponseCorrecte": "B",
+  "feedbackPedagogique": "Votre réponse est correcte. Créer des sections est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "POWERPOINT-N2-DIAP-C06"
+  ],
+  "difficulty": 52,
+  "discrimination": 1.5,
+  "guessing": 0.25
+}

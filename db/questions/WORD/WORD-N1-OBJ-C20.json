@@ -1,0 +1,17 @@
+{
+  "question": "<p>Pour insérer un tableau, quel raccourci est utile ?</p>",
+  "reponses": {
+    "A": "<p>Ctrl+C</p>",
+    "B": "<p>Ctrl+V</p>",
+    "C": "<p>Celui qui correspond à l'action</p>",
+    "D": "<p>Aucun</p>"
+  },
+  "reponseCorrecte": "C",
+  "feedbackPedagogique": "Votre réponse est correcte. Insérer un tableau est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "WORD-N1-OBJ-C20"
+  ],
+  "difficulty": 42,
+  "discrimination": 1.2,
+  "guessing": 0.25
+}

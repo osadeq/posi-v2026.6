@@ -1,0 +1,17 @@
+{
+  "question": "<p>Pour répondre et transférer, quel raccourci est utile ?</p>",
+  "reponses": {
+    "A": "<p>Ctrl+V</p>",
+    "B": "<p>Celui qui correspond à l'action</p>",
+    "C": "<p>Ctrl+C</p>",
+    "D": "<p>Aucun</p>"
+  },
+  "reponseCorrecte": "B",
+  "feedbackPedagogique": "Votre réponse est correcte. Répondre et transférer est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "OUTLOOK-N1-MESS-C08"
+  ],
+  "difficulty": 42,
+  "discrimination": 1.2,
+  "guessing": 0.25
+}

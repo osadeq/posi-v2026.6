@@ -1,0 +1,17 @@
+{
+  "question": "<p>Où trouver l'option pour joindre un fichier ?</p>",
+  "reponses": {
+    "A": "<p>Dans les préférences</p>",
+    "B": "<p>Dans la barre d'outils</p>",
+    "C": "<p>N'existe pas</p>",
+    "D": "<p>Dans le menu concerné</p>"
+  },
+  "reponseCorrecte": "D",
+  "feedbackPedagogique": "Votre réponse est correcte. Joindre un fichier est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "OUTLOOK-N1-MESS-C09"
+  ],
+  "difficulty": 43,
+  "discrimination": 1.2,
+  "guessing": 0.25
+}

@@ -1,0 +1,17 @@
+{
+  "question": "<p>Où trouver l'option pour utiliser les styles de paragraphes ?</p>",
+  "reponses": {
+    "A": "<p>Dans le menu concerné</p>",
+    "B": "<p>Dans les préférences</p>",
+    "C": "<p>Dans la barre d'outils</p>",
+    "D": "<p>N'existe pas</p>"
+  },
+  "reponseCorrecte": "A",
+  "feedbackPedagogique": "Votre réponse est correcte. Utiliser les styles de paragraphes est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "WORD-N2-SAISIE-C05"
+  ],
+  "difficulty": 52,
+  "discrimination": 1.4,
+  "guessing": 0.25
+}

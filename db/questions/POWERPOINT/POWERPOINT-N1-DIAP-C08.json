@@ -1,0 +1,17 @@
+{
+  "question": "<p>Quelle est la bonne méthode pour modifier la police et la taille ?</p>",
+  "reponses": {
+    "A": "<p>Ce n'est pas possible</p>",
+    "B": "<p>Via le menu approprié</p>",
+    "C": "<p>Via la souris uniquement</p>",
+    "D": "<p>Via le clavier</p>"
+  },
+  "reponseCorrecte": "B",
+  "feedbackPedagogique": "Votre réponse est correcte. Modifier la police et la taille est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "POWERPOINT-N1-DIAP-C08"
+  ],
+  "difficulty": 40,
+  "discrimination": 1.2,
+  "guessing": 0.25
+}

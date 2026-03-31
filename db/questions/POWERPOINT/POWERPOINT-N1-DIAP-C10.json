@@ -1,0 +1,17 @@
+{
+  "question": "<p>Quelle est la bonne méthode pour modifier les couleurs d'arrière-plan ?</p>",
+  "reponses": {
+    "A": "<p>Via le clavier</p>",
+    "B": "<p>Via le menu approprié</p>",
+    "C": "<p>Via la souris uniquement</p>",
+    "D": "<p>Ce n'est pas possible</p>"
+  },
+  "reponseCorrecte": "B",
+  "feedbackPedagogique": "Votre réponse est correcte. Modifier les couleurs d'arrière-plan est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "POWERPOINT-N1-DIAP-C10"
+  ],
+  "difficulty": 39,
+  "discrimination": 1.2,
+  "guessing": 0.25
+}

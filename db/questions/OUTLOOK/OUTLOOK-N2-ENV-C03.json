@@ -1,0 +1,17 @@
+{
+  "question": "<p>Quelle est la bonne méthode pour configurer les options de messagerie ?</p>",
+  "reponses": {
+    "A": "<p>Via le menu approprié</p>",
+    "B": "<p>Via la souris uniquement</p>",
+    "C": "<p>Ce n'est pas possible</p>",
+    "D": "<p>Via le clavier</p>"
+  },
+  "reponseCorrecte": "A",
+  "feedbackPedagogique": "Votre réponse est correcte. Configurer les options de messagerie est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "OUTLOOK-N2-ENV-C03"
+  ],
+  "difficulty": 55,
+  "discrimination": 1.5,
+  "guessing": 0.25
+}

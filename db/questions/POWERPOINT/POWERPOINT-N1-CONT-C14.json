@@ -1,0 +1,17 @@
+{
+  "question": "<p>Quelle est la bonne méthode pour créer un smartart ?</p>",
+  "reponses": {
+    "A": "<p>Via le clavier</p>",
+    "B": "<p>Via la souris uniquement</p>",
+    "C": "<p>Ce n'est pas possible</p>",
+    "D": "<p>Via le menu approprié</p>"
+  },
+  "reponseCorrecte": "D",
+  "feedbackPedagogique": "Votre réponse est correcte. Créer un SmartArt est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "POWERPOINT-N1-CONT-C14"
+  ],
+  "difficulty": 40,
+  "discrimination": 1.2,
+  "guessing": 0.25
+}

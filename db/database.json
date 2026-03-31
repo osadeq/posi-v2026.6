@@ -3068,6 +3068,2740 @@
           ]
         }
       }
+    },
+    {
+      "id": "word",
+      "nom": "Word",
+      "description": "Traitement de texte Microsoft Word",
+      "niveaux": [
+        {
+          "id": "n1",
+          "nom": "Initiation",
+          "score_min": 1,
+          "score_max": 350,
+          "niveau_tosa": "Initial",
+          "domaines": [
+            {
+              "id": "env",
+              "nom": "Environnement / Méthodes",
+              "competences": [
+                {
+                  "id": "WORD-N1-ENV-C01",
+                  "code": "WORD-N1-ENV-C01",
+                  "nom": "Ouvrir un document Word"
+                },
+                {
+                  "id": "WORD-N1-ENV-C02",
+                  "code": "WORD-N1-ENV-C02",
+                  "nom": "Enregistrer un document Word"
+                },
+                {
+                  "id": "WORD-N1-ENV-C03",
+                  "code": "WORD-N1-ENV-C03",
+                  "nom": "Imprimer un document Word"
+                },
+                {
+                  "id": "WORD-N1-ENV-C04",
+                  "code": "WORD-N1-ENV-C04",
+                  "nom": "Identifier les onglets du ruban"
+                },
+                {
+                  "id": "WORD-N1-ENV-C05",
+                  "code": "WORD-N1-ENV-C05",
+                  "nom": "Utiliser l'aide et les fonctions de recherche"
+                },
+                {
+                  "id": "WORD-N1-ENV-C06",
+                  "code": "WORD-N1-ENV-C06",
+                  "nom": "Naviguer dans un document (scroll, touches clavier)"
+                }
+              ]
+            },
+            {
+              "id": "saisie",
+              "nom": "Saisie et mise en forme du texte",
+              "competences": [
+                {
+                  "id": "WORD-N1-SAISIE-C07",
+                  "code": "WORD-N1-SAISIE-C07",
+                  "nom": "Saisir du texte simple"
+                },
+                {
+                  "id": "WORD-N1-SAISIE-C08",
+                  "code": "WORD-N1-SAISIE-C08",
+                  "nom": "Sélectionner du texte"
+                },
+                {
+                  "id": "WORD-N1-SAISIE-C09",
+                  "code": "WORD-N1-SAISIE-C09",
+                  "nom": "Copier, couper et coller du texte"
+                },
+                {
+                  "id": "WORD-N1-SAISIE-C10",
+                  "code": "WORD-N1-SAISIE-C10",
+                  "nom": "Utiliser la poignée de recopie"
+                },
+                {
+                  "id": "WORD-N1-SAISIE-C11",
+                  "code": "WORD-N1-SAISIE-C11",
+                  "nom": "Modifier la police et la taille du texte"
+                },
+                {
+                  "id": "WORD-N1-SAISIE-C12",
+                  "code": "WORD-N1-SAISIE-C12",
+                  "nom": "Appliquer des styles de caractère (gras, italique, souligné)"
+                },
+                {
+                  "id": "WORD-N1-SAISIE-C13",
+                  "code": "WORD-N1-SAISIE-C13",
+                  "nom": "Modifier la couleur du texte et du surlignage"
+                },
+                {
+                  "id": "WORD-N1-SAISIE-C14",
+                  "code": "WORD-N1-SAISIE-C14",
+                  "nom": "Utiliser le correcteur orthographique"
+                }
+              ]
+            },
+            {
+              "id": "miseenpage",
+              "nom": "Mise en page",
+              "competences": [
+                {
+                  "id": "WORD-N1-MEP-C15",
+                  "code": "WORD-N1-MEP-C15",
+                  "nom": "Modifier les marges"
+                },
+                {
+                  "id": "WORD-N1-MEP-C16",
+                  "code": "WORD-N1-MEP-C16",
+                  "nom": "Changer l'orientation de la page"
+                },
+                {
+                  "id": "WORD-N1-MEP-C17",
+                  "code": "WORD-N1-MEP-C17",
+                  "nom": "Insérer un saut de page"
+                },
+                {
+                  "id": "WORD-N1-MEP-C18",
+                  "code": "WORD-N1-MEP-C18",
+                  "nom": "Modifier l'alignement des paragraphes"
+                },
+                {
+                  "id": "WORD-N1-MEP-C19",
+                  "code": "WORD-N1-MEP-C19",
+                  "nom": "Modifier l'interligne"
+                }
+              ]
+            },
+            {
+              "id": "objets",
+              "nom": "Insertion d'objets",
+              "competences": [
+                {
+                  "id": "WORD-N1-OBJ-C20",
+                  "code": "WORD-N1-OBJ-C20",
+                  "nom": "Insérer une image"
+                },
+                {
+                  "id": "WORD-N1-OBJ-C21",
+                  "code": "WORD-N1-OBJ-C21",
+                  "nom": "Insérer un tableau simple"
+                },
+                {
+                  "id": "WORD-N1-OBJ-C22",
+                  "code": "WORD-N1-OBJ-C22",
+                  "nom": "Insérer une forme simple"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "nom": "Intermédiaire",
+          "score_min": 351,
+          "score_max": 550,
+          "niveau_tosa": "Basique",
+          "domaines": [
+            {
+              "id": "env",
+              "nom": "Environnement / Méthodes",
+              "competences": [
+                {
+                  "id": "WORD-N2-ENV-C01",
+                  "code": "WORD-N2-ENV-C01",
+                  "nom": "Personnaliser la barre d'accès rapide"
+                },
+                {
+                  "id": "WORD-N2-ENV-C02",
+                  "code": "WORD-N2-ENV-C02",
+                  "nom": "Utiliser les modes d'affichage (lecture, page web, ébauche)"
+                },
+                {
+                  "id": "WORD-N2-ENV-C03",
+                  "code": "WORD-N2-ENV-C03",
+                  "nom": "Enregistrer au format PDF"
+                },
+                {
+                  "id": "WORD-N2-ENV-C04",
+                  "code": "WORD-N2-ENV-C04",
+                  "nom": "Protéger un document (lecture seule, mot de passe)"
+                }
+              ]
+            },
+            {
+              "id": "saisie",
+              "nom": "Saisie et mise en forme du texte",
+              "competences": [
+                {
+                  "id": "WORD-N2-SAISIE-C05",
+                  "code": "WORD-N2-SAISIE-C05",
+                  "nom": "Utiliser les styles de paragraphe"
+                },
+                {
+                  "id": "WORD-N2-SAISIE-C06",
+                  "code": "WORD-N2-SAISIE-C06",
+                  "nom": "Créer et modifier des listes à puces et numérotées"
+                },
+                {
+                  "id": "WORD-N2-SAISIE-C07",
+                  "code": "WORD-N2-SAISIE-C07",
+                  "nom": "Utiliser la recherche et remplacer"
+                },
+                {
+                  "id": "WORD-N2-SAISIE-C08",
+                  "code": "WORD-N2-SAISIE-C08",
+                  "nom": "Gérer les renvois à la ligne automatiques"
+                },
+                {
+                  "id": "WORD-N2-SAISIE-C09",
+                  "code": "WORD-N2-SAISIE-C09",
+                  "nom": "Insérer des en-têtes et pieds de page"
+                },
+                {
+                  "id": "WORD-N2-SAISIE-C10",
+                  "code": "WORD-N2-SAISIE-C10",
+                  "nom": "Numéroter les pages"
+                }
+              ]
+            },
+            {
+              "id": "miseenpage",
+              "nom": "Mise en page",
+              "competences": [
+                {
+                  "id": "WORD-N2-MEP-C11",
+                  "code": "WORD-N2-MEP-C11",
+                  "nom": "Insérer des colonnes"
+                },
+                {
+                  "id": "WORD-N2-MEP-C12",
+                  "code": "WORD-N2-MEP-C12",
+                  "nom": "Insérer un saut de colonne"
+                },
+                {
+                  "id": "WORD-N2-MEP-C13",
+                  "code": "WORD-N2-MEP-C13",
+                  "nom": "Gérer les tabulations"
+                },
+                {
+                  "id": "WORD-N2-MEP-C14",
+                  "code": "WORD-N2-MEP-C14",
+                  "nom": "Utiliser les retraits et espacements"
+                },
+                {
+                  "id": "WORD-N2-MEP-C15",
+                  "code": "WORD-N2-MEP-C15",
+                  "nom": "Créer une page de garde"
+                }
+              ]
+            },
+            {
+              "id": "objets",
+              "nom": "Insertion d'objets",
+              "competences": [
+                {
+                  "id": "WORD-N2-OBJ-C16",
+                  "code": "WORD-N2-OBJ-C16",
+                  "nom": "Modifier la taille d'une image"
+                },
+                {
+                  "id": "WORD-N2-OBJ-C17",
+                  "code": "WORD-N2-OBJ-C17",
+                  "nom": "Modifier le mode de wrapping du texte autour des images"
+                },
+                {
+                  "id": "WORD-N2-OBJ-C18",
+                  "code": "WORD-N2-OBJ-C18",
+                  "nom": "Modifier le style d'un tableau"
+                },
+                {
+                  "id": "WORD-N2-OBJ-C19",
+                  "code": "WORD-N2-OBJ-C19",
+                  "nom": "Insérer un graphique SmartArt"
+                }
+              ]
+            },
+            {
+              "id": "publipostage",
+              "nom": "Publipostage et longs documents",
+              "competences": [
+                {
+                  "id": "WORD-N2-PUB-C20",
+                  "code": "WORD-N2-PUB-C20",
+                  "nom": "Créer un document maître avec sous-documents"
+                },
+                {
+                  "id": "WORD-N2-PUB-C21",
+                  "code": "WORD-N2-PUB-C21",
+                  "nom": "Insérer une table des matières automatique"
+                },
+                {
+                  "id": "WORD-N2-PUB-C22",
+                  "code": "WORD-N2-PUB-C22",
+                  "nom": "Gérer les notes de bas de page"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "nom": "Perfectionnement",
+          "score_min": 551,
+          "score_max": 1000,
+          "niveau_tosa": "Opérationnel",
+          "domaines": [
+            {
+              "id": "env",
+              "nom": "Environnement / Méthodes",
+              "competences": [
+                {
+                  "id": "WORD-N3-ENV-C01",
+                  "code": "WORD-N3-ENV-C01",
+                  "nom": "Créer des modèles personnalisés"
+                },
+                {
+                  "id": "WORD-N3-ENV-C02",
+                  "code": "WORD-N3-ENV-C02",
+                  "nom": "Utiliser les macros simples"
+                },
+                {
+                  "id": "WORD-N3-ENV-C03",
+                  "code": "WORD-N3-ENV-C03",
+                  "nom": "Comparer et fusionner des documents"
+                },
+                {
+                  "id": "WORD-N3-ENV-C04",
+                  "code": "WORD-N3-ENV-C04",
+                  "nom": "Gérer les versions de documents"
+                }
+              ]
+            },
+            {
+              "id": "saisie",
+              "nom": "Saisie et mise en forme du texte",
+              "competences": [
+                {
+                  "id": "WORD-N3-SAISIE-C05",
+                  "code": "WORD-N3-SAISIE-C05",
+                  "nom": "Créer et gérer des styles personnalisés"
+                },
+                {
+                  "id": "WORD-N3-SAISIE-C06",
+                  "code": "WORD-N3-SAISIE-C06",
+                  "nom": "Utiliser les styles de liste multilingues"
+                },
+                {
+                  "id": "WORD-N3-SAISIE-C07",
+                  "code": "WORD-N3-SAISIE-C07",
+                  "nom": "Insérer des champs dynamiques (date, numéro de page)"
+                },
+                {
+                  "id": "WORD-N3-SAISIE-C08",
+                  "code": "WORD-N3-SAISIE-C08",
+                  "nom": "Créer un document réutilisable avec contrôles de contenu"
+                }
+              ]
+            },
+            {
+              "id": "miseenpage",
+              "nom": "Mise en page",
+              "competences": [
+                {
+                  "id": "WORD-N3-MEP-C09",
+                  "code": "WORD-N3-MEP-C09",
+                  "nom": "Créer des sections avec mise en page différente"
+                },
+                {
+                  "id": "WORD-N3-MEP-C10",
+                  "code": "WORD-N3-MEP-C10",
+                  "nom": "Gérer les en-têtes/pieds de page par section"
+                },
+                {
+                  "id": "WORD-N3-MEP-C11",
+                  "code": "WORD-N3-MEP-C11",
+                  "nom": "Utiliser les repères de texte et liens hypertextes"
+                },
+                {
+                  "id": "WORD-N3-MEP-C12",
+                  "code": "WORD-N3-MEP-C12",
+                  "nom": "Créer un index automatique"
+                }
+              ]
+            },
+            {
+              "id": "objets",
+              "nom": "Insertion d'objets",
+              "competences": [
+                {
+                  "id": "WORD-N3-OBJ-C13",
+                  "code": "WORD-N3-OBJ-C13",
+                  "nom": "Insérer et modifier des équations mathématiques"
+                },
+                {
+                  "id": "WORD-N3-OBJ-C14",
+                  "code": "WORD-N3-OBJ-C14",
+                  "nom": "Insérer des graphiques Excel liés"
+                },
+                {
+                  "id": "WORD-N3-OBJ-C15",
+                  "code": "WORD-N3-OBJ-C15",
+                  "nom": "Créer des organigrammes complexes"
+                },
+                {
+                  "id": "WORD-N3-OBJ-C16",
+                  "code": "WORD-N3-OBJ-C16",
+                  "nom": "Insérer des captures d'écran"
+                }
+              ]
+            },
+            {
+              "id": "publipostage",
+              "nom": "Publipostage et longs documents",
+              "competences": [
+                {
+                  "id": "WORD-N3-PUB-C17",
+                  "code": "WORD-N3-PUB-C17",
+                  "nom": "Créer un publipostage avec source de données Excel"
+                },
+                {
+                  "id": "WORD-N3-PUB-C18",
+                  "code": "WORD-N3-PUB-C18",
+                  "nom": "Personnaliser les champs de fusion"
+                },
+                {
+                  "id": "WORD-N3-PUB-C19",
+                  "code": "WORD-N3-PUB-C19",
+                  "nom": "Insérer une table des illustrations"
+                },
+                {
+                  "id": "WORD-N3-PUB-C20",
+                  "code": "WORD-N3-PUB-C20",
+                  "nom": "Créer des références croisées dynamiques"
+                },
+                {
+                  "id": "WORD-N3-PUB-C21",
+                  "code": "WORD-N3-PUB-C21",
+                  "nom": "Gérer les citations et bibliographie"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "positionnements": {
+        "autoPositionnement": {
+          "description": "Questionnaire d'auto-évaluation par compétences",
+          "niveaux": [
+            {
+              "id": "n1",
+              "nom": "Initiation",
+              "competences": [
+                {
+                  "code": "WORD-N1-ENV-C01",
+                  "nom": "Naviguer dans l'environnement Word",
+                  "reponses": {
+                    "maitrise": [
+                      "Aucune",
+                      "Moyenne",
+                      "Acquise"
+                    ],
+                    "souhait": [
+                      "Oui",
+                      "Non"
+                    ]
+                  }
+                },
+                {
+                  "code": "WORD-N1-ENV-C02",
+                  "nom": "Utiliser la barre d'accès rapide",
+                  "reponses": {
+                    "maitrise": [
+                      "Aucune",
+                      "Moyenne",
+                      "Acquise"
+                    ],
+                    "souhait": [
+                      "Oui",
+                      "Non"
+                    ]
+                  }
+                },
+                {
+                  "code": "WORD-N1-ENV-C03",
+                  "nom": "Gérer les fichiers",
+                  "reponses": {
+                    "maitrise": [
+                      "Aucune",
+                      "Moyenne",
+                      "Acquise"
+                    ],
+                    "souhait": [
+                      "Oui",
+                      "Non"
+                    ]
+                  }
+                },
+                {
+                  "code": "WORD-N1-ENV-C04",
+                  "nom": "Les différents modes d'affichage",
+                  "reponses": {
+                    "maitrise": [
+                      "Aucune",
+                      "Moyenne",
+                      "Acquise"
+                    ],
+                    "souhait": [
+                      "Oui",
+                      "Non"
+                    ]
+                  }
+                },
+                {
+                  "code": "WORD-N1-SAISIE-C07",
+                  "nom": "Saisir et modifier du texte",
+                  "reponses": {
+                    "maitrise": [
+                      "Aucune",
+                      "Moyenne",
+                      "Acquise"
+                    ],
+                    "souhait": [
+                      "Oui",
+                      "Non"
+                    ]
+                  }
+                },
+                {
+                  "code": "WORD-N1-SAISIE-C08",
+                  "nom": "Sélectionner du texte",
+                  "reponses": {
+                    "maitrise": [
+                      "Aucune",
+                      "Moyenne",
+                      "Acquise"
+                    ],
+                    "souhait": [
+                      "Oui",
+                      "Non"
+                    ]
+                  }
+                },
+                {
+                  "code": "WORD-N1-SAISIE-C09",
+                  "nom": "Couper, copier, coller",
+                  "reponses": {
+                    "maitrise": [
+                      "Aucune",
+                      "Moyenne",
+                      "Acquise"
+                    ],
+                    "souhait": [
+                      "Oui",
+                      "Non"
+                    ]
+                  }
+                },
+                {
+                  "code": "WORD-N1-MEP-C15",
+                  "nom": "Paramétrer les marges",
+                  "reponses": {
+                    "maitrise": [
+                      "Aucune",
+                      "Moyenne",
+                      "Acquise"
+                    ],
+                    "souhait": [
+                      "Oui",
+                      "Non"
+                    ]
+                  }
+                },
+                {
+                  "code": "WORD-N1-MEP-C16",
+                  "nom": "Orientation des pages",
+                  "reponses": {
+                    "maitrise": [
+                      "Aucune",
+                      "Moyenne",
+                      "Acquise"
+                    ],
+                    "souhait": [
+                      "Oui",
+                      "Non"
+                    ]
+                  }
+                },
+                {
+                  "code": "WORD-N1-OBJ-C20",
+                  "nom": "Insérer un tableau",
+                  "reponses": {
+                    "maitrise": [
+                      "Aucune",
+                      "Moyenne",
+                      "Acquise"
+                    ],
+                    "souhait": [
+                      "Oui",
+                      "Non"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n2",
+              "nom": "Intermédiaire",
+              "competences": [
+                {
+                  "code": "WORD-N2-ENV-C01",
+                  "nom": "Personnaliser le ruban",
+                  "reponses": {
+                    "maitrise": [
+                      "Aucune",
+                      "Moyenne",
+                      "Acquise"
+                    ],
+                    "souhait": [
+                      "Oui",
+                      "Non"
+                    ]
+                  }
+                },
+                {
+                  "code": "WORD-N2-ENV-C02",
+                  "nom": "Utiliser les raccourcis clavier",
+                  "reponses": {
+                    "maitrise": [
+                      "Aucune",
+                      "Moyenne",
+                      "Acquise"
+                    ],
+                    "souhait": [
+                      "Oui",
+                      "Non"
+                    ]
+                  }
+                },
+                {
+                  "code": "WORD-N2-SAISIE-C05",
+                  "nom": "Utiliser les styles",
+                  "reponses": {
+                    "maitrise": [
+                      "Aucune",
+                      "Moyenne",
+                      "Acquise"
+                    ],
+                    "souhait": [
+                      "Oui",
+                      "Non"
+                    ]
+                  }
+                },
+                {
+                  "code": "WORD-N2-MEP-C11",
+                  "nom": "Créer des colonnes",
+                  "reponses": {
+                    "maitrise": [
+                      "Aucune",
+                      "Moyenne",
+                      "Acquise"
+                    ],
+                    "souhait": [
+                      "Oui",
+                      "Non"
+                    ]
+                  }
+                },
+                {
+                  "code": "WORD-N2-OBJ-C16",
+                  "nom": "Mettre en forme un tableau",
+                  "reponses": {
+                    "maitrise": [
+                      "Aucune",
+                      "Moyenne",
+                      "Acquise"
+                    ],
+                    "souhait": [
+                      "Oui",
+                      "Non"
+                    ]
+                  }
+                },
+                {
+                  "code": "WORD-N2-PUB-C21",
+                  "nom": "Créer une table des matières",
+                  "reponses": {
+                    "maitrise": [
+                      "Aucune",
+                      "Moyenne",
+                      "Acquise"
+                    ],
+                    "souhait": [
+                      "Oui",
+                      "Non"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n3",
+              "nom": "Perfectionnement",
+              "competences": [
+                {
+                  "code": "WORD-N3-ENV-C01",
+                  "nom": "Options avancées",
+                  "reponses": {
+                    "maitrise": [
+                      "Aucune",
+                      "Moyenne",
+                      "Acquise"
+                    ],
+                    "souhait": [
+                      "Oui",
+                      "Non"
+                    ]
+                  }
+                },
+                {
+                  "code": "WORD-N3-PUB-C17",
+                  "nom": "Effectuer un publipostage",
+                  "reponses": {
+                    "maitrise": [
+                      "Aucune",
+                      "Moyenne",
+                      "Acquise"
+                    ],
+                    "souhait": [
+                      "Oui",
+                      "Non"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "testPositionnement": {
+          "description": "Test d'évaluation par questions",
+          "niveaux": [
+            {
+              "id": "n1",
+              "nom": "Initiation",
+              "questions": [
+                {
+                  "id": "WORD-N1-ENV-C01",
+                  "contenu": "WORD-N1-ENV-C01.json",
+                  "formationId": "WORD",
+                  "competencesCibles": [
+                    "WORD-N1-ENV-C01"
+                  ]
+                },
+                {
+                  "id": "WORD-N1-ENV-C02",
+                  "contenu": "WORD-N1-ENV-C02.json",
+                  "formationId": "WORD",
+                  "competencesCibles": [
+                    "WORD-N1-ENV-C02"
+                  ]
+                },
+                {
+                  "id": "WORD-N1-ENV-C03",
+                  "contenu": "WORD-N1-ENV-C03.json",
+                  "formationId": "WORD",
+                  "competencesCibles": [
+                    "WORD-N1-ENV-C03"
+                  ]
+                },
+                {
+                  "id": "WORD-N1-ENV-C04",
+                  "contenu": "WORD-N1-ENV-C04.json",
+                  "formationId": "WORD",
+                  "competencesCibles": [
+                    "WORD-N1-ENV-C04"
+                  ]
+                },
+                {
+                  "id": "WORD-N1-SAISIE-C07",
+                  "contenu": "WORD-N1-SAISIE-C07.json",
+                  "formationId": "WORD",
+                  "competencesCibles": [
+                    "WORD-N1-SAISIE-C07"
+                  ]
+                },
+                {
+                  "id": "WORD-N1-SAISIE-C08",
+                  "contenu": "WORD-N1-SAISIE-C08.json",
+                  "formationId": "WORD",
+                  "competencesCibles": [
+                    "WORD-N1-SAISIE-C08"
+                  ]
+                },
+                {
+                  "id": "WORD-N1-SAISIE-C09",
+                  "contenu": "WORD-N1-SAISIE-C09.json",
+                  "formationId": "WORD",
+                  "competencesCibles": [
+                    "WORD-N1-SAISIE-C09"
+                  ]
+                },
+                {
+                  "id": "WORD-N1-SAISIE-C10",
+                  "contenu": "WORD-N1-SAISIE-C10.json",
+                  "formationId": "WORD",
+                  "competencesCibles": [
+                    "WORD-N1-SAISIE-C10"
+                  ]
+                },
+                {
+                  "id": "WORD-N1-MEP-C15",
+                  "contenu": "WORD-N1-MEP-C15.json",
+                  "formationId": "WORD",
+                  "competencesCibles": [
+                    "WORD-N1-MEP-C15"
+                  ]
+                },
+                {
+                  "id": "WORD-N1-MEP-C16",
+                  "contenu": "WORD-N1-MEP-C16.json",
+                  "formationId": "WORD",
+                  "competencesCibles": [
+                    "WORD-N1-MEP-C16"
+                  ]
+                },
+                {
+                  "id": "WORD-N1-MEP-C17",
+                  "contenu": "WORD-N1-MEP-C17.json",
+                  "formationId": "WORD",
+                  "competencesCibles": [
+                    "WORD-N1-MEP-C17"
+                  ]
+                },
+                {
+                  "id": "WORD-N1-OBJ-C20",
+                  "contenu": "WORD-N1-OBJ-C20.json",
+                  "formationId": "WORD",
+                  "competencesCibles": [
+                    "WORD-N1-OBJ-C20"
+                  ]
+                },
+                {
+                  "id": "WORD-N1-OBJ-C21",
+                  "contenu": "WORD-N1-OBJ-C21.json",
+                  "formationId": "WORD",
+                  "competencesCibles": [
+                    "WORD-N1-OBJ-C21"
+                  ]
+                },
+                {
+                  "id": "WORD-N1-OBJ-C22",
+                  "contenu": "WORD-N1-OBJ-C22.json",
+                  "formationId": "WORD",
+                  "competencesCibles": [
+                    "WORD-N1-OBJ-C22"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n2",
+              "nom": "Intermédiaire",
+              "questions": [
+                {
+                  "id": "WORD-N2-ENV-C01",
+                  "contenu": "WORD-N2-ENV-C01.json",
+                  "formationId": "WORD",
+                  "competencesCibles": [
+                    "WORD-N2-ENV-C01"
+                  ]
+                },
+                {
+                  "id": "WORD-N2-ENV-C02",
+                  "contenu": "WORD-N2-ENV-C02.json",
+                  "formationId": "WORD",
+                  "competencesCibles": [
+                    "WORD-N2-ENV-C02"
+                  ]
+                },
+                {
+                  "id": "WORD-N2-ENV-C03",
+                  "contenu": "WORD-N2-ENV-C03.json",
+                  "formationId": "WORD",
+                  "competencesCibles": [
+                    "WORD-N2-ENV-C03"
+                  ]
+                },
+                {
+                  "id": "WORD-N2-SAISIE-C05",
+                  "contenu": "WORD-N2-SAISIE-C05.json",
+                  "formationId": "WORD",
+                  "competencesCibles": [
+                    "WORD-N2-SAISIE-C05"
+                  ]
+                },
+                {
+                  "id": "WORD-N2-SAISIE-C06",
+                  "contenu": "WORD-N2-SAISIE-C06.json",
+                  "formationId": "WORD",
+                  "competencesCibles": [
+                    "WORD-N2-SAISIE-C06"
+                  ]
+                },
+                {
+                  "id": "WORD-N2-MEP-C11",
+                  "contenu": "WORD-N2-MEP-C11.json",
+                  "formationId": "WORD",
+                  "competencesCibles": [
+                    "WORD-N2-MEP-C11"
+                  ]
+                },
+                {
+                  "id": "WORD-N2-MEP-C12",
+                  "contenu": "WORD-N2-MEP-C12.json",
+                  "formationId": "WORD",
+                  "competencesCibles": [
+                    "WORD-N2-MEP-C12"
+                  ]
+                },
+                {
+                  "id": "WORD-N2-OBJ-C16",
+                  "contenu": "WORD-N2-OBJ-C16.json",
+                  "formationId": "WORD",
+                  "competencesCibles": [
+                    "WORD-N2-OBJ-C16"
+                  ]
+                },
+                {
+                  "id": "WORD-N2-OBJ-C17",
+                  "contenu": "WORD-N2-OBJ-C17.json",
+                  "formationId": "WORD",
+                  "competencesCibles": [
+                    "WORD-N2-OBJ-C17"
+                  ]
+                },
+                {
+                  "id": "WORD-N2-PUB-C21",
+                  "contenu": "WORD-N2-PUB-C21.json",
+                  "formationId": "WORD",
+                  "competencesCibles": [
+                    "WORD-N2-PUB-C21"
+                  ]
+                },
+                {
+                  "id": "WORD-N2-PUB-C22",
+                  "contenu": "WORD-N2-PUB-C22.json",
+                  "formationId": "WORD",
+                  "competencesCibles": [
+                    "WORD-N2-PUB-C22"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n3",
+              "nom": "Perfectionnement",
+              "questions": [
+                {
+                  "id": "WORD-N3-ENV-C01",
+                  "contenu": "WORD-N3-ENV-C01.json",
+                  "formationId": "WORD",
+                  "competencesCibles": [
+                    "WORD-N3-ENV-C01"
+                  ]
+                },
+                {
+                  "id": "WORD-N3-ENV-C02",
+                  "contenu": "WORD-N3-ENV-C02.json",
+                  "formationId": "WORD",
+                  "competencesCibles": [
+                    "WORD-N3-ENV-C02"
+                  ]
+                },
+                {
+                  "id": "WORD-N3-SAISIE-C05",
+                  "contenu": "WORD-N3-SAISIE-C05.json",
+                  "formationId": "WORD",
+                  "competencesCibles": [
+                    "WORD-N3-SAISIE-C05"
+                  ]
+                },
+                {
+                  "id": "WORD-N3-SAISIE-C06",
+                  "contenu": "WORD-N3-SAISIE-C06.json",
+                  "formationId": "WORD",
+                  "competencesCibles": [
+                    "WORD-N3-SAISIE-C06"
+                  ]
+                },
+                {
+                  "id": "WORD-N3-MEP-C09",
+                  "contenu": "WORD-N3-MEP-C09.json",
+                  "formationId": "WORD",
+                  "competencesCibles": [
+                    "WORD-N3-MEP-C09"
+                  ]
+                },
+                {
+                  "id": "WORD-N3-MEP-C10",
+                  "contenu": "WORD-N3-MEP-C10.json",
+                  "formationId": "WORD",
+                  "competencesCibles": [
+                    "WORD-N3-MEP-C10"
+                  ]
+                },
+                {
+                  "id": "WORD-N3-OBJ-C13",
+                  "contenu": "WORD-N3-OBJ-C13.json",
+                  "formationId": "WORD",
+                  "competencesCibles": [
+                    "WORD-N3-OBJ-C13"
+                  ]
+                },
+                {
+                  "id": "WORD-N3-OBJ-C14",
+                  "contenu": "WORD-N3-OBJ-C14.json",
+                  "formationId": "WORD",
+                  "competencesCibles": [
+                    "WORD-N3-OBJ-C14"
+                  ]
+                },
+                {
+                  "id": "WORD-N3-PUB-C17",
+                  "contenu": "WORD-N3-PUB-C17.json",
+                  "formationId": "WORD",
+                  "competencesCibles": [
+                    "WORD-N3-PUB-C17"
+                  ]
+                },
+                {
+                  "id": "WORD-N3-PUB-C18",
+                  "contenu": "WORD-N3-PUB-C18.json",
+                  "formationId": "WORD",
+                  "competencesCibles": [
+                    "WORD-N3-PUB-C18"
+                  ]
+                },
+                {
+                  "id": "WORD-N3-PUB-C19",
+                  "contenu": "WORD-N3-PUB-C19.json",
+                  "formationId": "WORD",
+                  "competencesCibles": [
+                    "WORD-N3-PUB-C19"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "powerpoint",
+      "nom": "PowerPoint",
+      "description": "Logiciel de présentation Microsoft PowerPoint",
+      "niveaux": [
+        {
+          "id": "n1",
+          "nom": "Initiation",
+          "score_min": 1,
+          "score_max": 350,
+          "niveau_tosa": "Initial",
+          "domaines": [
+            {
+              "id": "env",
+              "nom": "Environnement / Méthodes",
+              "competences": [
+                {
+                  "id": "POWERPOINT-N1-ENV-C01",
+                  "code": "POWERPOINT-N1-ENV-C01",
+                  "nom": "Ouvrir PowerPoint et créer une présentation"
+                },
+                {
+                  "id": "POWERPOINT-N1-ENV-C02",
+                  "code": "POWERPOINT-N1-ENV-C02",
+                  "nom": "Enregistrer une présentation"
+                },
+                {
+                  "id": "POWERPOINT-N1-ENV-C03",
+                  "code": "POWERPOINT-N1-ENV-C03",
+                  "nom": "Identifier les vues (normal, trieur, page de notes)"
+                },
+                {
+                  "id": "POWERPOINT-N1-ENV-C04",
+                  "code": "POWERPOINT-N1-ENV-C04",
+                  "nom": "Naviguer entre les diapositives"
+                }
+              ]
+            },
+            {
+              "id": "diapos",
+              "nom": "Création et mise en forme des diapositives",
+              "competences": [
+                {
+                  "id": "POWERPOINT-N1-DIAP-C05",
+                  "code": "POWERPOINT-N1-DIAP-C05",
+                  "nom": "Ajouter une nouvelle diapositive"
+                },
+                {
+                  "id": "POWERPOINT-N1-DIAP-C06",
+                  "code": "POWERPOINT-N1-DIAP-C06",
+                  "nom": "Changer la mise en page d'une diapositive"
+                },
+                {
+                  "id": "POWERPOINT-N1-DIAP-C07",
+                  "code": "POWERPOINT-N1-DIAP-C07",
+                  "nom": "Saisir du texte dans les zones de contenu"
+                },
+                {
+                  "id": "POWERPOINT-N1-DIAP-C08",
+                  "code": "POWERPOINT-N1-DIAP-C08",
+                  "nom": "Modifier la police et la taille du texte"
+                },
+                {
+                  "id": "POWERPOINT-N1-DIAP-C09",
+                  "code": "POWERPOINT-N1-DIAP-C09",
+                  "nom": "Appliquer un thème à la présentation"
+                },
+                {
+                  "id": "POWERPOINT-N1-DIAP-C10",
+                  "code": "POWERPOINT-N1-DIAP-C10",
+                  "nom": "Modifier la couleur d'arrière-plan"
+                },
+                {
+                  "id": "POWERPOINT-N1-DIAP-C11",
+                  "code": "POWERPOINT-N1-DIAP-C11",
+                  "nom": "Dupliquer et supprimer des diapositives"
+                }
+              ]
+            },
+            {
+              "id": "contenu",
+              "nom": "Contenu multimédia",
+              "competences": [
+                {
+                  "id": "POWERPOINT-N1-CONT-C12",
+                  "code": "POWERPOINT-N1-CONT-C12",
+                  "nom": "Insérer une image dans une diapositive"
+                },
+                {
+                  "id": "POWERPOINT-N1-CONT-C13",
+                  "code": "POWERPOINT-N1-CONT-C13",
+                  "nom": "Redimensionner et déplacer une image"
+                },
+                {
+                  "id": "POWERPOINT-N1-CONT-C14",
+                  "code": "POWERPOINT-N1-CONT-C14",
+                  "nom": "Insérer une forme simple"
+                },
+                {
+                  "id": "POWERPOINT-N1-CONT-C15",
+                  "code": "POWERPOINT-N1-CONT-C15",
+                  "nom": "Insérer un graphique SmartArt simple"
+                }
+              ]
+            },
+            {
+              "id": "diffusion",
+              "nom": "Présentation et diffusion",
+              "competences": [
+                {
+                  "id": "POWERPOINT-N1-DIFF-C16",
+                  "code": "POWERPOINT-N1-DIFF-C16",
+                  "nom": "Lancer un diaporama"
+                },
+                {
+                  "id": "POWERPOINT-N1-DIFF-C17",
+                  "code": "POWERPOINT-N1-DIFF-C17",
+                  "nom": "Naviguer dans le diaporama pendant la présentation"
+                },
+                {
+                  "id": "POWERPOINT-N1-DIFF-C18",
+                  "code": "POWERPOINT-N1-DIFF-C18",
+                  "nom": "Imprimer des documents pour l'assistance"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "nom": "Intermédiaire",
+          "score_min": 351,
+          "score_max": 550,
+          "niveau_tosa": "Basique",
+          "domaines": [
+            {
+              "id": "env",
+              "nom": "Environnement / Méthodes",
+              "competences": [
+                {
+                  "id": "POWERPOINT-N2-ENV-C01",
+                  "code": "POWERPOINT-N2-ENV-C01",
+                  "nom": "Personnaliser le ruban"
+                },
+                {
+                  "id": "POWERPOINT-N2-ENV-C02",
+                  "code": "POWERPOINT-N2-ENV-C02",
+                  "nom": "Enregistrer au format PDF"
+                },
+                {
+                  "id": "POWERPOINT-N2-ENV-C03",
+                  "code": "POWERPOINT-N2-ENV-C03",
+                  "nom": "Protéger une présentation"
+                },
+                {
+                  "id": "POWERPOINT-N2-ENV-C04",
+                  "code": "POWERPOINT-N2-ENV-C04",
+                  "nom": "Utiliser la vue masque de diapositive"
+                }
+              ]
+            },
+            {
+              "id": "diapos",
+              "nom": "Création et mise en forme des diapositives",
+              "competences": [
+                {
+                  "id": "POWERPOINT-N2-DIAP-C05",
+                  "code": "POWERPOINT-N2-DIAP-C05",
+                  "nom": "Modifier le masque des diapositives"
+                },
+                {
+                  "id": "POWERPOINT-N2-DIAP-C06",
+                  "code": "POWERPOINT-N2-DIAP-C06",
+                  "nom": "Créer des sections dans la présentation"
+                },
+                {
+                  "id": "POWERPOINT-N2-DIAP-C07",
+                  "code": "POWERPOINT-N2-DIAP-C07",
+                  "nom": "Utiliser les mises en page personnalisées"
+                },
+                {
+                  "id": "POWERPOINT-N2-DIAP-C08",
+                  "code": "POWERPOINT-N2-DIAP-C08",
+                  "nom": "Aligner et distribuer les objets"
+                },
+                {
+                  "id": "POWERPOINT-N2-DIAP-C09",
+                  "code": "POWERPOINT-N2-DIAP-C09",
+                  "nom": "Régler les transitions entre diapositives"
+                }
+              ]
+            },
+            {
+              "id": "contenu",
+              "nom": "Contenu multimédia et animations",
+              "competences": [
+                {
+                  "id": "POWERPOINT-N2-CONT-C10",
+                  "code": "POWERPOINT-N2-CONT-C10",
+                  "nom": "Recadrer et retoucher une image"
+                },
+                {
+                  "id": "POWERPOINT-N2-CONT-C11",
+                  "code": "POWERPOINT-N2-CONT-C11",
+                  "nom": "Insérer un tableau de données"
+                },
+                {
+                  "id": "POWERPOINT-N2-CONT-C12",
+                  "code": "POWERPOINT-N2-CONT-C12",
+                  "nom": "Insérer un graphique Excel"
+                },
+                {
+                  "id": "POWERPOINT-N2-CONT-C13",
+                  "code": "POWERPOINT-N2-CONT-C13",
+                  "nom": "Modifier un graphique SmartArt"
+                },
+                {
+                  "id": "POWERPOINT-N2-CONT-C14",
+                  "code": "POWERPOINT-N2-CONT-C14",
+                  "nom": "Appliquer des animations simples"
+                },
+                {
+                  "id": "POWERPOINT-N2-CONT-C15",
+                  "code": "POWERPOINT-N2-CONT-C15",
+                  "nom": "Insérer un lien hypertexte"
+                },
+                {
+                  "id": "POWERPOINT-N2-CONT-C16",
+                  "code": "POWERPOINT-N2-CONT-C16",
+                  "nom": "Insérer un organigramme"
+                }
+              ]
+            },
+            {
+              "id": "diffusion",
+              "nom": "Présentation et diffusion",
+              "competences": [
+                {
+                  "id": "POWERPOINT-N2-DIFF-C17",
+                  "code": "POWERPOINT-N2-DIFF-C17",
+                  "nom": "Configurer les options du diaporama"
+                },
+                {
+                  "id": "POWERPOINT-N2-DIFF-C18",
+                  "code": "POWERPOINT-N2-DIFF-C18",
+                  "nom": "Utiliser les outils de présentation (pointeur, annotations)"
+                },
+                {
+                  "id": "POWERPOINT-N2-DIFF-C19",
+                  "code": "POWERPOINT-N2-DIFF-C19",
+                  "nom": "Exporter au format vidéo"
+                },
+                {
+                  "id": "POWERPOINT-N2-DIFF-C20",
+                  "code": "POWERPOINT-N2-DIFF-C20",
+                  "nom": "Préparer des documents de travail à distribuer"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "nom": "Perfectionnement",
+          "score_min": 551,
+          "score_max": 1000,
+          "niveau_tosa": "Opérationnel",
+          "domaines": [
+            {
+              "id": "env",
+              "nom": "Environnement / Méthodes",
+              "competences": [
+                {
+                  "id": "POWERPOINT-N3-ENV-C01",
+                  "code": "POWERPOINT-N3-ENV-C01",
+                  "nom": "Créer des modèles de présentation personnalisés"
+                },
+                {
+                  "id": "POWERPOINT-N3-ENV-C02",
+                  "code": "POWERPOINT-N3-ENV-C02",
+                  "nom": "Utiliser les thèmes personnalisés"
+                },
+                {
+                  "id": "POWERPOINT-N3-ENV-C03",
+                  "code": "POWERPOINT-N3-ENV-C03",
+                  "nom": "Gérer les commentaires et révisions"
+                },
+                {
+                  "id": "POWERPOINT-N3-ENV-C04",
+                  "code": "POWERPOINT-N3-ENV-C04",
+                  "nom": "Comprimer les médias pour la diffusion"
+                }
+              ]
+            },
+            {
+              "id": "diapos",
+              "nom": "Création et mise en forme des diapositives",
+              "competences": [
+                {
+                  "id": "POWERPOINT-N3-DIAP-C05",
+                  "code": "POWERPOINT-N3-DIAP-C05",
+                  "nom": "Créer des diapositives avec effets avancés"
+                },
+                {
+                  "id": "POWERPOINT-N3-DIAP-C06",
+                  "code": "POWERPOINT-N3-DIAP-C06",
+                  "nom": "Utiliser les grilles et repères avancés"
+                },
+                {
+                  "id": "POWERPOINT-N3-DIAP-C07",
+                  "code": "POWERPOINT-N3-DIAP-C07",
+                  "nom": "Créer des mises en page complexes"
+                },
+                {
+                  "id": "POWERPOINT-N3-DIAP-C08",
+                  "code": "POWERPOINT-N3-DIAP-C08",
+                  "nom": "Maîtriser les transitions avancées"
+                }
+              ]
+            },
+            {
+              "id": "contenu",
+              "nom": "Contenu multimédia et animations",
+              "competences": [
+                {
+                  "id": "POWERPOINT-N3-CONT-C09",
+                  "code": "POWERPOINT-N3-CONT-C09",
+                  "nom": "Insérer un tableau Excel dynamique"
+                },
+                {
+                  "id": "POWERPOINT-N3-CONT-C10",
+                  "code": "POWERPOINT-N3-CONT-C10",
+                  "nom": "Insérer une vidéo et ajuster les paramètres"
+                },
+                {
+                  "id": "POWERPOINT-N3-CONT-C11",
+                  "code": "POWERPOINT-N3-CONT-C11",
+                  "nom": "Créer des animations complexes avec déclencheurs"
+                },
+                {
+                  "id": "POWERPOINT-N3-CONT-C12",
+                  "code": "POWERPOINT-N3-CONT-C12",
+                  "nom": "Synchroniser transitions et animations"
+                },
+                {
+                  "id": "POWERPOINT-N3-CONT-C13",
+                  "code": "POWERPOINT-N3-CONT-C13",
+                  "nom": "Insérer des objets multimédias interactifs"
+                },
+                {
+                  "id": "POWERPOINT-N3-CONT-C14",
+                  "code": "POWERPOINT-N3-CONT-C14",
+                  "nom": "Créer des graphiques avancés"
+                }
+              ]
+            },
+            {
+              "id": "diffusion",
+              "nom": "Présentation et diffusion",
+              "competences": [
+                {
+                  "id": "POWERPOINT-N3-DIFF-C15",
+                  "code": "POWERPOINT-N3-DIFF-C15",
+                  "nom": "Créer une présentation personnalisée avec liens"
+                },
+                {
+                  "id": "POWERPOINT-N3-DIFF-C16",
+                  "code": "POWERPOINT-N3-DIFF-C16",
+                  "nom": "Présenter à distance via Teams ou Zoom"
+                },
+                {
+                  "id": "POWERPOINT-N3-DIFF-C17",
+                  "code": "POWERPOINT-N3-DIFF-C17",
+                  "nom": "Enregistrer une présentation avec narration"
+                },
+                {
+                  "id": "POWERPOINT-N3-DIFF-C18",
+                  "code": "POWERPOINT-N3-DIFF-C18",
+                  "nom": "Diffuser en ligne via PowerPoint Online"
+                },
+                {
+                  "id": "POWERPOINT-N3-DIFF-C19",
+                  "code": "POWERPOINT-N3-DIFF-C19",
+                  "nom": "Créer des macros simples pour PowerPoint"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "positionnements": {
+        "autoPositionnement": {
+          "description": "Questionnaire d'auto-évaluation par compétences",
+          "niveaux": [
+            {
+              "id": "n1",
+              "nom": "Débutant",
+              "competences": [
+                {
+                  "code": "POWERPOINT-N1-ENV-C01",
+                  "nom": "Ouvrir PowerPoint",
+                  "reponses": {
+                    "maitrise": [
+                      "Aucune",
+                      "Moyenne",
+                      "Acquise"
+                    ],
+                    "souhait": [
+                      "Oui",
+                      "Non"
+                    ]
+                  }
+                },
+                {
+                  "code": "POWERPOINT-N1-ENV-C02",
+                  "nom": "Enregistrer une présentation",
+                  "reponses": {
+                    "maitrise": [
+                      "Aucune",
+                      "Moyenne",
+                      "Acquise"
+                    ],
+                    "souhait": [
+                      "Oui",
+                      "Non"
+                    ]
+                  }
+                },
+                {
+                  "code": "POWERPOINT-N1-ENV-C03",
+                  "nom": "Identifier les différentes vues",
+                  "reponses": {
+                    "maitrise": [
+                      "Aucune",
+                      "Moyenne",
+                      "Acquise"
+                    ],
+                    "souhait": [
+                      "Oui",
+                      "Non"
+                    ]
+                  }
+                },
+                {
+                  "code": "POWERPOINT-N1-DIAP-C05",
+                  "nom": "Ajouter une nouvelle diapositive",
+                  "reponses": {
+                    "maitrise": [
+                      "Aucune",
+                      "Moyenne",
+                      "Acquise"
+                    ],
+                    "souhait": [
+                      "Oui",
+                      "Non"
+                    ]
+                  }
+                },
+                {
+                  "code": "POWERPOINT-N1-DIAP-C06",
+                  "nom": "Changer la mise en page",
+                  "reponses": {
+                    "maitrise": [
+                      "Aucune",
+                      "Moyenne",
+                      "Acquise"
+                    ],
+                    "souhait": [
+                      "Oui",
+                      "Non"
+                    ]
+                  }
+                },
+                {
+                  "code": "POWERPOINT-N1-CONT-C12",
+                  "nom": "Insérer une image",
+                  "reponses": {
+                    "maitrise": [
+                      "Aucune",
+                      "Moyenne",
+                      "Acquise"
+                    ],
+                    "souhait": [
+                      "Oui",
+                      "Non"
+                    ]
+                  }
+                },
+                {
+                  "code": "POWERPOINT-N1-CONT-C14",
+                  "nom": "Créer un SmartArt",
+                  "reponses": {
+                    "maitrise": [
+                      "Aucune",
+                      "Moyenne",
+                      "Acquise"
+                    ],
+                    "souhait": [
+                      "Oui",
+                      "Non"
+                    ]
+                  }
+                },
+                {
+                  "code": "POWERPOINT-N1-DIFF-C16",
+                  "nom": "Lancer un diaporama",
+                  "reponses": {
+                    "maitrise": [
+                      "Aucune",
+                      "Moyenne",
+                      "Acquise"
+                    ],
+                    "souhait": [
+                      "Oui",
+                      "Non"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n2",
+              "nom": "Avancé",
+              "competences": [
+                {
+                  "code": "POWERPOINT-N2-ENV-C01",
+                  "nom": "Personnaliser le ruban",
+                  "reponses": {
+                    "maitrise": [
+                      "Aucune",
+                      "Moyenne",
+                      "Acquise"
+                    ],
+                    "souhait": [
+                      "Oui",
+                      "Non"
+                    ]
+                  }
+                },
+                {
+                  "code": "POWERPOINT-N2-DIAP-C05",
+                  "nom": "Utiliser le masque des diapositives",
+                  "reponses": {
+                    "maitrise": [
+                      "Aucune",
+                      "Moyenne",
+                      "Acquise"
+                    ],
+                    "souhait": [
+                      "Oui",
+                      "Non"
+                    ]
+                  }
+                },
+                {
+                  "code": "POWERPOINT-N2-CONT-C11",
+                  "nom": "Ajouter des animations",
+                  "reponses": {
+                    "maitrise": [
+                      "Aucune",
+                      "Moyenne",
+                      "Acquise"
+                    ],
+                    "souhait": [
+                      "Oui",
+                      "Non"
+                    ]
+                  }
+                },
+                {
+                  "code": "POWERPOINT-N2-DIFF-C18",
+                  "nom": "Enregistrer une vidéo",
+                  "reponses": {
+                    "maitrise": [
+                      "Aucune",
+                      "Moyenne",
+                      "Acquise"
+                    ],
+                    "souhait": [
+                      "Oui",
+                      "Non"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "testPositionnement": {
+          "description": "Test d'évaluation par questions",
+          "niveaux": [
+            {
+              "id": "n1",
+              "nom": "Débutant",
+              "questions": [
+                {
+                  "id": "POWERPOINT-N1-ENV-C01",
+                  "contenu": "POWERPOINT-N1-ENV-C01.json",
+                  "formationId": "POWERPOINT",
+                  "competencesCibles": [
+                    "POWERPOINT-N1-ENV-C01"
+                  ]
+                },
+                {
+                  "id": "POWERPOINT-N1-ENV-C02",
+                  "contenu": "POWERPOINT-N1-ENV-C02.json",
+                  "formationId": "POWERPOINT",
+                  "competencesCibles": [
+                    "POWERPOINT-N1-ENV-C02"
+                  ]
+                },
+                {
+                  "id": "POWERPOINT-N1-ENV-C03",
+                  "contenu": "POWERPOINT-N1-ENV-C03.json",
+                  "formationId": "POWERPOINT",
+                  "competencesCibles": [
+                    "POWERPOINT-N1-ENV-C03"
+                  ]
+                },
+                {
+                  "id": "POWERPOINT-N1-ENV-C04",
+                  "contenu": "POWERPOINT-N1-ENV-C04.json",
+                  "formationId": "POWERPOINT",
+                  "competencesCibles": [
+                    "POWERPOINT-N1-ENV-C04"
+                  ]
+                },
+                {
+                  "id": "POWERPOINT-N1-DIAP-C05",
+                  "contenu": "POWERPOINT-N1-DIAP-C05.json",
+                  "formationId": "POWERPOINT",
+                  "competencesCibles": [
+                    "POWERPOINT-N1-DIAP-C05"
+                  ]
+                },
+                {
+                  "id": "POWERPOINT-N1-DIAP-C06",
+                  "contenu": "POWERPOINT-N1-DIAP-C06.json",
+                  "formationId": "POWERPOINT",
+                  "competencesCibles": [
+                    "POWERPOINT-N1-DIAP-C06"
+                  ]
+                },
+                {
+                  "id": "POWERPOINT-N1-DIAP-C07",
+                  "contenu": "POWERPOINT-N1-DIAP-C07.json",
+                  "formationId": "POWERPOINT",
+                  "competencesCibles": [
+                    "POWERPOINT-N1-DIAP-C07"
+                  ]
+                },
+                {
+                  "id": "POWERPOINT-N1-DIAP-C08",
+                  "contenu": "POWERPOINT-N1-DIAP-C08.json",
+                  "formationId": "POWERPOINT",
+                  "competencesCibles": [
+                    "POWERPOINT-N1-DIAP-C08"
+                  ]
+                },
+                {
+                  "id": "POWERPOINT-N1-DIAP-C09",
+                  "contenu": "POWERPOINT-N1-DIAP-C09.json",
+                  "formationId": "POWERPOINT",
+                  "competencesCibles": [
+                    "POWERPOINT-N1-DIAP-C09"
+                  ]
+                },
+                {
+                  "id": "POWERPOINT-N1-DIAP-C10",
+                  "contenu": "POWERPOINT-N1-DIAP-C10.json",
+                  "formationId": "POWERPOINT",
+                  "competencesCibles": [
+                    "POWERPOINT-N1-DIAP-C10"
+                  ]
+                },
+                {
+                  "id": "POWERPOINT-N1-DIAP-C11",
+                  "contenu": "POWERPOINT-N1-DIAP-C11.json",
+                  "formationId": "POWERPOINT",
+                  "competencesCibles": [
+                    "POWERPOINT-N1-DIAP-C11"
+                  ]
+                },
+                {
+                  "id": "POWERPOINT-N1-CONT-C12",
+                  "contenu": "POWERPOINT-N1-CONT-C12.json",
+                  "formationId": "POWERPOINT",
+                  "competencesCibles": [
+                    "POWERPOINT-N1-CONT-C12"
+                  ]
+                },
+                {
+                  "id": "POWERPOINT-N1-CONT-C13",
+                  "contenu": "POWERPOINT-N1-CONT-C13.json",
+                  "formationId": "POWERPOINT",
+                  "competencesCibles": [
+                    "POWERPOINT-N1-CONT-C13"
+                  ]
+                },
+                {
+                  "id": "POWERPOINT-N1-CONT-C14",
+                  "contenu": "POWERPOINT-N1-CONT-C14.json",
+                  "formationId": "POWERPOINT",
+                  "competencesCibles": [
+                    "POWERPOINT-N1-CONT-C14"
+                  ]
+                },
+                {
+                  "id": "POWERPOINT-N1-CONT-C15",
+                  "contenu": "POWERPOINT-N1-CONT-C15.json",
+                  "formationId": "POWERPOINT",
+                  "competencesCibles": [
+                    "POWERPOINT-N1-CONT-C15"
+                  ]
+                },
+                {
+                  "id": "POWERPOINT-N1-DIFF-C16",
+                  "contenu": "POWERPOINT-N1-DIFF-C16.json",
+                  "formationId": "POWERPOINT",
+                  "competencesCibles": [
+                    "POWERPOINT-N1-DIFF-C16"
+                  ]
+                },
+                {
+                  "id": "POWERPOINT-N1-DIFF-C17",
+                  "contenu": "POWERPOINT-N1-DIFF-C17.json",
+                  "formationId": "POWERPOINT",
+                  "competencesCibles": [
+                    "POWERPOINT-N1-DIFF-C17"
+                  ]
+                },
+                {
+                  "id": "POWERPOINT-N1-DIFF-C18",
+                  "contenu": "POWERPOINT-N1-DIFF-C18.json",
+                  "formationId": "POWERPOINT",
+                  "competencesCibles": [
+                    "POWERPOINT-N1-DIFF-C18"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n2",
+              "nom": "Avancé",
+              "questions": [
+                {
+                  "id": "POWERPOINT-N2-ENV-C01",
+                  "contenu": "POWERPOINT-N2-ENV-C01.json",
+                  "formationId": "POWERPOINT",
+                  "competencesCibles": [
+                    "POWERPOINT-N2-ENV-C01"
+                  ]
+                },
+                {
+                  "id": "POWERPOINT-N2-ENV-C02",
+                  "contenu": "POWERPOINT-N2-ENV-C02.json",
+                  "formationId": "POWERPOINT",
+                  "competencesCibles": [
+                    "POWERPOINT-N2-ENV-C02"
+                  ]
+                },
+                {
+                  "id": "POWERPOINT-N2-DIAP-C05",
+                  "contenu": "POWERPOINT-N2-DIAP-C05.json",
+                  "formationId": "POWERPOINT",
+                  "competencesCibles": [
+                    "POWERPOINT-N2-DIAP-C05"
+                  ]
+                },
+                {
+                  "id": "POWERPOINT-N2-DIAP-C06",
+                  "contenu": "POWERPOINT-N2-DIAP-C06.json",
+                  "formationId": "POWERPOINT",
+                  "competencesCibles": [
+                    "POWERPOINT-N2-DIAP-C06"
+                  ]
+                },
+                {
+                  "id": "POWERPOINT-N2-CONT-C10",
+                  "contenu": "POWERPOINT-N2-CONT-C10.json",
+                  "formationId": "POWERPOINT",
+                  "competencesCibles": [
+                    "POWERPOINT-N2-CONT-C10"
+                  ]
+                },
+                {
+                  "id": "POWERPOINT-N2-CONT-C11",
+                  "contenu": "POWERPOINT-N2-CONT-C11.json",
+                  "formationId": "POWERPOINT",
+                  "competencesCibles": [
+                    "POWERPOINT-N2-CONT-C11"
+                  ]
+                },
+                {
+                  "id": "POWERPOINT-N2-CONT-C12",
+                  "contenu": "POWERPOINT-N2-CONT-C12.json",
+                  "formationId": "POWERPOINT",
+                  "competencesCibles": [
+                    "POWERPOINT-N2-CONT-C12"
+                  ]
+                },
+                {
+                  "id": "POWERPOINT-N2-CONT-C13",
+                  "contenu": "POWERPOINT-N2-CONT-C13.json",
+                  "formationId": "POWERPOINT",
+                  "competencesCibles": [
+                    "POWERPOINT-N2-CONT-C13"
+                  ]
+                },
+                {
+                  "id": "POWERPOINT-N2-DIFF-C17",
+                  "contenu": "POWERPOINT-N2-DIFF-C17.json",
+                  "formationId": "POWERPOINT",
+                  "competencesCibles": [
+                    "POWERPOINT-N2-DIFF-C17"
+                  ]
+                },
+                {
+                  "id": "POWERPOINT-N2-DIFF-C18",
+                  "contenu": "POWERPOINT-N2-DIFF-C18.json",
+                  "formationId": "POWERPOINT",
+                  "competencesCibles": [
+                    "POWERPOINT-N2-DIFF-C18"
+                  ]
+                },
+                {
+                  "id": "POWERPOINT-N2-DIFF-C19",
+                  "contenu": "POWERPOINT-N2-DIFF-C19.json",
+                  "formationId": "POWERPOINT",
+                  "competencesCibles": [
+                    "POWERPOINT-N2-DIFF-C19"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "outlook",
+      "nom": "Outlook",
+      "description": "Client de messagerie Microsoft Outlook",
+      "niveaux": [
+        {
+          "id": "n1",
+          "nom": "Initiation",
+          "score_min": 1,
+          "score_max": 350,
+          "niveau_tosa": "Initial",
+          "domaines": [
+            {
+              "id": "env",
+              "nom": "Environnement / Méthodes",
+              "competences": [
+                {
+                  "id": "OUTLOOK-N1-ENV-C01",
+                  "code": "OUTLOOK-N1-ENV-C01",
+                  "nom": "Ouvrir Outlook et identifier l'interface"
+                },
+                {
+                  "id": "OUTLOOK-N1-ENV-C02",
+                  "code": "OUTLOOK-N1-ENV-C02",
+                  "nom": "Naviguer entre les modules (courrier, calendrier, contacts)"
+                },
+                {
+                  "id": "OUTLOOK-N1-ENV-C03",
+                  "code": "OUTLOOK-N1-ENV-C03",
+                  "nom": "Configurer les options d'affichage"
+                },
+                {
+                  "id": "OUTLOOK-N1-ENV-C04",
+                  "code": "OUTLOOK-N1-ENV-C04",
+                  "nom": "Utiliser l'aide et la recherche dans Outlook"
+                }
+              ]
+            },
+            {
+              "id": "messages",
+              "nom": "Gestion des messages",
+              "competences": [
+                {
+                  "id": "OUTLOOK-N1-MESS-C05",
+                  "code": "OUTLOOK-N1-MESS-C05",
+                  "nom": "Rédiger et envoyer un message simple"
+                },
+                {
+                  "id": "OUTLOOK-N1-MESS-C06",
+                  "code": "OUTLOOK-N1-MESS-C06",
+                  "nom": "Ajouter un destinataire (À, Cc)"
+                },
+                {
+                  "id": "OUTLOOK-N1-MESS-C07",
+                  "code": "OUTLOOK-N1-MESS-C07",
+                  "nom": "Ajouter un objet au message"
+                },
+                {
+                  "id": "OUTLOOK-N1-MESS-C08",
+                  "code": "OUTLOOK-N1-MESS-C08",
+                  "nom": "Répondre et transférer un message"
+                },
+                {
+                  "id": "OUTLOOK-N1-MESS-C09",
+                  "code": "OUTLOOK-N1-MESS-C09",
+                  "nom": "Ouvrir et enregistrer une pièce jointe"
+                },
+                {
+                  "id": "OUTLOOK-N1-MESS-C10",
+                  "code": "OUTLOOK-N1-MESS-C10",
+                  "nom": "Joindre un fichier à un message"
+                },
+                {
+                  "id": "OUTLOOK-N1-MESS-C11",
+                  "code": "OUTLOOK-N1-MESS-C11",
+                  "nom": "Utiliser la mise en forme de base du texte"
+                },
+                {
+                  "id": "OUTLOOK-N1-MESS-C12",
+                  "code": "OUTLOOK-N1-MESS-C12",
+                  "nom": "Supprimer et restaurer un message"
+                }
+              ]
+            },
+            {
+              "id": "calendrier",
+              "nom": "Calendrier et rendez-vous",
+              "competences": [
+                {
+                  "id": "OUTLOOK-N1-CAL-C13",
+                  "code": "OUTLOOK-N1-CAL-C13",
+                  "nom": "Créer un rendez-vous simple"
+                },
+                {
+                  "id": "OUTLOOK-N1-CAL-C14",
+                  "code": "OUTLOOK-N1-CAL-C14",
+                  "nom": "Modifier ou supprimer un rendez-vous"
+                },
+                {
+                  "id": "OUTLOOK-N1-CAL-C15",
+                  "code": "OUTLOOK-N1-CAL-C15",
+                  "nom": "Naviguer dans les vues du calendrier"
+                },
+                {
+                  "id": "OUTLOOK-N1-CAL-C16",
+                  "code": "OUTLOOK-N1-CAL-C16",
+                  "nom": "Imprimer le calendrier"
+                }
+              ]
+            },
+            {
+              "id": "contacts",
+              "nom": "Contacts et tâches",
+              "competences": [
+                {
+                  "id": "OUTLOOK-N1-CONT-C17",
+                  "code": "OUTLOOK-N1-CONT-C17",
+                  "nom": "Créer un contact simple"
+                },
+                {
+                  "id": "OUTLOOK-N1-CONT-C18",
+                  "code": "OUTLOOK-N1-CONT-C18",
+                  "nom": "Rechercher un contact"
+                },
+                {
+                  "id": "OUTLOOK-N1-CONT-C19",
+                  "code": "OUTLOOK-N1-CONT-C19",
+                  "nom": "Utiliser un contact comme destinataire"
+                },
+                {
+                  "id": "OUTLOOK-N1-CONT-C20",
+                  "code": "OUTLOOK-N1-CONT-C20",
+                  "nom": "Créer une tâche simple"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "nom": "Intermédiaire",
+          "score_min": 351,
+          "score_max": 550,
+          "niveau_tosa": "Basique",
+          "domaines": [
+            {
+              "id": "env",
+              "nom": "Environnement / Méthodes",
+              "competences": [
+                {
+                  "id": "OUTLOOK-N2-ENV-C01",
+                  "code": "OUTLOOK-N2-ENV-C01",
+                  "nom": "Personnaliser le ruban et la barre d'outils"
+                },
+                {
+                  "id": "OUTLOOK-N2-ENV-C02",
+                  "code": "OUTLOOK-N2-ENV-C02",
+                  "nom": "Créer et utiliser des signatures"
+                },
+                {
+                  "id": "OUTLOOK-N2-ENV-C03",
+                  "code": "OUTLOOK-N2-ENV-C03",
+                  "nom": "Configurer les options de messagerie"
+                },
+                {
+                  "id": "OUTLOOK-N2-ENV-C04",
+                  "code": "OUTLOOK-N2-ENV-C04",
+                  "nom": "Utiliser les raccourcis clavier avancés"
+                }
+              ]
+            },
+            {
+              "id": "messages",
+              "nom": "Gestion des messages",
+              "competences": [
+                {
+                  "id": "OUTLOOK-N2-MESS-C05",
+                  "code": "OUTLOOK-N2-MESS-C05",
+                  "nom": "Utiliser les champs Cci (copie cachée)"
+                },
+                {
+                  "id": "OUTLOOK-N2-MESS-C06",
+                  "code": "OUTLOOK-N2-MESS-C06",
+                  "nom": "Créer et utiliser des règles de message simples"
+                },
+                {
+                  "id": "OUTLOOK-N2-MESS-C07",
+                  "code": "OUTLOOK-N2-MESS-C07",
+                  "nom": "Organiser les messages avec des catégories"
+                },
+                {
+                  "id": "OUTLOOK-N2-MESS-C08",
+                  "code": "OUTLOOK-N2-MESS-C08",
+                  "nom": "Créer et utiliser des dossiers personnels"
+                },
+                {
+                  "id": "OUTLOOK-N2-MESS-C09",
+                  "code": "OUTLOOK-N2-MESS-C09",
+                  "nom": "Rechercher des messages avancée"
+                },
+                {
+                  "id": "OUTLOOK-N2-MESS-C10",
+                  "code": "OUTLOOK-N2-MESS-C10",
+                  "nom": "Configurer une réponse automatique d'absence"
+                },
+                {
+                  "id": "OUTLOOK-N2-MESS-C11",
+                  "code": "OUTLOOK-N2-MESS-C11",
+                  "nom": "Insérer un lien hypertexte dans un message"
+                },
+                {
+                  "id": "OUTLOOK-N2-MESS-C12",
+                  "code": "OUTLOOK-N2-MESS-C12",
+                  "nom": "Utiliser le correcteur d'orthographe avancé"
+                }
+              ]
+            },
+            {
+              "id": "calendrier",
+              "nom": "Calendrier et rendez-vous",
+              "competences": [
+                {
+                  "id": "OUTLOOK-N2-CAL-C13",
+                  "code": "OUTLOOK-N2-CAL-C13",
+                  "nom": "Créer une réunion avec participants"
+                },
+                {
+                  "id": "OUTLOOK-N2-CAL-C14",
+                  "code": "OUTLOOK-N2-CAL-C14",
+                  "nom": "Gérer les réponses aux invitations"
+                },
+                {
+                  "id": "OUTLOOK-N2-CAL-C15",
+                  "code": "OUTLOOK-N2-CAL-C15",
+                  "nom": "Planifier une salle de réunion"
+                },
+                {
+                  "id": "OUTLOOK-N2-CAL-C16",
+                  "code": "OUTLOOK-N2-CAL-C16",
+                  "nom": "Créer des rendez-vous récurrents"
+                },
+                {
+                  "id": "OUTLOOK-N2-CAL-C17",
+                  "code": "OUTLOOK-N2-CAL-C17",
+                  "nom": "Partager un calendrier"
+                },
+                {
+                  "id": "OUTLOOK-N2-CAL-C18",
+                  "code": "OUTLOOK-N2-CAL-C18",
+                  "nom": "Gérer plusieurs fuseaux horaires"
+                }
+              ]
+            },
+            {
+              "id": "contacts",
+              "nom": "Contacts et tâches",
+              "competences": [
+                {
+                  "id": "OUTLOOK-N2-CONT-C19",
+                  "code": "OUTLOOK-N2-CONT-C19",
+                  "nom": "Créer un contact avec détails complets"
+                },
+                {
+                  "id": "OUTLOOK-N2-CONT-C20",
+                  "code": "OUTLOOK-N2-CONT-C20",
+                  "nom": "Organiser les contacts en groupes/listes"
+                },
+                {
+                  "id": "OUTLOOK-N2-CONT-C21",
+                  "code": "OUTLOOK-N2-CONT-C21",
+                  "nom": "Importer et exporter des contacts"
+                },
+                {
+                  "id": "OUTLOOK-N2-CONT-C22",
+                  "code": "OUTLOOK-N2-CONT-C22",
+                  "nom": "Gérer les tâches avec rappels et dates d'échéance"
+                },
+                {
+                  "id": "OUTLOOK-N2-CONT-C23",
+                  "code": "OUTLOOK-N2-CONT-C23",
+                  "nom": "Affecter une tâche à un contact"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "nom": "Perfectionnement",
+          "score_min": 551,
+          "score_max": 1000,
+          "niveau_tosa": "Opérationnel",
+          "domaines": [
+            {
+              "id": "env",
+              "nom": "Environnement / Méthodes",
+              "competences": [
+                {
+                  "id": "OUTLOOK-N3-ENV-C01",
+                  "code": "OUTLOOK-N3-ENV-C01",
+                  "nom": "Configurer plusieurs comptes de messagerie"
+                },
+                {
+                  "id": "OUTLOOK-N3-ENV-C02",
+                  "code": "OUTLOOK-N3-ENV-C02",
+                  "nom": "Gérer les paramètres de sécurité"
+                },
+                {
+                  "id": "OUTLOOK-N3-ENV-C03",
+                  "code": "OUTLOOK-N3-ENV-C03",
+                  "nom": "Configurer l'archivage automatique"
+                },
+                {
+                  "id": "OUTLOOK-N3-ENV-C04",
+                  "code": "OUTLOOK-N3-ENV-C04",
+                  "nom": "Personnaliser les formulaires Outlook"
+                }
+              ]
+            },
+            {
+              "id": "messages",
+              "nom": "Gestion des messages",
+              "competences": [
+                {
+                  "id": "OUTLOOK-N3-MESS-C05",
+                  "code": "OUTLOOK-N3-MESS-C05",
+                  "nom": "Créer des règles complexes avec conditions multiples"
+                },
+                {
+                  "id": "OUTLOOK-N3-MESS-C06",
+                  "code": "OUTLOOK-N3-MESS-C06",
+                  "nom": "Utiliser les recherches enregistrées"
+                },
+                {
+                  "id": "OUTLOOK-N3-MESS-C07",
+                  "code": "OUTLOOK-N3-MESS-C07",
+                  "nom": "Configurer les lettres types (modèles d'emails)"
+                },
+                {
+                  "id": "OUTLOOK-N3-MESS-C08",
+                  "code": "OUTLOOK-N3-MESS-C08",
+                  "nom": "Gérer les accusés de lecture et de réception"
+                },
+                {
+                  "id": "OUTLOOK-N3-MESS-C09",
+                  "code": "OUTLOOK-N3-MESS-C09",
+                  "nom": "Chiffrer et signer numériquement un message"
+                },
+                {
+                  "id": "OUTLOOK-N3-MESS-C10",
+                  "code": "OUTLOOK-N3-MESS-C10",
+                  "nom": "Gérer les pièces jointes volumineuses"
+                }
+              ]
+            },
+            {
+              "id": "calendrier",
+              "nom": "Calendrier et rendez-vous",
+              "competences": [
+                {
+                  "id": "OUTLOOK-N3-CAL-C11",
+                  "code": "OUTLOOK-N3-CAL-C11",
+                  "nom": "Déléguer l'accès à son calendrier"
+                },
+                {
+                  "id": "OUTLOOK-N3-CAL-C12",
+                  "code": "OUTLOOK-N3-CAL-C12",
+                  "nom": "Utiliser l'assistant planification"
+                },
+                {
+                  "id": "OUTLOOK-N3-CAL-C13",
+                  "code": "OUTLOOK-N3-CAL-C13",
+                  "nom": "Créer des événements avec conditions particulières"
+                },
+                {
+                  "id": "OUTLOOK-N3-CAL-C14",
+                  "code": "OUTLOOK-N3-CAL-C14",
+                  "nom": "Configurer les permissions de calendrier"
+                },
+                {
+                  "id": "OUTLOOK-N3-CAL-C15",
+                  "code": "OUTLOOK-N3-CAL-C15",
+                  "nom": "Imprimer des rapports de calendrier"
+                }
+              ]
+            },
+            {
+              "id": "contacts",
+              "nom": "Contacts et tâches",
+              "competences": [
+                {
+                  "id": "OUTLOOK-N3-CONT-C16",
+                  "code": "OUTLOOK-N3-CONT-C16",
+                  "nom": "Partager des dossiers de contacts"
+                },
+                {
+                  "id": "OUTLOOK-N3-CONT-C17",
+                  "code": "OUTLOOK-N3-CONT-C17",
+                  "nom": "Créer une fiche contact avec champs personnalisés"
+                },
+                {
+                  "id": "OUTLOOK-N3-CONT-C18",
+                  "code": "OUTLOOK-N3-CONT-C18",
+                  "nom": "Gérer les tâches avec suivi de progression"
+                },
+                {
+                  "id": "OUTLOOK-N3-CONT-C19",
+                  "code": "OUTLOOK-N3-CONT-C19",
+                  "nom": "Utiliser le journal Outlook"
+                },
+                {
+                  "id": "OUTLOOK-N3-CONT-C20",
+                  "code": "OUTLOOK-N3-CONT-C20",
+                  "nom": "Synchroniser avec des appareils mobiles"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "positionnements": {
+        "autoPositionnement": {
+          "description": "Questionnaire d'auto-évaluation par compétences",
+          "niveaux": [
+            {
+              "id": "n1",
+              "nom": "Débutant",
+              "competences": [
+                {
+                  "code": "OUTLOOK-N1-ENV-C01",
+                  "nom": "Ouvrir Outlook",
+                  "reponses": {
+                    "maitrise": [
+                      "Aucune",
+                      "Moyenne",
+                      "Acquise"
+                    ],
+                    "souhait": [
+                      "Oui",
+                      "Non"
+                    ]
+                  }
+                },
+                {
+                  "code": "OUTLOOK-N1-ENV-C02",
+                  "nom": "Naviguer entre les modules",
+                  "reponses": {
+                    "maitrise": [
+                      "Aucune",
+                      "Moyenne",
+                      "Acquise"
+                    ],
+                    "souhait": [
+                      "Oui",
+                      "Non"
+                    ]
+                  }
+                },
+                {
+                  "code": "OUTLOOK-N1-MESS-C05",
+                  "nom": "Rédiger et envoyer un message",
+                  "reponses": {
+                    "maitrise": [
+                      "Aucune",
+                      "Moyenne",
+                      "Acquise"
+                    ],
+                    "souhait": [
+                      "Oui",
+                      "Non"
+                    ]
+                  }
+                },
+                {
+                  "code": "OUTLOOK-N1-MESS-C06",
+                  "nom": "Ajouter un destinataire",
+                  "reponses": {
+                    "maitrise": [
+                      "Aucune",
+                      "Moyenne",
+                      "Acquise"
+                    ],
+                    "souhait": [
+                      "Oui",
+                      "Non"
+                    ]
+                  }
+                },
+                {
+                  "code": "OUTLOOK-N1-MESS-C09",
+                  "nom": "Joindre un fichier",
+                  "reponses": {
+                    "maitrise": [
+                      "Aucune",
+                      "Moyenne",
+                      "Acquise"
+                    ],
+                    "souhait": [
+                      "Oui",
+                      "Non"
+                    ]
+                  }
+                },
+                {
+                  "code": "OUTLOOK-N1-CAL-C13",
+                  "nom": "Créer un rendez-vous",
+                  "reponses": {
+                    "maitrise": [
+                      "Aucune",
+                      "Moyenne",
+                      "Acquise"
+                    ],
+                    "souhait": [
+                      "Oui",
+                      "Non"
+                    ]
+                  }
+                },
+                {
+                  "code": "OUTLOOK-N1-CONT-C17",
+                  "nom": "Créer un contact",
+                  "reponses": {
+                    "maitrise": [
+                      "Aucune",
+                      "Moyenne",
+                      "Acquise"
+                    ],
+                    "souhait": [
+                      "Oui",
+                      "Non"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n2",
+              "nom": "Avancé",
+              "competences": [
+                {
+                  "code": "OUTLOOK-N2-ENV-C01",
+                  "nom": "Personnaliser le ruban",
+                  "reponses": {
+                    "maitrise": [
+                      "Aucune",
+                      "Moyenne",
+                      "Acquise"
+                    ],
+                    "souhait": [
+                      "Oui",
+                      "Non"
+                    ]
+                  }
+                },
+                {
+                  "code": "OUTLOOK-N2-MESS-C06",
+                  "nom": "Créer des règles",
+                  "reponses": {
+                    "maitrise": [
+                      "Aucune",
+                      "Moyenne",
+                      "Acquise"
+                    ],
+                    "souhait": [
+                      "Oui",
+                      "Non"
+                    ]
+                  }
+                },
+                {
+                  "code": "OUTLOOK-N2-CAL-C13",
+                  "nom": "Créer une réunion",
+                  "reponses": {
+                    "maitrise": [
+                      "Aucune",
+                      "Moyenne",
+                      "Acquise"
+                    ],
+                    "souhait": [
+                      "Oui",
+                      "Non"
+                    ]
+                  }
+                },
+                {
+                  "code": "OUTLOOK-N2-CONT-C19",
+                  "nom": "Créer un groupe de contacts",
+                  "reponses": {
+                    "maitrise": [
+                      "Aucune",
+                      "Moyenne",
+                      "Acquise"
+                    ],
+                    "souhait": [
+                      "Oui",
+                      "Non"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "testPositionnement": {
+          "description": "Test d'évaluation par questions",
+          "niveaux": [
+            {
+              "id": "n1",
+              "nom": "Débutant",
+              "questions": [
+                {
+                  "id": "OUTLOOK-N1-ENV-C01",
+                  "contenu": "OUTLOOK-N1-ENV-C01.json",
+                  "formationId": "OUTLOOK",
+                  "competencesCibles": [
+                    "OUTLOOK-N1-ENV-C01"
+                  ]
+                },
+                {
+                  "id": "OUTLOOK-N1-ENV-C02",
+                  "contenu": "OUTLOOK-N1-ENV-C02.json",
+                  "formationId": "OUTLOOK",
+                  "competencesCibles": [
+                    "OUTLOOK-N1-ENV-C02"
+                  ]
+                },
+                {
+                  "id": "OUTLOOK-N1-ENV-C03",
+                  "contenu": "OUTLOOK-N1-ENV-C03.json",
+                  "formationId": "OUTLOOK",
+                  "competencesCibles": [
+                    "OUTLOOK-N1-ENV-C03"
+                  ]
+                },
+                {
+                  "id": "OUTLOOK-N1-MESS-C05",
+                  "contenu": "OUTLOOK-N1-MESS-C05.json",
+                  "formationId": "OUTLOOK",
+                  "competencesCibles": [
+                    "OUTLOOK-N1-MESS-C05"
+                  ]
+                },
+                {
+                  "id": "OUTLOOK-N1-MESS-C06",
+                  "contenu": "OUTLOOK-N1-MESS-C06.json",
+                  "formationId": "OUTLOOK",
+                  "competencesCibles": [
+                    "OUTLOOK-N1-MESS-C06"
+                  ]
+                },
+                {
+                  "id": "OUTLOOK-N1-MESS-C07",
+                  "contenu": "OUTLOOK-N1-MESS-C07.json",
+                  "formationId": "OUTLOOK",
+                  "competencesCibles": [
+                    "OUTLOOK-N1-MESS-C07"
+                  ]
+                },
+                {
+                  "id": "OUTLOOK-N1-MESS-C08",
+                  "contenu": "OUTLOOK-N1-MESS-C08.json",
+                  "formationId": "OUTLOOK",
+                  "competencesCibles": [
+                    "OUTLOOK-N1-MESS-C08"
+                  ]
+                },
+                {
+                  "id": "OUTLOOK-N1-MESS-C09",
+                  "contenu": "OUTLOOK-N1-MESS-C09.json",
+                  "formationId": "OUTLOOK",
+                  "competencesCibles": [
+                    "OUTLOOK-N1-MESS-C09"
+                  ]
+                },
+                {
+                  "id": "OUTLOOK-N1-MESS-C10",
+                  "contenu": "OUTLOOK-N1-MESS-C10.json",
+                  "formationId": "OUTLOOK",
+                  "competencesCibles": [
+                    "OUTLOOK-N1-MESS-C10"
+                  ]
+                },
+                {
+                  "id": "OUTLOOK-N1-CAL-C13",
+                  "contenu": "OUTLOOK-N1-CAL-C13.json",
+                  "formationId": "OUTLOOK",
+                  "competencesCibles": [
+                    "OUTLOOK-N1-CAL-C13"
+                  ]
+                },
+                {
+                  "id": "OUTLOOK-N1-CAL-C14",
+                  "contenu": "OUTLOOK-N1-CAL-C14.json",
+                  "formationId": "OUTLOOK",
+                  "competencesCibles": [
+                    "OUTLOOK-N1-CAL-C14"
+                  ]
+                },
+                {
+                  "id": "OUTLOOK-N1-CAL-C15",
+                  "contenu": "OUTLOOK-N1-CAL-C15.json",
+                  "formationId": "OUTLOOK",
+                  "competencesCibles": [
+                    "OUTLOOK-N1-CAL-C15"
+                  ]
+                },
+                {
+                  "id": "OUTLOOK-N1-CONT-C17",
+                  "contenu": "OUTLOOK-N1-CONT-C17.json",
+                  "formationId": "OUTLOOK",
+                  "competencesCibles": [
+                    "OUTLOOK-N1-CONT-C17"
+                  ]
+                },
+                {
+                  "id": "OUTLOOK-N1-CONT-C18",
+                  "contenu": "OUTLOOK-N1-CONT-C18.json",
+                  "formationId": "OUTLOOK",
+                  "competencesCibles": [
+                    "OUTLOOK-N1-CONT-C18"
+                  ]
+                },
+                {
+                  "id": "OUTLOOK-N1-CONT-C19",
+                  "contenu": "OUTLOOK-N1-CONT-C19.json",
+                  "formationId": "OUTLOOK",
+                  "competencesCibles": [
+                    "OUTLOOK-N1-CONT-C19"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n2",
+              "nom": "Avancé",
+              "questions": [
+                {
+                  "id": "OUTLOOK-N2-ENV-C01",
+                  "contenu": "OUTLOOK-N2-ENV-C01.json",
+                  "formationId": "OUTLOOK",
+                  "competencesCibles": [
+                    "OUTLOOK-N2-ENV-C01"
+                  ]
+                },
+                {
+                  "id": "OUTLOOK-N2-ENV-C02",
+                  "contenu": "OUTLOOK-N2-ENV-C02.json",
+                  "formationId": "OUTLOOK",
+                  "competencesCibles": [
+                    "OUTLOOK-N2-ENV-C02"
+                  ]
+                },
+                {
+                  "id": "OUTLOOK-N2-ENV-C03",
+                  "contenu": "OUTLOOK-N2-ENV-C03.json",
+                  "formationId": "OUTLOOK",
+                  "competencesCibles": [
+                    "OUTLOOK-N2-ENV-C03"
+                  ]
+                },
+                {
+                  "id": "OUTLOOK-N2-MESS-C05",
+                  "contenu": "OUTLOOK-N2-MESS-C05.json",
+                  "formationId": "OUTLOOK",
+                  "competencesCibles": [
+                    "OUTLOOK-N2-MESS-C05"
+                  ]
+                },
+                {
+                  "id": "OUTLOOK-N2-MESS-C06",
+                  "contenu": "OUTLOOK-N2-MESS-C06.json",
+                  "formationId": "OUTLOOK",
+                  "competencesCibles": [
+                    "OUTLOOK-N2-MESS-C06"
+                  ]
+                },
+                {
+                  "id": "OUTLOOK-N2-MESS-C07",
+                  "contenu": "OUTLOOK-N2-MESS-C07.json",
+                  "formationId": "OUTLOOK",
+                  "competencesCibles": [
+                    "OUTLOOK-N2-MESS-C07"
+                  ]
+                },
+                {
+                  "id": "OUTLOOK-N2-MESS-C08",
+                  "contenu": "OUTLOOK-N2-MESS-C08.json",
+                  "formationId": "OUTLOOK",
+                  "competencesCibles": [
+                    "OUTLOOK-N2-MESS-C08"
+                  ]
+                },
+                {
+                  "id": "OUTLOOK-N2-CAL-C13",
+                  "contenu": "OUTLOOK-N2-CAL-C13.json",
+                  "formationId": "OUTLOOK",
+                  "competencesCibles": [
+                    "OUTLOOK-N2-CAL-C13"
+                  ]
+                },
+                {
+                  "id": "OUTLOOK-N2-CAL-C14",
+                  "contenu": "OUTLOOK-N2-CAL-C14.json",
+                  "formationId": "OUTLOOK",
+                  "competencesCibles": [
+                    "OUTLOOK-N2-CAL-C14"
+                  ]
+                },
+                {
+                  "id": "OUTLOOK-N2-CAL-C15",
+                  "contenu": "OUTLOOK-N2-CAL-C15.json",
+                  "formationId": "OUTLOOK",
+                  "competencesCibles": [
+                    "OUTLOOK-N2-CAL-C15"
+                  ]
+                },
+                {
+                  "id": "OUTLOOK-N2-CAL-C16",
+                  "contenu": "OUTLOOK-N2-CAL-C16.json",
+                  "formationId": "OUTLOOK",
+                  "competencesCibles": [
+                    "OUTLOOK-N2-CAL-C16"
+                  ]
+                },
+                {
+                  "id": "OUTLOOK-N2-CONT-C19",
+                  "contenu": "OUTLOOK-N2-CONT-C19.json",
+                  "formationId": "OUTLOOK",
+                  "competencesCibles": [
+                    "OUTLOOK-N2-CONT-C19"
+                  ]
+                },
+                {
+                  "id": "OUTLOOK-N2-CONT-C20",
+                  "contenu": "OUTLOOK-N2-CONT-C20.json",
+                  "formationId": "OUTLOOK",
+                  "competencesCibles": [
+                    "OUTLOOK-N2-CONT-C20"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
     }
   ]
 }

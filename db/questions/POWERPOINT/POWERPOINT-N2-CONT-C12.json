@@ -1,0 +1,17 @@
+{
+  "question": "<p>Quelle est la bonne méthode pour appliquer des transitions ?</p>",
+  "reponses": {
+    "A": "<p>Ce n'est pas possible</p>",
+    "B": "<p>Via le clavier</p>",
+    "C": "<p>Via la souris uniquement</p>",
+    "D": "<p>Via le menu approprié</p>"
+  },
+  "reponseCorrecte": "D",
+  "feedbackPedagogique": "Votre réponse est correcte. Appliquer des transitions est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "POWERPOINT-N2-CONT-C12"
+  ],
+  "difficulty": 53,
+  "discrimination": 1.5,
+  "guessing": 0.25
+}

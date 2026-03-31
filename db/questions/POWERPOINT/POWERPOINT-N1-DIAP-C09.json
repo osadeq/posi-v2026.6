@@ -1,0 +1,17 @@
+{
+  "question": "<p>Où trouver l'option pour appliquer un thème ?</p>",
+  "reponses": {
+    "A": "<p>Dans le menu concerné</p>",
+    "B": "<p>Dans les préférences</p>",
+    "C": "<p>Dans la barre d'outils</p>",
+    "D": "<p>N'existe pas</p>"
+  },
+  "reponseCorrecte": "A",
+  "feedbackPedagogique": "Votre réponse est correcte. Appliquer un thème est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "POWERPOINT-N1-DIAP-C09"
+  ],
+  "difficulty": 39,
+  "discrimination": 1.2,
+  "guessing": 0.25
+}

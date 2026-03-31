@@ -1,0 +1,17 @@
+{
+  "question": "<p>Où trouver l'option pour effectuer un publipostage ?</p>",
+  "reponses": {
+    "A": "<p>Dans le menu concerné</p>",
+    "B": "<p>Dans les préférences</p>",
+    "C": "<p>Dans la barre d'outils</p>",
+    "D": "<p>N'existe pas</p>"
+  },
+  "reponseCorrecte": "A",
+  "feedbackPedagogique": "Votre réponse est correcte. Effectuer un publipostage est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "WORD-N3-PUB-C17"
+  ],
+  "difficulty": 62,
+  "discrimination": 1.6,
+  "guessing": 0.25
+}

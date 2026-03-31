@@ -1,0 +1,17 @@
+{
+  "question": "<p>Quelle est la bonne méthode pour créer des rendez-vous récurrents ?</p>",
+  "reponses": {
+    "A": "<p>Via la souris uniquement</p>",
+    "B": "<p>Via le menu approprié</p>",
+    "C": "<p>Via le clavier</p>",
+    "D": "<p>Ce n'est pas possible</p>"
+  },
+  "reponseCorrecte": "B",
+  "feedbackPedagogique": "Votre réponse est correcte. Créer des rendez-vous récurrents est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "OUTLOOK-N2-CAL-C16"
+  ],
+  "difficulty": 58,
+  "discrimination": 1.5,
+  "guessing": 0.25
+}

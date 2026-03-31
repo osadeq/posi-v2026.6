@@ -1,0 +1,17 @@
+{
+  "question": "<p>Pour créer une bibliographie, quel raccourci est utile ?</p>",
+  "reponses": {
+    "A": "<p>Aucun</p>",
+    "B": "<p>Celui qui correspond à l'action</p>",
+    "C": "<p>Ctrl+C</p>",
+    "D": "<p>Ctrl+V</p>"
+  },
+  "reponseCorrecte": "B",
+  "feedbackPedagogique": "Votre réponse est correcte. Créer une bibliographie est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "WORD-N3-PUB-C19"
+  ],
+  "difficulty": 65,
+  "discrimination": 1.6,
+  "guessing": 0.25
+}

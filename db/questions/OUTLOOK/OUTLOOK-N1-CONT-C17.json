@@ -1,0 +1,17 @@
+{
+  "question": "<p>Où trouver l'option pour créer un contact ?</p>",
+  "reponses": {
+    "A": "<p>Dans le menu concerné</p>",
+    "B": "<p>N'existe pas</p>",
+    "C": "<p>Dans les préférences</p>",
+    "D": "<p>Dans la barre d'outils</p>"
+  },
+  "reponseCorrecte": "A",
+  "feedbackPedagogique": "Votre réponse est correcte. Créer un contact est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "OUTLOOK-N1-CONT-C17"
+  ],
+  "difficulty": 39,
+  "discrimination": 1.2,
+  "guessing": 0.25
+}

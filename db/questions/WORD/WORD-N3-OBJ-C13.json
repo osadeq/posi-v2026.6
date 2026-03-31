@@ -1,0 +1,17 @@
+{
+  "question": "<p>Où trouver l'option pour insérer des équations mathématiques ?</p>",
+  "reponses": {
+    "A": "<p>Dans la barre d'outils</p>",
+    "B": "<p>N'existe pas</p>",
+    "C": "<p>Dans le menu concerné</p>",
+    "D": "<p>Dans les préférences</p>"
+  },
+  "reponseCorrecte": "C",
+  "feedbackPedagogique": "Votre réponse est correcte. Insérer des équations mathématiques est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "WORD-N3-OBJ-C13"
+  ],
+  "difficulty": 58,
+  "discrimination": 1.6,
+  "guessing": 0.25
+}

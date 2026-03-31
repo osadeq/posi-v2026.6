@@ -1,0 +1,17 @@
+{
+  "question": "<p>Pour mettre en forme un tableau, quel raccourci est utile ?</p>",
+  "reponses": {
+    "A": "<p>Ctrl+C</p>",
+    "B": "<p>Celui qui correspond à l'action</p>",
+    "C": "<p>Aucun</p>",
+    "D": "<p>Ctrl+V</p>"
+  },
+  "reponseCorrecte": "B",
+  "feedbackPedagogique": "Votre réponse est correcte. Mettre en forme un tableau est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "WORD-N2-OBJ-C16"
+  ],
+  "difficulty": 51,
+  "discrimination": 1.4,
+  "guessing": 0.25
+}

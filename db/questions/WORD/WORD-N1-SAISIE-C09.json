@@ -1,0 +1,17 @@
+{
+  "question": "<p>Où trouver l'option pour couper, copier, coller ?</p>",
+  "reponses": {
+    "A": "<p>Dans le menu concerné</p>",
+    "B": "<p>Dans les préférences</p>",
+    "C": "<p>N'existe pas</p>",
+    "D": "<p>Dans la barre d'outils</p>"
+  },
+  "reponseCorrecte": "A",
+  "feedbackPedagogique": "Votre réponse est correcte. Couper, copier, coller est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "WORD-N1-SAISIE-C09"
+  ],
+  "difficulty": 39,
+  "discrimination": 1.2,
+  "guessing": 0.25
+}

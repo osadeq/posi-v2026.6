@@ -1,0 +1,17 @@
+{
+  "question": "<p>Quelle est la bonne méthode pour rechercher et remplacer ?</p>",
+  "reponses": {
+    "A": "<p>Ce n'est pas possible</p>",
+    "B": "<p>Via la souris uniquement</p>",
+    "C": "<p>Via le menu approprié</p>",
+    "D": "<p>Via le clavier</p>"
+  },
+  "reponseCorrecte": "C",
+  "feedbackPedagogique": "Votre réponse est correcte. Rechercher et remplacer est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "WORD-N1-SAISIE-C10"
+  ],
+  "difficulty": 46,
+  "discrimination": 1.2,
+  "guessing": 0.25
+}

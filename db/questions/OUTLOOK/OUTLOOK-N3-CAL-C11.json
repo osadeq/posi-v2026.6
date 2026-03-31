@@ -1,0 +1,17 @@
+{
+  "question": "<p>Dans Outlook, quel est l'avantage de 'Déléguer l'accès à son calendrier'?</p>",
+  "reponses": {
+    "A": "<p>Transférer son compte à un autre utilisateur</p>",
+    "B": "<p>Permettre à un assistant de gérer ses rendez-vous et réunions</p>",
+    "C": "<p>Partager automatiquement tous les emails</p>",
+    "D": "<p>Créer un calendrier public sur Internet</p>"
+  },
+  "reponseCorrecte": "B",
+  "feedbackPedagogique": "Votre réponse est correcte. La délégation permet de donner à un assistant ou un collègue la permission de voir, créer, modifier ou supprimer des éléments du calendrier en votre nom, tout en gardant le contrôle sur les niveaux d'autorisation.",
+  "competencesCibles": [
+    "OUTLOOK-N3-CAL-C11"
+  ],
+  "difficulty": 68,
+  "discrimination": 1.6,
+  "guessing": 0.25
+}

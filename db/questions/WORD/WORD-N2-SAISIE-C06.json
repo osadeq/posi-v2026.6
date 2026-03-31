@@ -1,0 +1,17 @@
+{
+  "question": "<p>Quelle est la bonne méthode pour créer des listes à puces et numérotées ?</p>",
+  "reponses": {
+    "A": "<p>Via la souris uniquement</p>",
+    "B": "<p>Via le clavier</p>",
+    "C": "<p>Via le menu approprié</p>",
+    "D": "<p>Ce n'est pas possible</p>"
+  },
+  "reponseCorrecte": "C",
+  "feedbackPedagogique": "Votre réponse est correcte. Créer des listes à puces et numérotées est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "WORD-N2-SAISIE-C06"
+  ],
+  "difficulty": 52,
+  "discrimination": 1.4,
+  "guessing": 0.25
+}

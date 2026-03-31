@@ -37,11 +37,22 @@ def load_db(filename):
     return None
 
 def load_question(question_id):
-    """Charge une question depuis le dossier db/questions"""
-    q_path = os.path.join(DB_PATH, 'questions', f'{question_id}.json')
+    """Charge une question depuis le dossier db/questions ou ses sous-dossiers"""
+    q_dir = os.path.join(DB_PATH, 'questions')
+    
+    # 1. Tentative par préfixe (ex: EXCEL)
+    prefix = question_id.split('-')[0].upper()
+    q_path = os.path.join(q_dir, prefix, f'{question_id}.json')
     if os.path.exists(q_path):
         with open(q_path, 'r', encoding='utf-8') as f:
             return json.load(f)
+            
+    # 2. Repli : Racine du dossier questions
+    q_path = os.path.join(q_dir, f'{question_id}.json')
+    if os.path.exists(q_path):
+        with open(q_path, 'r', encoding='utf-8') as f:
+            return json.load(f)
+            
     return None
 
 def build_programme_from_test(test):
@@ -67,16 +78,17 @@ def build_programme_from_test(test):
         # Auto-positionnement : utiliser le niveau choisi
         niveau_proposed = niveau_detected
 
+    # Mapping des programmes par formation/logiciel
     level_map = {
-        'novice': 'EXCEL-INIT',
-        'n0': 'EXCEL-INIT',
-        'debutant': 'EXCEL-INTER',
-        'n1': 'EXCEL-INTER',
-        'n2': 'EXCEL-PERF',
-        'n3': 'CERTIFICATION_TOSA_EXPERT'
+        'excel': {'novice': 'EXCEL-INIT', 'n0': 'EXCEL-INIT', 'debutant': 'EXCEL-INTER', 'n1': 'EXCEL-INTER', 'n2': 'EXCEL-PERF', 'n3': 'CERTIFICATION_TOSA_EXPERT'},
+        'word': {'novice': 'WORD-INIT', 'n0': 'WORD-INIT', 'debutant': 'WORD-INTER', 'n1': 'WORD-INTER', 'n2': 'WORD-PERF', 'n3': 'CERTIFICATION_TOSA_EXPERT'},
+        'powerpoint': {'novice': 'POWERPOINT-INIT', 'n0': 'POWERPOINT-INIT', 'debutant': 'POWERPOINT-INTER', 'n1': 'POWERPOINT-INTER', 'n2': 'POWERPOINT-PERF', 'n3': 'CERTIFICATION_TOSA_EXPERT'},
+        'outlook': {'novice': 'OUTLOOK-INIT', 'n0': 'OUTLOOK-INIT', 'debutant': 'OUTLOOK-INTER', 'n1': 'OUTLOOK-INTER', 'n2': 'OUTLOOK-PERF', 'n3': 'CERTIFICATION_TOSA_EXPERT'}
     }
 
-    prog_id = level_map.get(niveau_proposed, 'EXCEL-INTER')
+    formation_lower = formation.lower()
+    level_map_formation = level_map.get(formation_lower, level_map['excel'])
+    prog_id = level_map_formation.get(niveau_proposed, 'EXCEL-INTER')
 
     programmes = load_db('programmes.json') or []
     target_prog = next((p for p in programmes if p.get('id') == prog_id), None)
@@ -102,12 +114,36 @@ def build_programme_from_test(test):
             if q_data:
                 questions_data[qid] = q_data
 
-    domaines_map = {
-        'ENV': {'id': 'D1', 'nom': 'Environnement / Méthodes'},
-        'CALCUL': {'id': 'D2', 'nom': 'Calculs & Formules'},
-        'MFORME': {'id': 'D3', 'nom': 'Mise en forme'},
-        'GDONNEES': {'id': 'D4', 'nom': 'Gestion des données'}
+    # Domaines adaptés selon la formation
+    domaines_maps = {
+        'excel': {
+            'ENV': {'id': 'D1', 'nom': 'Environnement / Méthodes'},
+            'CALCUL': {'id': 'D2', 'nom': 'Calculs (Formules, Fonctions)'},
+            'MFORME': {'id': 'D3', 'nom': 'Mise en forme'},
+            'GDONNEES': {'id': 'D4', 'nom': 'Gestion des données'}
+        },
+        'word': {
+            'ENV': {'id': 'D1', 'nom': 'Environnement / Méthodes'},
+            'SAISIE': {'id': 'D2', 'nom': 'Saisie et mise en forme du texte'},
+            'MEP': {'id': 'D3', 'nom': 'Mise en page'},
+            'OBJ': {'id': 'D4', 'nom': 'Insertion d\'objets'},
+            'PUB': {'id': 'D5', 'nom': 'Publipostage et longs documents'}
+        },
+        'powerpoint': {
+            'ENV': {'id': 'D1', 'nom': 'Environnement / Méthodes'},
+            'DIAP': {'id': 'D2', 'nom': 'Création et mise en forme des diapositives'},
+            'CONT': {'id': 'D3', 'nom': 'Contenu multimédia et animations'},
+            'DIFF': {'id': 'D4', 'nom': 'Présentation et diffusion'}
+        },
+        'outlook': {
+            'ENV': {'id': 'D1', 'nom': 'Environnement / Méthodes'},
+            'MESS': {'id': 'D2', 'nom': 'Gestion des messages'},
+            'CAL': {'id': 'D3', 'nom': 'Calendrier et rendez-vous'},
+            'CONT': {'id': 'D4', 'nom': 'Contacts et tâches'}
+        }
     }
+    
+    domaines_map = domaines_maps.get(formation_lower, domaines_maps['excel'])
 
     correct_competences = []
     for rep in reponses:

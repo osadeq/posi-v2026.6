@@ -1,0 +1,17 @@
+{
+  "question": "<p>Quelle est la bonne méthode pour créer un sommaire automatique ?</p>",
+  "reponses": {
+    "A": "<p>Via le menu approprié</p>",
+    "B": "<p>Via la souris uniquement</p>",
+    "C": "<p>Ce n'est pas possible</p>",
+    "D": "<p>Via le clavier</p>"
+  },
+  "reponseCorrecte": "A",
+  "feedbackPedagogique": "Votre réponse est correcte. Créer un sommaire automatique est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "WORD-N3-OBJ-C14"
+  ],
+  "difficulty": 61,
+  "discrimination": 1.6,
+  "guessing": 0.25
+}

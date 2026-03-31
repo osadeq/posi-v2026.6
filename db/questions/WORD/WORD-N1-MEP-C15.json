@@ -1,0 +1,17 @@
+{
+  "question": "<p>Où trouver l'option pour paramétrer les marges ?</p>",
+  "reponses": {
+    "A": "<p>Dans la barre d'outils</p>",
+    "B": "<p>N'existe pas</p>",
+    "C": "<p>Dans le menu concerné</p>",
+    "D": "<p>Dans les préférences</p>"
+  },
+  "reponseCorrecte": "C",
+  "feedbackPedagogique": "Votre réponse est correcte. Paramétrer les marges est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "WORD-N1-MEP-C15"
+  ],
+  "difficulty": 44,
+  "discrimination": 1.2,
+  "guessing": 0.25
+}

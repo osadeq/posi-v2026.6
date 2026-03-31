@@ -1,0 +1,17 @@
+{
+  "question": "<p>Quelle est la bonne méthode pour habillage du texte autour des objets ?</p>",
+  "reponses": {
+    "A": "<p>Via le menu approprié</p>",
+    "B": "<p>Via la souris uniquement</p>",
+    "C": "<p>Via le clavier</p>",
+    "D": "<p>Ce n'est pas possible</p>"
+  },
+  "reponseCorrecte": "A",
+  "feedbackPedagogique": "Votre réponse est correcte. Habillage du texte autour des objets est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "WORD-N2-OBJ-C17"
+  ],
+  "difficulty": 49,
+  "discrimination": 1.4,
+  "guessing": 0.25
+}

@@ -1,0 +1,17 @@
+{
+  "question": "<p>Quelle est la bonne méthode pour générer un index ?</p>",
+  "reponses": {
+    "A": "<p>Ce n'est pas possible</p>",
+    "B": "<p>Via le clavier</p>",
+    "C": "<p>Via la souris uniquement</p>",
+    "D": "<p>Via le menu approprié</p>"
+  },
+  "reponseCorrecte": "D",
+  "feedbackPedagogique": "Votre réponse est correcte. Générer un index est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "WORD-N2-PUB-C22"
+  ],
+  "difficulty": 54,
+  "discrimination": 1.4,
+  "guessing": 0.25
+}

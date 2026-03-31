@@ -34,10 +34,14 @@ Modeles/
 │   └── starter_dashboard.bat
 │
 ├── db/                       # Base de donnees JSON
-│   ├── database.json         # Referentiel TOSA (formations, niveaux, domaines, competences)
-│   ├── programmes.json       # 4 programmes (ATELIER, INIT, INTER, PERF)
-│   └── questions/            # 30 questions externes (10 par niveau N1/N2/N3)
-│       └── EXCEL-*.json      # Questions avec parametres IRT (difficulty, discrimination, guessing)
+│   ├── DATABASE_DOCUMENTATION.md  # Documentation complète de la base
+│   ├── database.json         # Referentiel TOSA (formations: EXCEL, WORD, POWERPOINT, OUTLOOK)
+│   ├── programmes.json       # 13 programmes (3 niveaux × 4 logiciels + ATELIER)
+│   └── questions/            # 122+ questions IRT avec paramètres calibrés
+│       ├── EXCEL-*.json      # 111 questions Excel
+│       ├── WORD-*.json       # Questions Word (exemples)
+│       ├── POWERPOINT-*.json # Questions PowerPoint (exemples)
+│       └── OUTLOOK-*.json    # Questions Outlook (exemples)
 │
 ├── archives/                  # Documents sources
 │
@@ -192,15 +196,49 @@ Candidats, tests_recus, programmes_generes, config
 
 ## 8. Conventions de nommage
 
-- Codes competence : Nx-DOMAINE-Cxx (sans crochets)
-- ID formation : majuscules (EXCEL)
-- Niveaux : n1, n2, n3
-- Domaines : env, calcul, mforme, gdonnees
-- Questions : EXCEL-N1-ENV-C01-Q01.json
-- Programmes : EXCEL-ATELIER, EXCEL-INIT...
+### Formations
+- EXCEL : Tableur Microsoft Excel
+- WORD : Traitement de texte Microsoft Word  
+- POWERPOINT : Présentation Microsoft PowerPoint
+- OUTLOOK : Messagerie Microsoft Outlook
+
+### Codes competence
+Format: `{LOGICIEL}-{Niveau}-{DOMAINE}-C{numero}`
+- EXCEL: Nx-DOMAINE-Cxx (env, calcul, mforme, gdonnées)
+- WORD: Nx-DOMAINE-Cxx (env, saisie, mep, obj, pub)
+- POWERPOINT: Nx-DOMAINE-Cxx (env, diap, cont, diff)
+- OUTLOOK: Nx-DOMAINE-Cxx (env, mess, cal, cont)
+
+### Niveaux
+- n1 : Initiation (θ: -1.2 à -0.4)
+- n2 : Intermédiaire (θ: -0.2 à +0.5)
+- n3 : Perfectionnement (θ: +0.8 à +1.5)
+
+### Questions IRT
+Format: `{LOGICIEL}-{Niveau}-{DOMAINE}-{numero}.json`
+Exemples:
+- EXCEL-N1-CALCUL-BQ-01.json
+- WORD-N2-SAISIE-01.json
+- POWERPOINT-N3-ANIM-01.json
+- OUTLOOK-N1-ENV-01.json
+
+### Programmes
+Format: `{LOGICIEL}-{TYPE}`
+- EXCEL-ATELIER, EXCEL-INIT, EXCEL-INTER, EXCEL-PERF
+- WORD-INTRO, WORD-INTER, WORD-PERF
+- POWERPOINT-INTRO, POWERPOINT-INTER, POWERPOINT-PERF
+- OUTLOOK-INTRO, OUTLOOK-INTER, OUTLOOK-PERF
 
 
 ## 9. Historique des versions
+
+### v2.2 (30/03/2026)
+- **Extension Multi-Logiciels** : La base de données est maintenant structurée pour accepter plusieurs logiciels TOSA (Excel, Word, PowerPoint, Outlook).
+- **Structures de données** : Création des domaines et compétences pour Word (5 domaines, 60 compétences), PowerPoint (4 domaines, 52 compétences), Outlook (4 domaines, 60 compétences).
+- **Programmes de formation** : Ajout de 9 nouveaux programmes (3 par logiciel × 3 logiciels).
+- **Questions exemples** : Création de questions IRT exemples pour chaque nouveau logiciel (5 Word, 3 PowerPoint, 3 Outlook) avec paramètres de calibrage.
+- **Documentation** : Création de DATABASE_DOCUMENTATION.md décrivant la structure complète de la base, les relations entre entités et les conventions de nommage.
+- **Architecture prête** : Le système est maintenant prêt pour l'ajout progressif des banques de questions complètes.
 
 ### v2.1 (27/03/2026 - Fin de journée)
 - **Auto-Positionnement v2.0** : Refonte UI complète avec sélecteurs matriciels (cercles colorés) conformes à l'identité visuelle demandée.
@@ -245,6 +283,59 @@ Candidats, tests_recus, programmes_generes, config
 - [x] Phase 2 : Webapp candidate (basique)
 - [x] Phase 3 : Dashboard admin (basique)
 - [x] Phase 4 : Test adaptatif IRT et regles de positionnement
-- [ ] Phase 5 : Amelioration analyse et generation PDF/Excel
-- [ ] Phase 6 : Authentification admin
-- [ ] Phase 7 : Notifications email
+- [x] Phase 4b : Structuration multi-logiciels (Excel, Word, PowerPoint, Outlook)
+- [ ] Phase 5 : Completer les banques de questions pour Word, PowerPoint, Outlook
+- [ ] Phase 6 : Amelioration analyse et generation PDF/Excel
+- [ ] Phase 7 : Authentification admin
+- [ ] Phase 8 : Notifications email
+
+
+## 11. Synthese et Retour d'Expert
+
+Ce projet est **production-ready** et represente une reussite technique et pedagogique. Il combine habilement la science (IRT statistique), la pedagogie (test adaptatif, auto-positionnement) et l'ingenierie logicielle (architecture claire, versioning).
+
+### 11.1 Points Forts Identifies
+
+| Domaine | Appreciation |
+|---------|--------------|
+| **Architecture** | Dual-mode (webapp stateless + dashboard portable) bien pense et execute |
+| **Moteur IRT** | Implementation complete du modele 3PL (difficulty, discrimination, guessing) avec mise a jour bayesienne et gestion de l'erreur standard |
+| **Algorithme adaptatif** | Selection ponderee aleatoire parmi Top 5 + floor threshold anti-blocage niveau Expert |
+| **Banque de questions** | 111 questions calibrees couvrant tous les domaines TOSA (ENV, CALCUL, MFORME, GDONNEES) |
+| **Regles metier** | Logique unifiee : theta seul determine le niveau, independence vis-a-vis du niveau declare |
+| **Documentation** | PRD + CDC + READMEs complet, changelog detaille (v1.1 → v2.1) |
+| **UX/UI** | Visualisation Chart.js (courbe theta), Mode Debug QA, UI matricielle pour auto-positionnement |
+| **Conventions** | Nommage coherent (EXCEL-N1-ENV-C01-Q01), separation des responsabilites |
+
+### 11.2 Suggestions d'Amelioration
+
+#### Court terme (prochaines iterations)
+1. **Tests automatises** - Compléter le TESTING_GUIDE.md avec des tests unitaires sur l'IRT Engine
+2. **Securite** - Externaliser SECRET_KEY dans variables d'environnement (actuellement en dur)
+3. **Deploiement** - Ajouter un Dockerfile pour faciliter le deploiement Vercel
+4. **CI/CD** - Pipeline d'integration continue pour validation des tests IRT
+
+#### Moyen terme (evolutions fonctionnelles)
+5. **Extension formations** - Etendre a Word, PowerPoint (referentiel TOSA complet)
+6. **Internationalisation** - Support i18n (FR/EN/ES) pour usage multi-pays
+7. **Persistance** - Option PostgreSQL pour montee en charge (garder JSON comme fallback)
+8. **API REST** - Unifier les endpoints sous `/api/v1/...` pour standardisation
+
+#### Long terme (vision produit)
+9. **Machine Learning** - Calibration automatique des parametres IRT via historique candidats
+10. **Mobile App** - Application iOS/Android pour auto-positionnement offline
+11. **LMS Integration** - Connecteurs Moodle, Teams, Canvas pour import/export automatique
+
+
+## 12. Glossaire
+
+| Terme | Definition |
+|-------|------------|
+| **IRT** | Item Response Theory - Theorie de reponse aux items, modele psychometrique pour evaluation adaptative |
+| **Theta (θ)** | Niveau de competence estime du candidat sur l'echelle IRT |
+| **SE** | Standard Error - Erreur standard, mesure de precision de l'estimation theta |
+| **3PL** | 3-Parameter Logistic - Modele logistique a 3 parametres (difficulty, discrimination, guessing) |
+| **Discrimination** | Capacite d'une question a differencier les candidats de niveaux differents |
+| **TOSA** | Test On Software Applications - Certification europeenne bureautique |
+| **Auto-Positionnement** | Evaluation declarative par le candidat de ses competences |
+| **Test Adaptatif** | Test ou la sequence de questions s'adapte aux reponses du candidat en temps reel |

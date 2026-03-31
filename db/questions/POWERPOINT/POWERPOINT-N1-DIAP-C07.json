@@ -1,0 +1,17 @@
+{
+  "question": "<p>Pour saisir du texte dans les zones de contenu, quel raccourci est utile ?</p>",
+  "reponses": {
+    "A": "<p>Celui qui correspond à l'action</p>",
+    "B": "<p>Ctrl+V</p>",
+    "C": "<p>Ctrl+C</p>",
+    "D": "<p>Aucun</p>"
+  },
+  "reponseCorrecte": "A",
+  "feedbackPedagogique": "Votre réponse est correcte. Saisir du texte dans les zones de contenu est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "POWERPOINT-N1-DIAP-C07"
+  ],
+  "difficulty": 39,
+  "discrimination": 1.2,
+  "guessing": 0.25
+}

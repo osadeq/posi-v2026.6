@@ -1,0 +1,17 @@
+{
+  "question": "<p>Pour enregistrer une vidéo, quel raccourci est utile ?</p>",
+  "reponses": {
+    "A": "<p>Ctrl+C</p>",
+    "B": "<p>Aucun</p>",
+    "C": "<p>Ctrl+V</p>",
+    "D": "<p>Celui qui correspond à l'action</p>"
+  },
+  "reponseCorrecte": "D",
+  "feedbackPedagogique": "Votre réponse est correcte. Enregistrer une vidéo est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "POWERPOINT-N2-DIFF-C18"
+  ],
+  "difficulty": 61,
+  "discrimination": 1.5,
+  "guessing": 0.25
+}

@@ -1,0 +1,17 @@
+{
+  "question": "<p>Où trouver l'option pour personnaliser le ruban ?</p>",
+  "reponses": {
+    "A": "<p>Dans les préférences</p>",
+    "B": "<p>Dans le menu concerné</p>",
+    "C": "<p>Dans la barre d'outils</p>",
+    "D": "<p>N'existe pas</p>"
+  },
+  "reponseCorrecte": "B",
+  "feedbackPedagogique": "Votre réponse est correcte. Personnaliser le ruban est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "OUTLOOK-N2-ENV-C01"
+  ],
+  "difficulty": 62,
+  "discrimination": 1.5,
+  "guessing": 0.25
+}

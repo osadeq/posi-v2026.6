@@ -72,6 +72,34 @@ Les données sont stockées dans `data/data.json`:
 
 Les tests sont automatiquement chargés depuis `../tests_soumis.json` (webapp).
 
+## Points Forts du Dashboard
+
+Ce module represente la **face administrative** d'un systeme de positionnement TOSA complet :
+
+1. **Portabilite** - Fonctionne sur cle USB sans installation (Python embarque possible)
+2. **CRUD Complet** - Gestion exhaustive des candidats, tests et programmes
+3. **Visualisation IRT** - Affichage de la courbe theta et interpretation pédagogique
+4. **Generation Documents** - Export PDF (HTML) et Excel (CSV) des programmes
+5. **Import/Export** - Chargement automatique depuis webapp + import CSV externe
+6. **Statistiques** - Graphiques de répartition des besoins (Fort/Moyen/Faible)
+
+## Roadmap et Evolutions
+
+### Court terme
+- [ ] Authentification admin (securite accès)
+- [ ] Filtres avancés (recherche candidat, filtre par formation)
+- [ ] Export batch (generation multiple PDF)
+
+### Moyen terme
+- [ ] Historique des modifications (audit trail)
+- [ ] Dashboard analytique avancé (stats globales, tendances)
+- [ ] Synchronisation cloud (optionnelle)
+
+### Long terme
+- [ ] Multi-utilisateur avec roles (admin/consultant)
+- [ ] API REST interne pour interconnexion
+- [ ] Mode SaaS centralise (option)
+
 ## Configuration
 Modifier `data/data.json` pour changer:
 - tarif_horaire_defaut (par défaut 45€)

@@ -1,0 +1,17 @@
+{
+  "question": "<p>Quelle est la bonne méthode pour insérer des sauts de page ?</p>",
+  "reponses": {
+    "A": "<p>Ce n'est pas possible</p>",
+    "B": "<p>Via le clavier</p>",
+    "C": "<p>Via le menu approprié</p>",
+    "D": "<p>Via la souris uniquement</p>"
+  },
+  "reponseCorrecte": "C",
+  "feedbackPedagogique": "Votre réponse est correcte. Insérer des sauts de page est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "WORD-N1-MEP-C17"
+  ],
+  "difficulty": 44,
+  "discrimination": 1.2,
+  "guessing": 0.25
+}

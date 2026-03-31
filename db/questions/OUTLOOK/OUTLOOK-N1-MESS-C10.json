@@ -1,0 +1,17 @@
+{
+  "question": "<p>Pour ouvrir une pièce jointe, quel raccourci est utile ?</p>",
+  "reponses": {
+    "A": "<p>Ctrl+C</p>",
+    "B": "<p>Celui qui correspond à l'action</p>",
+    "C": "<p>Ctrl+V</p>",
+    "D": "<p>Aucun</p>"
+  },
+  "reponseCorrecte": "B",
+  "feedbackPedagogique": "Votre réponse est correcte. Ouvrir une pièce jointe est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "OUTLOOK-N1-MESS-C10"
+  ],
+  "difficulty": 44,
+  "discrimination": 1.2,
+  "guessing": 0.25
+}

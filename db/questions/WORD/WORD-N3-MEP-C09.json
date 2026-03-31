@@ -1,0 +1,17 @@
+{
+  "question": "<p>Quelle est la différence entre un saut de page et un saut de section dans Word?</p>",
+  "reponses": {
+    "A": "<p>Aucune différence, ce sont synonymes</p>",
+    "B": "<p>Le saut de section permet de changer la mise en page du document</p>",
+    "C": "<p>Le saut de page est utilisé uniquement pour l'impression</p>",
+    "D": "<p>Le saut de section supprime le contenu précédent</p>"
+  },
+  "reponseCorrecte": "B",
+  "feedbackPedagogique": "Votre réponse est correcte. Un saut de section permet de diviser le document en sections distinctes avec des mises en page différentes (marges, orientation, en-têtes/pieds de page). Un saut de page simple ne fait que commencer une nouvelle page.",
+  "competencesCibles": [
+    "WORD-N3-MEP-C09"
+  ],
+  "difficulty": 62,
+  "discrimination": 1.6,
+  "guessing": 0.25
+}

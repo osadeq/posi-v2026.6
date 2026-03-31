@@ -1,0 +1,17 @@
+{
+  "question": "<p>Dans Outlook, quelle est la différence entre 'Cc' et 'Cci' lors de l'envoi d'un email?</p>",
+  "reponses": {
+    "A": "<p>Cc envoie une copie, Cci envoie l'original</p>",
+    "B": "<p>Cc est visible par tous, Cci (copie cachée) est invisible pour les autres destinataires</p>",
+    "C": "<p>Cci est une copie interne uniquement pour l'entreprise</p>",
+    "D": "<p>Il n'y a pas de différence entre les deux</p>"
+  },
+  "reponseCorrecte": "B",
+  "feedbackPedagogique": "Votre réponse est correcte. Cc (Copie carbone) montre l'adresse à tous les destinataires, tandis que Cci (Copie carbone invisible) cache l'adresse du destinataire aux autres personnes recevant le message.",
+  "competencesCibles": [
+    "OUTLOOK-N1-MESS-C06"
+  ],
+  "difficulty": 36,
+  "discrimination": 1.2,
+  "guessing": 0.25
+}

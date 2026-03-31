@@ -1,0 +1,17 @@
+{
+  "question": "<p>Quelle est la bonne méthode pour dupliquer et supprimer des diapositives ?</p>",
+  "reponses": {
+    "A": "<p>Via le menu approprié</p>",
+    "B": "<p>Via la souris uniquement</p>",
+    "C": "<p>Via le clavier</p>",
+    "D": "<p>Ce n'est pas possible</p>"
+  },
+  "reponseCorrecte": "A",
+  "feedbackPedagogique": "Votre réponse est correcte. Dupliquer et supprimer des diapositives est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "POWERPOINT-N1-DIAP-C11"
+  ],
+  "difficulty": 40,
+  "discrimination": 1.2,
+  "guessing": 0.25
+}

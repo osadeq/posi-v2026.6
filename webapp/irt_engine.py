@@ -23,16 +23,23 @@ class IRTEngine:
         self.se = 5.0    # Standard error
         
     def _load_all_questions(self):
-        """Charge toutes les questions depuis le dossier db/questions/"""
+        """Charge toutes les questions depuis le dossier db/questions/ et ses sous-dossiers"""
         questions = []
-        if os.path.exists(self.questions_db_path):
-            for filename in os.listdir(self.questions_db_path):
+        if not os.path.exists(self.questions_db_path):
+            return questions
+            
+        # Parcourir la racine et les sous-dossiers
+        for root, dirs, files in os.walk(self.questions_db_path):
+            for filename in files:
                 if filename.endswith('.json'):
-                    filepath = os.path.join(self.questions_db_path, filename)
-                    with open(filepath, 'r', encoding='utf-8') as f:
-                        q = json.load(f)
-                        q['_id'] = filename.replace('.json', '')
-                        questions.append(q)
+                    filepath = os.path.join(root, filename)
+                    try:
+                        with open(filepath, 'r', encoding='utf-8') as f:
+                            q = json.load(f)
+                            q['_id'] = filename.replace('.json', '')
+                            questions.append(q)
+                    except Exception as e:
+                        print(f"Error loading {filepath}: {e}")
         return questions
     
     def _prob_correct(self, theta, difficulty, discrimination=1.0, guessing=0.25):

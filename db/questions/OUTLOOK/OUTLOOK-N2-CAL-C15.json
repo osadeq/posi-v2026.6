@@ -1,0 +1,17 @@
+{
+  "question": "<p>Pour planifier une salle de réunion, quel raccourci est utile ?</p>",
+  "reponses": {
+    "A": "<p>Ctrl+V</p>",
+    "B": "<p>Celui qui correspond à l'action</p>",
+    "C": "<p>Ctrl+C</p>",
+    "D": "<p>Aucun</p>"
+  },
+  "reponseCorrecte": "B",
+  "feedbackPedagogique": "Votre réponse est correcte. Planifier une salle de réunion est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "OUTLOOK-N2-CAL-C15"
+  ],
+  "difficulty": 60,
+  "discrimination": 1.5,
+  "guessing": 0.25
+}

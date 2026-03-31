@@ -1,0 +1,17 @@
+{
+  "question": "<p>Quelle est la bonne méthode pour créer et modifier des thèmes ?</p>",
+  "reponses": {
+    "A": "<p>Via la souris uniquement</p>",
+    "B": "<p>Ce n'est pas possible</p>",
+    "C": "<p>Via le clavier</p>",
+    "D": "<p>Via le menu approprié</p>"
+  },
+  "reponseCorrecte": "D",
+  "feedbackPedagogique": "Votre réponse est correcte. Créer et modifier des thèmes est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "POWERPOINT-N2-ENV-C02"
+  ],
+  "difficulty": 54,
+  "discrimination": 1.5,
+  "guessing": 0.25
+}

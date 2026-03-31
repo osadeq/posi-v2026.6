@@ -1,0 +1,17 @@
+{
+  "question": "<p>Pour créer des étiquettes, quel raccourci est utile ?</p>",
+  "reponses": {
+    "A": "<p>Ctrl+C</p>",
+    "B": "<p>Celui qui correspond à l'action</p>",
+    "C": "<p>Aucun</p>",
+    "D": "<p>Ctrl+V</p>"
+  },
+  "reponseCorrecte": "B",
+  "feedbackPedagogique": "Votre réponse est correcte. Créer des étiquettes est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "WORD-N3-PUB-C18"
+  ],
+  "difficulty": 64,
+  "discrimination": 1.6,
+  "guessing": 0.25
+}

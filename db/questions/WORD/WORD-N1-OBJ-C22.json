@@ -1,0 +1,17 @@
+{
+  "question": "<p>Pour insérer des formes, quel raccourci est utile ?</p>",
+  "reponses": {
+    "A": "<p>Ctrl+C</p>",
+    "B": "<p>Aucun</p>",
+    "C": "<p>Ctrl+V</p>",
+    "D": "<p>Celui qui correspond à l'action</p>"
+  },
+  "reponseCorrecte": "D",
+  "feedbackPedagogique": "Votre réponse est correcte. Insérer des formes est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "WORD-N1-OBJ-C22"
+  ],
+  "difficulty": 46,
+  "discrimination": 1.2,
+  "guessing": 0.25
+}

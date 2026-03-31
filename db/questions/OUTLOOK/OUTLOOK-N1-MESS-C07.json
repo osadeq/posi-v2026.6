@@ -1,0 +1,17 @@
+{
+  "question": "<p>Où trouver l'option pour ajouter un objet au message ?</p>",
+  "reponses": {
+    "A": "<p>Dans le menu concerné</p>",
+    "B": "<p>Dans la barre d'outils</p>",
+    "C": "<p>Dans les préférences</p>",
+    "D": "<p>N'existe pas</p>"
+  },
+  "reponseCorrecte": "A",
+  "feedbackPedagogique": "Votre réponse est correcte. Ajouter un objet au message est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "OUTLOOK-N1-MESS-C07"
+  ],
+  "difficulty": 40,
+  "discrimination": 1.2,
+  "guessing": 0.25
+}

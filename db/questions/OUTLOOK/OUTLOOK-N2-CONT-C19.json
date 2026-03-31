@@ -1,0 +1,17 @@
+{
+  "question": "<p>Quelle est la bonne méthode pour créer un groupe de contacts ?</p>",
+  "reponses": {
+    "A": "<p>Via le clavier</p>",
+    "B": "<p>Via la souris uniquement</p>",
+    "C": "<p>Via le menu approprié</p>",
+    "D": "<p>Ce n'est pas possible</p>"
+  },
+  "reponseCorrecte": "C",
+  "feedbackPedagogique": "Votre réponse est correcte. Créer un groupe de contacts est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "OUTLOOK-N2-CONT-C19"
+  ],
+  "difficulty": 54,
+  "discrimination": 1.5,
+  "guessing": 0.25
+}

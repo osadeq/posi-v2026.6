@@ -1,0 +1,17 @@
+{
+  "question": "<p>Dans Word, que permet de faire la fonction 'Mise en forme conditionnelle'?</p>",
+  "reponses": {
+    "A": "<p>Appliquer un format spécial selon le contenu de la cellule</p>",
+    "B": "<p>Changer automatiquement la police du document</p>",
+    "C": "<p>Créer des modèles de documents</p>",
+    "D": "<p>Cette fonction n'existe pas dans Word</p>"
+  },
+  "reponseCorrecte": "D",
+  "feedbackPedagogique": "Votre réponse est correcte. La mise en forme conditionnelle est une fonctionnalité d'Excel, pas de Word. Dans Word, on utilise plutôt les styles et la mise en forme manuelle.",
+  "competencesCibles": [
+    "WORD-N1-ENV-C04"
+  ],
+  "difficulty": 38,
+  "discrimination": 1.2,
+  "guessing": 0.25
+}

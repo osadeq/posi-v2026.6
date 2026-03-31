@@ -1,0 +1,17 @@
+{
+  "question": "<p>Pour saisir et modifier du texte, quel raccourci est utile ?</p>",
+  "reponses": {
+    "A": "<p>Celui qui correspond à l'action</p>",
+    "B": "<p>Aucun</p>",
+    "C": "<p>Ctrl+V</p>",
+    "D": "<p>Ctrl+C</p>"
+  },
+  "reponseCorrecte": "A",
+  "feedbackPedagogique": "Votre réponse est correcte. Saisir et modifier du texte est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "WORD-N1-SAISIE-C07"
+  ],
+  "difficulty": 39,
+  "discrimination": 1.2,
+  "guessing": 0.25
+}

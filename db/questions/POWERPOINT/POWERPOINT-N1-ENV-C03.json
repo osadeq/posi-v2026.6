@@ -1,0 +1,17 @@
+{
+  "question": "<p>Dans PowerPoint, à quoi sert le 'Mode Trieur de diapositives'?</p>",
+  "reponses": {
+    "A": "<p>À trier les diapositives par ordre alphabétique</p>",
+    "B": "<p>À visualiser l'ensemble des diapositives en miniature pour les réorganiser</p>",
+    "C": "<p>À trier le contenu textuel des diapositives</p>",
+    "D": "<p>À trier les animations par ordre chronologique</p>"
+  },
+  "reponseCorrecte": "B",
+  "feedbackPedagogique": "Votre réponse est correcte. Le Mode Trieur affiche toutes les diapositives en miniature, ce qui facilite la réorganisation en glisser-déposer, la suppression ou l'insertion de nouvelles diapositives.",
+  "competencesCibles": [
+    "POWERPOINT-N1-ENV-C03"
+  ],
+  "difficulty": 40,
+  "discrimination": 1.2,
+  "guessing": 0.25
+}

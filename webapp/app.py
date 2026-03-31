@@ -30,8 +30,9 @@ import math
 class IRTEngine:
     """Moteur IRT pour test adaptatif"""
     
-    def __init__(self, questions_path, max_questions=30, min_se=0.0, min_questions=30):
+    def __init__(self, questions_path, formation_id='excel', max_questions=30, min_se=0.0, min_questions=30):
         self.questions_path = questions_path
+        self.formation_id = formation_id.upper()
         self.max_questions = max_questions
         self.min_se = min_se
         self.min_questions = min_questions
@@ -43,17 +44,38 @@ class IRTEngine:
         self.correct_history = []
         self.answers = {}
         self.niveau_depart: str = ""
+        self.consecutive_fails = 0
+        self.exit_reason = None
         
     def _load_all_questions(self):
+        """Charge toutes les questions depuis le sous-dossier logiciel ou la racine"""
         questions = []
-        if os.path.exists(self.questions_path):
-            for filename in os.listdir(self.questions_path):
-                if filename.endswith('.json'):
-                    filepath = os.path.join(self.questions_path, filename)
-                    with open(filepath, 'r', encoding='utf-8') as f:
-                        q = json.load(f)
-                        q['_id'] = filename.replace('.json', '')
-                        questions.append(q)
+        
+        # Chemins possibles : sous-dossier spécifique (ex: db/questions/EXCEL) ou racine
+        possible_dirs = []
+        specific_dir = os.path.join(self.questions_path, self.formation_id)
+        if os.path.isdir(specific_dir):
+            possible_dirs.append(specific_dir)
+        if os.path.isdir(self.questions_path):
+            possible_dirs.append(self.questions_path)
+            
+        loaded_ids = set()
+        for directory in possible_dirs:
+            for filename in os.listdir(directory):
+                if filename.endswith('.json') and filename.upper().startswith(self.formation_id):
+                    q_id = filename.replace('.json', '')
+                    if q_id in loaded_ids:
+                        continue
+                        
+                    filepath = os.path.join(directory, filename)
+                    try:
+                        with open(filepath, 'r', encoding='utf-8') as f:
+                            q = json.load(f)
+                            q['_id'] = q_id
+                            questions.append(q)
+                            loaded_ids.add(q_id)
+                    except Exception as e:
+                        print(f"Error loading {filepath}: {e}")
         return questions
     
     def _prob_correct(self, theta, difficulty, discrimination=1.0, guessing=0.25):
@@ -89,6 +111,11 @@ class IRTEngine:
         self.theta = max(-3.0, min(3.0, self.theta))
         self.theta_history.append(float(round(self.theta, 3)))
         self.correct_history.append(bool(is_correct))
+        
+        if is_correct:
+            self.consecutive_fails = 0
+        else:
+            self.consecutive_fails += 1
     
     def get_next_question(self):
         import random
@@ -119,31 +146,72 @@ class IRTEngine:
         self._update_theta_se(question, is_correct)
     
     def is_finished(self):
-        if len(self.answered_questions) >= self.max_questions:
+        count = len(self.answered_questions)
+        # Standard rules
+        if count >= self.max_questions:
             return True
-        if self.se <= self.min_se and len(self.answered_questions) >= self.min_questions:
+        if self.se <= self.min_se and count >= self.min_questions:
             return True
+            
+        # Early Exit 1: Seuil de Certitude Statistique (Fisher Info)
+        # Si après 15 questions, le haut de l'intervalle de confiance (95%) 
+        # est encore sous le niveau Intermédiaire (theta=0), on arrête.
+        if count >= 15 and (self.theta + 1.645 * self.se < 0):
+            self.exit_reason = "statistical_certainty"
+            return True
+            
+        # Early Exit 2: Indice de Découragement
+        # Si 5 échecs consécutifs en zone très basse, on arrête de "sonder le vide".
+        if self.consecutive_fails >= 5 and self.theta < -1.5:
+            self.exit_reason = "discouragement_prevention"
+            return True
+            
         return False
     
     def get_level(self):
         """
         Règle unifiée basée uniquement sur theta :
-          theta < -0.8  → N0 Novice      → EXCEL-INIT
-          theta < 0     → N1 Débutant    → EXCEL-INTER
-          theta < 1     → N2 Intermédiaire → EXCEL-PERF
-          theta >= 1    → N3 Avancé      → CERTIFICATION_TOSA_EXPERT
+          theta < -0.8  → N0 Novice
+          theta < 0     → N1 Débutant
+          theta < 1     → N2 Intermédiaire
+          theta >= 1    → N3 Avancé
+          
+        Programme adapté selon le logiciel:
+        - EXCEL: EXCEL-INIT, EXCEL-INTER, EXCEL-PERF, CERTIFICATION_TOSA_EXPERT
+        - WORD: WORD-INTRO, WORD-INTER, WORD-PERF, CERTIFICATION_TOSA_EXPERT
+        - POWERPOINT: POWERPOINT-INTRO, POWERPOINT-INTER, POWERPOINT-PERF, CERTIFICATION_TOSA_EXPERT
+        - OUTLOOK: OUTLOOK-INTRO, OUTLOOK-INTER, OUTLOOK-PERF, CERTIFICATION_TOSA_EXPERT
         """
+        # Mapping des programmes par logiciel
+        programmes_map = {
+            'EXCEL': ['EXCEL-INIT', 'EXCEL-INTER', 'EXCEL-PERF', 'CERTIFICATION_TOSA_EXPERT'],
+            'WORD': ['WORD-INIT', 'WORD-INTER', 'WORD-PERF', 'CERTIFICATION_TOSA_EXPERT'],
+            'POWERPOINT': ['POWERPOINT-INIT', 'POWERPOINT-INTER', 'POWERPOINT-PERF', 'CERTIFICATION_TOSA_EXPERT'],
+            'OUTLOOK': ['OUTLOOK-INIT', 'OUTLOOK-INTER', 'OUTLOOK-PERF', 'CERTIFICATION_TOSA_EXPERT']
+        }
+        
+        prog_list = programmes_map.get(self.formation_id, ['EXCEL-INIT', 'EXCEL-INTER', 'EXCEL-PERF', 'CERTIFICATION_TOSA_EXPERT'])
+        
         if self.theta < -0.8:
-            return "n0", "Novice", "EXCEL-INIT"
+            return "n0", "Novice", prog_list[0]
         elif self.theta < 0:
-            return "n1", "Débutant", "EXCEL-INTER"
+            return "n1", "Débutant", prog_list[1]
         elif self.theta < 1:
-            return "n2", "Intermédiaire", "EXCEL-PERF"
+            return "n2", "Intermédiaire", prog_list[2]
         else:
-            return "n3", "Avancé", "CERTIFICATION_TOSA_EXPERT"
+            return "n3", "Avancé", prog_list[3]
     
     def get_results(self):
         level_id, level_name, programme = self.get_level()
+        
+        is_early_exit = self.exit_reason is not None
+        elegant_message = ""
+        
+        if self.exit_reason == "statistical_certainty":
+            elegant_message = "Votre base de connaissances actuelle est une excellente fondation. Plutôt que de continuer à vous tester, nous vous suggérons de commencer dès maintenant à explorer les modules supérieurs pour élargir votre maîtrise."
+        elif self.exit_reason == "discouragement_prevention":
+            elegant_message = "Nous avons perçu que ce logiciel vous est encore peu familier. C'est une opportunité passionnante ! Nous écourtons ce test pour vous proposer immédiatement un parcours d'initiation conçu pour vous donner confiance rapidement."
+            
         return {
             "theta": round(self.theta, 3),
             "se": round(self.se, 3),
@@ -151,7 +219,10 @@ class IRTEngine:
             "level": level_id,
             "level_name": level_name,
             "programme": programme,
-            "confidence": max(0, min(100, 100 - self.se * 30))
+            "confidence": max(0, min(100, 100 - self.se * 30)),
+            "is_early_exit": is_early_exit,
+            "elegant_message": elegant_message,
+            "exit_reason": self.exit_reason
         }
     
     def to_dict(self):
@@ -163,13 +234,17 @@ class IRTEngine:
             'theta_history': self.theta_history,
             'correct_history': getattr(self, 'correct_history', []),
             'answers': self.answers,
-            'niveau_depart': self.niveau_depart
+            'niveau_depart': self.niveau_depart,
+            'formation_id': self.formation_id,
+            'consecutive_fails': self.consecutive_fails,
+            'exit_reason': self.exit_reason
         }
     
     @classmethod
     def from_dict(cls, data, questions_path):
         """Désérialiser depuis la session"""
-        engine = cls(questions_path)
+        formation_id = data.get('formation_id', 'excel')
+        engine = cls(questions_path, formation_id=formation_id)
         engine.theta = data.get('theta', 0.0)
         engine.se = data.get('se', 5.0)
         engine.answered_questions = data.get('answered_questions', [])
@@ -177,6 +252,8 @@ class IRTEngine:
         engine.correct_history = data.get('correct_history', [])
         engine.answers = data.get('answers', {})
         engine.niveau_depart = data.get('niveau_depart', '')
+        engine.consecutive_fails = data.get('consecutive_fails', 0)
+        engine.exit_reason = data.get('exit_reason', None)
         return engine
 
 
@@ -203,30 +280,40 @@ def identification():
     if request.method == 'POST':
         action = request.form.get('action_niveau', 'test')
         niveau = 'novice' if action == 'novice' else 'debutant'
+        formation = request.form.get('formation', 'excel')
         
         session['candidat'] = {
             'nom': request.form.get('nom', ''),
             'prenom': request.form.get('prenom', ''),
             'email': request.form.get('email', ''),
-            'formation': request.form.get('formation', ''),
+            'formation': formation,
             'niveau': niveau,
             'objectifs': request.form.get('objectifs', ''),
             'timestamp': datetime.now().isoformat()
         }
         
+        # Mapping des programmes par logiciel
+        programmes_map = {
+            'excel': 'EXCEL-INIT',
+            'word': 'WORD-INIT',
+            'powerpoint': 'POWERPOINT-INIT',
+            'outlook': 'OUTLOOK-INIT'
+        }
+        
         if niveau == 'novice':
+            prog_novice = programmes_map.get(formation.lower(), 'EXCEL-INIT')
             results = {
                 "theta": -2.0,
                 "se": 0.0,
                 "questions_answered": 0,
-                "level": "n1",
+                "level": "n0",
                 "level_name": "Novice",
-                "programme": "EXCEL-INIT",
+                "programme": prog_novice,
                 "confidence": 100
             }
             return render_template('resultats.html', results=results, candidat=session.get('candidat', {}))
         
-        irt = IRTEngine(QUESTIONS_PATH)
+        irt = IRTEngine(QUESTIONS_PATH, formation_id=formation)
         irt.niveau_depart = niveau
         
         if niveau == 'debutant':
@@ -348,9 +435,18 @@ def resultats():
     with open(tests_file, 'w', encoding='utf-8') as f:
         json.dump(tests, f, ensure_ascii=False, indent=2)
     
+    ch = getattr(irt, 'correct_history', [])
+    correct_count = sum(1 for c in ch if c is True)
+    wrong_count = sum(1 for c in ch if c is False)
+    
     return render_template('resultats.html', 
                         results=results, 
-                        candidat=candidat)
+                        candidat=candidat,
+                        theta_history=irt.theta_history,
+                        correct_history=ch,
+                        correct_count=correct_count,
+                        wrong_count=wrong_count,
+                        debug_mode=app.debug)
 
 @app.route('/api/niveaux/<formation_id>')
 def api_niveaux(formation_id):
@@ -430,19 +526,44 @@ def api_auto_questions(formation_id, niveau_id):
     if db and 'formations' in db:
         for f in db['formations']:
             if f['id'] == formation_id:
+                # Support multiple JSON structures for auto-positioning
                 pos = f.get('positionnements', {})
-                auto = pos.get('autoPositionnement', {})
+                auto = pos.get('autoPositionnement')
+                if not auto:
+                    auto = f.get('questionnaires_auto_positionnement', {})
+                
+                # Construction dynamique de la map des domaines et des intitulés des compétences
+                domaines_map = {}
+                comp_intitles = {}
+                for n in f.get('niveaux', []):
+                    for d in n.get('domaines', []):
+                        for comp in d.get('competences', []):
+                            comp_code = comp.get('code', '')
+                            comp_intitles[comp_code] = comp.get('nom', '')
+                            c_parts = comp_code.split('-')
+                            if len(c_parts) > 2:
+                                domaines_map[c_parts[2]] = d['nom']
+                
                 for niv in auto.get('niveaux', []):
                     if niv['id'] == niveau_id:
-                        competences = niv.get('competences', [])
-                        domaines_map = {
-                            'ENV': 'Environnement / Méthodes',
-                            'CALCUL': 'Calculs (Formules, Fonctions)',
-                            'MFORME': 'Mise en forme',
-                            'GDONNEES': 'Gestion des données'
-                        }
+                        # Support both 'competences' (Excel) and 'questions' (Word/PPT/Outlook) structures
+                        raw_competences = niv.get('competences', [])
+                        if not raw_competences:
+                            questions = niv.get('questions', [])
+                            raw_competences = []
+                            for q in questions:
+                                target_codes = q.get('competencesCibles', [])
+                                if target_codes:
+                                    # Pick the first target competence for grouping
+                                    code = target_codes[0]
+                                    raw_competences.append({
+                                        'id': q['id'],
+                                        'code': code,
+                                        'nom': comp_intitles.get(code, code)
+                                    })
+                        
                         grouped = {}
-                        for c in competences:
+                        for c in raw_competences:
                             parts = c['code'].split('-')
                             dom_code = parts[2] if len(parts) > 2 else 'AUTRE'
                             dom_name = domaines_map.get(dom_code, dom_code)

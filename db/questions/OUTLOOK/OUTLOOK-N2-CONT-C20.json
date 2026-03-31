@@ -1,0 +1,17 @@
+{
+  "question": "<p>Quelle est la bonne méthode pour importer et exporter des contacts ?</p>",
+  "reponses": {
+    "A": "<p>Via la souris uniquement</p>",
+    "B": "<p>Via le clavier</p>",
+    "C": "<p>Ce n'est pas possible</p>",
+    "D": "<p>Via le menu approprié</p>"
+  },
+  "reponseCorrecte": "D",
+  "feedbackPedagogique": "Votre réponse est correcte. Importer et exporter des contacts est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "OUTLOOK-N2-CONT-C20"
+  ],
+  "difficulty": 58,
+  "discrimination": 1.5,
+  "guessing": 0.25
+}

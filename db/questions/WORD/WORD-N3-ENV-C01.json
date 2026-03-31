@@ -1,0 +1,17 @@
+{
+  "question": "<p>Quelle est la bonne méthode pour configurer les options word avancées ?</p>",
+  "reponses": {
+    "A": "<p>Via le clavier</p>",
+    "B": "<p>Ce n'est pas possible</p>",
+    "C": "<p>Via le menu approprié</p>",
+    "D": "<p>Via la souris uniquement</p>"
+  },
+  "reponseCorrecte": "C",
+  "feedbackPedagogique": "Votre réponse est correcte. Configurer les options Word avancées est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "WORD-N3-ENV-C01"
+  ],
+  "difficulty": 64,
+  "discrimination": 1.6,
+  "guessing": 0.25
+}

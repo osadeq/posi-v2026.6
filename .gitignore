@@ -2,3 +2,10 @@
 **/nul
 venv/
 __pycache__/
+node_modules/
+temp/
+*.log
+.DS_Store
+*.pyc
+db/database.json.backup
+archives/

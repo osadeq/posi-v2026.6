@@ -1,0 +1,17 @@
+{
+  "question": "<p>Où trouver l'option pour ajouter des animations ?</p>",
+  "reponses": {
+    "A": "<p>Dans la barre d'outils</p>",
+    "B": "<p>N'existe pas</p>",
+    "C": "<p>Dans le menu concerné</p>",
+    "D": "<p>Dans les préférences</p>"
+  },
+  "reponseCorrecte": "C",
+  "feedbackPedagogique": "Votre réponse est correcte. Ajouter des animations est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "POWERPOINT-N2-CONT-C11"
+  ],
+  "difficulty": 53,
+  "discrimination": 1.5,
+  "guessing": 0.25
+}

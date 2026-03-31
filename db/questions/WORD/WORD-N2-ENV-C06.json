@@ -1,0 +1,17 @@
+{
+  "question": "<p>Dans Word, que se passe-t-il lorsqu'on colle du texte avec l'option 'Conserver uniquement le texte'?</p>",
+  "reponses": {
+    "A": "<p>Le texte conserve sa mise en forme d'origine</p>",
+    "B": "<p>Le texte prend la mise en forme du document de destination</p>",
+    "C": "<p>Le texte est collé sans aucune mise en forme</p>",
+    "D": "<p>Le texte est converti en image</p>"
+  },
+  "reponseCorrecte": "B",
+  "feedbackPedagogique": "Votre réponse est correcte. L'option 'Conserver uniquement le texte' supprime toute la mise en forme d'origine et applique la mise en forme du document de destination (police, taille, couleurs du document actuel).",
+  "competencesCibles": [
+    "WORD-N2-ENV-C06"
+  ],
+  "difficulty": 52,
+  "discrimination": 1.4,
+  "guessing": 0.25
+}

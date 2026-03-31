@@ -1,0 +1,17 @@
+{
+  "question": "<p>Où trouver l'option pour rédiger et envoyer un message ?</p>",
+  "reponses": {
+    "A": "<p>N'existe pas</p>",
+    "B": "<p>Dans les préférences</p>",
+    "C": "<p>Dans la barre d'outils</p>",
+    "D": "<p>Dans le menu concerné</p>"
+  },
+  "reponseCorrecte": "D",
+  "feedbackPedagogique": "Votre réponse est correcte. Rédiger et envoyer un message est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "OUTLOOK-N1-MESS-C05"
+  ],
+  "difficulty": 40,
+  "discrimination": 1.2,
+  "guessing": 0.25
+}

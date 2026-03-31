@@ -1,0 +1,17 @@
+{
+  "question": "<p>Pour insérer un graphique, quel raccourci est utile ?</p>",
+  "reponses": {
+    "A": "<p>Celui qui correspond à l'action</p>",
+    "B": "<p>Aucun</p>",
+    "C": "<p>Ctrl+C</p>",
+    "D": "<p>Ctrl+V</p>"
+  },
+  "reponseCorrecte": "A",
+  "feedbackPedagogique": "Votre réponse est correcte. Insérer un graphique est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "POWERPOINT-N1-CONT-C15"
+  ],
+  "difficulty": 46,
+  "discrimination": 1.2,
+  "guessing": 0.25
+}

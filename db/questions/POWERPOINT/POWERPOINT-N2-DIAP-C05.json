@@ -1,0 +1,17 @@
+{
+  "question": "<p>Quelle est la bonne méthode pour utiliser le masque des diapositives ?</p>",
+  "reponses": {
+    "A": "<p>Via le clavier</p>",
+    "B": "<p>Ce n'est pas possible</p>",
+    "C": "<p>Via le menu approprié</p>",
+    "D": "<p>Via la souris uniquement</p>"
+  },
+  "reponseCorrecte": "C",
+  "feedbackPedagogique": "Votre réponse est correcte. Utiliser le masque des diapositives est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "POWERPOINT-N2-DIAP-C05"
+  ],
+  "difficulty": 59,
+  "discrimination": 1.5,
+  "guessing": 0.25
+}

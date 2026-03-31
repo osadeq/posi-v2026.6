@@ -1,0 +1,17 @@
+{
+  "question": "<p>Où trouver l'option pour naviguer entre les diapositives ?</p>",
+  "reponses": {
+    "A": "<p>Dans les préférences</p>",
+    "B": "<p>Dans le menu concerné</p>",
+    "C": "<p>N'existe pas</p>",
+    "D": "<p>Dans la barre d'outils</p>"
+  },
+  "reponseCorrecte": "B",
+  "feedbackPedagogique": "Votre réponse est correcte. Naviguer entre les diapositives est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "POWERPOINT-N1-ENV-C04"
+  ],
+  "difficulty": 39,
+  "discrimination": 1.2,
+  "guessing": 0.25
+}

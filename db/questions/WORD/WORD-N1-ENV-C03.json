@@ -1,0 +1,17 @@
+{
+  "question": "<p>Quelle est la bonne méthode pour gérer les fichiers (créer, ouvrir, enregistrer) ?</p>",
+  "reponses": {
+    "A": "<p>Via la souris uniquement</p>",
+    "B": "<p>Via le menu approprié</p>",
+    "C": "<p>Ce n'est pas possible</p>",
+    "D": "<p>Via le clavier</p>"
+  },
+  "reponseCorrecte": "B",
+  "feedbackPedagogique": "Votre réponse est correcte. Gérer les fichiers (créer, ouvrir, enregistrer) est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "WORD-N1-ENV-C03"
+  ],
+  "difficulty": 43,
+  "discrimination": 1.2,
+  "guessing": 0.25
+}

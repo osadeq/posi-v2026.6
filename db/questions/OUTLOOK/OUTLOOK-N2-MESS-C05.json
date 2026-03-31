@@ -1,0 +1,17 @@
+{
+  "question": "<p>Où trouver l'option pour utiliser les champs cci ?</p>",
+  "reponses": {
+    "A": "<p>Dans la barre d'outils</p>",
+    "B": "<p>Dans le menu concerné</p>",
+    "C": "<p>Dans les préférences</p>",
+    "D": "<p>N'existe pas</p>"
+  },
+  "reponseCorrecte": "B",
+  "feedbackPedagogique": "Votre réponse est correcte. Utiliser les champs Cci est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "OUTLOOK-N2-MESS-C05"
+  ],
+  "difficulty": 56,
+  "discrimination": 1.5,
+  "guessing": 0.25
+}

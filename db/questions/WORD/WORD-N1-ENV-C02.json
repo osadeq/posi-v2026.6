@@ -1,0 +1,17 @@
+{
+  "question": "<p>Pour utiliser la barre d'accès rapide, quel raccourci est utile ?</p>",
+  "reponses": {
+    "A": "<p>Celui qui correspond à l'action</p>",
+    "B": "<p>Ctrl+V</p>",
+    "C": "<p>Ctrl+C</p>",
+    "D": "<p>Aucun</p>"
+  },
+  "reponseCorrecte": "A",
+  "feedbackPedagogique": "Votre réponse est correcte. Utiliser la barre d'accès rapide est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "WORD-N1-ENV-C02"
+  ],
+  "difficulty": 41,
+  "discrimination": 1.2,
+  "guessing": 0.25
+}

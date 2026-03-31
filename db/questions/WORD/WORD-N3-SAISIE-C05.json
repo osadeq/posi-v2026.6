@@ -1,0 +1,17 @@
+{
+  "question": "<p>Quelle est la bonne méthode pour créer des styles personnalisés ?</p>",
+  "reponses": {
+    "A": "<p>Via le clavier</p>",
+    "B": "<p>Ce n'est pas possible</p>",
+    "C": "<p>Via la souris uniquement</p>",
+    "D": "<p>Via le menu approprié</p>"
+  },
+  "reponseCorrecte": "D",
+  "feedbackPedagogique": "Votre réponse est correcte. Créer des styles personnalisés est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "WORD-N3-SAISIE-C05"
+  ],
+  "difficulty": 59,
+  "discrimination": 1.6,
+  "guessing": 0.25
+}

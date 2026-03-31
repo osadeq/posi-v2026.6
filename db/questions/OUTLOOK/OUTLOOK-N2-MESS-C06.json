@@ -1,0 +1,17 @@
+{
+  "question": "<p>Dans Outlook, que permettent les 'Règles'?</p>",
+  "reponses": {
+    "A": "<p>Définir les heures de travail</p>",
+    "B": "<p>Automatiser le traitement des messages entrants (déplacer, catégoriser, répondre)</p>",
+    "C": "<p>Créer des rappels pour les réunions</p>",
+    "D": "<p>Configurer les notifications de nouveaux emails</p>"
+  },
+  "reponseCorrecte": "B",
+  "feedbackPedagogique": "Votre réponse est correcte. Les règles permettent d'automatiser des actions sur les messages entrants : les déplacer dans des dossiers, appliquer des catégories, répondre automatiquement, etc., selon des conditions définies par l'utilisateur.",
+  "competencesCibles": [
+    "OUTLOOK-N2-MESS-C06"
+  ],
+  "difficulty": 55,
+  "discrimination": 1.4,
+  "guessing": 0.25
+}

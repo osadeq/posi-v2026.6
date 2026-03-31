@@ -1,0 +1,17 @@
+{
+  "question": "<p>Dans PowerPoint, comment peut-on faire apparaître un objet progressivement pendant la présentation?</p>",
+  "reponses": {
+    "A": "<p>En utilisant la barre de progression</p>",
+    "B": "<p>En appliquant une animation</p>",
+    "C": "<p>En insérant une temporisation</p>",
+    "D": "<p>En modifiant la transparence de l'objet</p>"
+  },
+  "reponseCorrecte": "B",
+  "feedbackPedagogique": "Votre réponse est correcte. Les animations permettent de faire apparaître, disparaître ou déplacer des objets sur une diapositive lors du diaporama. On peut configurer le type d'animation, la vitesse et le déclencheur.",
+  "competencesCibles": [
+    "POWERPOINT-N2-CONT-C14"
+  ],
+  "difficulty": 50,
+  "discrimination": 1.4,
+  "guessing": 0.25
+}

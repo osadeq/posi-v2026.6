@@ -1,0 +1,17 @@
+{
+  "question": "<p>Quelle est la bonne méthode pour modifier un rendez-vous ?</p>",
+  "reponses": {
+    "A": "<p>Ce n'est pas possible</p>",
+    "B": "<p>Via la souris uniquement</p>",
+    "C": "<p>Via le clavier</p>",
+    "D": "<p>Via le menu approprié</p>"
+  },
+  "reponseCorrecte": "D",
+  "feedbackPedagogique": "Votre réponse est correcte. Modifier un rendez-vous est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "OUTLOOK-N1-CAL-C14"
+  ],
+  "difficulty": 39,
+  "discrimination": 1.2,
+  "guessing": 0.25
+}

@@ -1,0 +1,17 @@
+{
+  "question": "<p>Comment peut-on insérer rapidement la date du jour dans un document Word?</p>",
+  "reponses": {
+    "A": "<p>En tapant manuellement la date</p>",
+    "B": "<p>Via Insertion > Date et heure</p>",
+    "C": "<p>En utilisant le raccourci Alt+Shift+D</p>",
+    "D": "<p>Toutes ces réponses sont correctes</p>"
+  },
+  "reponseCorrecte": "D",
+  "feedbackPedagogique": "Votre réponse est correcte. Word permet d'insérer la date de plusieurs façons : manuellement, via le menu Insertion > Date et heure, ou avec le raccourci clavier Alt+Shift+D qui insère automatiquement la date du jour.",
+  "competencesCibles": [
+    "WORD-N1-ENV-C01"
+  ],
+  "difficulty": 42,
+  "discrimination": 1.2,
+  "guessing": 0.25
+}

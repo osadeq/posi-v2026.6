@@ -1,0 +1,17 @@
+{
+  "question": "<p>Quelle est la bonne méthode pour utiliser les macros simples ?</p>",
+  "reponses": {
+    "A": "<p>Via le menu approprié</p>",
+    "B": "<p>Via le clavier</p>",
+    "C": "<p>Ce n'est pas possible</p>",
+    "D": "<p>Via la souris uniquement</p>"
+  },
+  "reponseCorrecte": "A",
+  "feedbackPedagogique": "Votre réponse est correcte. Utiliser les macros simples est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "WORD-N3-ENV-C02"
+  ],
+  "difficulty": 64,
+  "discrimination": 1.6,
+  "guessing": 0.25
+}

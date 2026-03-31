@@ -1,0 +1,17 @@
+{
+  "question": "<p>Pour imprimer des handouts, quel raccourci est utile ?</p>",
+  "reponses": {
+    "A": "<p>Celui qui correspond à l'action</p>",
+    "B": "<p>Ctrl+V</p>",
+    "C": "<p>Ctrl+C</p>",
+    "D": "<p>Aucun</p>"
+  },
+  "reponseCorrecte": "A",
+  "feedbackPedagogique": "Votre réponse est correcte. Imprimer des handouts est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "POWERPOINT-N1-DIFF-C18"
+  ],
+  "difficulty": 43,
+  "discrimination": 1.2,
+  "guessing": 0.25
+}

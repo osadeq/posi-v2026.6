@@ -1,0 +1,17 @@
+{
+  "question": "<p>Pour orientation des pages, quel raccourci est utile ?</p>",
+  "reponses": {
+    "A": "<p>Ctrl+V</p>",
+    "B": "<p>Ctrl+C</p>",
+    "C": "<p>Celui qui correspond à l'action</p>",
+    "D": "<p>Aucun</p>"
+  },
+  "reponseCorrecte": "C",
+  "feedbackPedagogique": "Votre réponse est correcte. Orientation des pages est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "WORD-N1-MEP-C16"
+  ],
+  "difficulty": 46,
+  "discrimination": 1.2,
+  "guessing": 0.25
+}

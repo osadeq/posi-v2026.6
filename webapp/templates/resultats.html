@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <style>
         .results-container {
             max-width: 600px;
@@ -100,37 +101,78 @@
                     <div class="candidat-info">
                         <h3>{{ candidat.nom }} {{ candidat.prenom }}</h3>
                         <p class="text-muted">{{ candidat.email }}</p>
+                        {% if candidat.formation %}
+                        <p class="text-muted" style="margin-top: 0.5rem;">
+                            <strong>Formation :</strong> {{ candidat.formation|upper }}
+                        </p>
+                        {% endif %}
                     </div>
                     {% endif %}
                     
                     <div class="result-card">
                         <p class="text-muted">Votre niveau estimé</p>
+                        
+                        {% if results.is_early_exit %}
+                        <div class="mb-lg animate-fade-in">
+                            <div class="alert alert-info" style="border-left: 4px solid var(--secondary); background: rgba(16, 185, 129, 0.1); text-align: left; padding: 1.5rem; border-radius: var(--radius-lg);">
+                                <h3 style="color: var(--secondary-dark); margin-bottom: 0.75rem; display: flex; align-items: center; gap: 0.75rem; font-size: 1.25rem;">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                                    Note de bienvenue
+                                </h3>
+                                <p style="font-size: 1.05rem; line-height: 1.6; color: var(--text-main); margin-bottom: 0;">
+                                    {{ results.elegant_message }}
+                                </p>
+                            </div>
+                        </div>
+                        {% endif %}
+
                         <div class="level-badge level-{{ results.level }}">{{ results.level_name }}</div>
                         
-                        <div class="stats-grid">
-                            <div class="stat-item">
-                                <div class="stat-value">{{ results.questions_answered }}</div>
-                                <div class="stat-label">Questions répondues</div>
+                        <!-- Graphique d'Évolution IRT -->
+                        <div class="irt-chart-container" style="margin: 2rem 0; padding: 1.5rem; background: var(--bg-gray); border-radius: var(--radius-lg); position: relative;">
+                            <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 1rem; padding: 0 0.5rem;">
+                                <h4 style="margin: 0; color: var(--text-main); font-size: 1.1rem; font-weight: 600;">Évolution de l'évaluation</h4>
+                                <div style="font-size: 0.9rem; display: flex; gap: 1rem;">
+                                    <span style="color: #16a34a; font-weight: 700; border: 1px solid #16a34a; padding: 2px 8px; border-radius: 4px; background: rgba(22, 163, 74, 0.05);">{{ correct_count }} ✔ Exactes</span>
+                                    <span style="color: #dc2626; font-weight: 700; border: 1px solid #dc2626; padding: 2px 8px; border-radius: 4px; background: rgba(220, 38, 38, 0.05);">{{ wrong_count }} ✖ Fausses</span>
+                                </div>
                             </div>
-                            <div class="stat-item">
-                                <div class="stat-value">{{ results.confidence|round(0) }}%</div>
-                                <div class="stat-label">Confiance</div>
-                                <div class="confidence-bar">
-                                    <div class="confidence-fill" style="width: {{ results.confidence }}%"></div>
+                            <canvas id="thetaChart" height="120"></canvas>
+                        </div>
+                        
+                        {% if debug_mode %}
+                        <div class="debug-section" style="margin-top: 2rem; padding: 1.5rem; background: #fef9c3; border: 1px solid #fde047; border-radius: var(--radius-lg); text-align: left; animation: fadeIn 0.5s ease;">
+                            <h4 style="color: #854d0e; margin-bottom: 1.25rem; display: flex; align-items: center; gap: 0.75rem; border-bottom: 1px solid rgba(133, 77, 14, 0.1); padding-bottom: 0.5rem;">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 2 1.88 1.88"/><path d="M14.12 3.88 16 2"/><path d="M9 7.13v-1"/><path d="M15 7.13v-1"/><path d="M12 20c-3.87 0-7-3.13-7-7 0-.64.1-1.26.28-1.84L5 11.01l3.35-.11.45-3.32a6.974 6.974 0 0 1 6.4 0l.45 3.32 3.35.11-.28.15c.18.58.28 1.2.28 1.84 0 3.87-3.13 7-7 7Z"/><path d="M12 11v4"/><path d="m9 14 3 3 3-3"/></svg>
+                                Métriques IRT (Mode Debug)
+                            </h4>
+                            
+                            <div class="stats-grid">
+                                <div class="stat-item">
+                                    <div class="stat-value">{{ results.questions_answered }}</div>
+                                    <div class="stat-label">Questions répondues</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-value">{{ results.confidence|round(0) }}%</div>
+                                    <div class="stat-label">Confiance</div>
+                                    <div class="confidence-bar">
+                                        <div class="confidence-fill" style="width: {{ results.confidence }}%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="stats-grid" style="margin-bottom: 0;">
+                                <div class="stat-item">
+                                    <div class="stat-value">{{ results.theta }}</div>
+                                    <div class="stat-label">THETA (compétence)</div>
+                                </div>
+                                <div class="stat-item" style="border-right: 0;">
+                                    <div class="stat-value">{{ results.se }}</div>
+                                    <div class="stat-label">SE (incertitude)</div>
                                 </div>
                             </div>
                         </div>
-                        
-                        <div class="stats-grid">
-                            <div class="stat-item">
-                                <div class="stat-value">{{ results.theta }}</div>
-                                <div class="stat-label">THETA (compétence)</div>
-                            </div>
-                            <div class="stat-item">
-                                <div class="stat-value">{{ results.se }}</div>
-                                <div class="stat-label">SE (incertitude)</div>
-                            </div>
-                        </div>
+                        {% endif %}
                         
                         {% if "CERTIFICATION" in results.programme %}
                         <div class="mt-lg">
@@ -157,5 +199,100 @@
             </div>
         </main>
     </div>
+
+    <!-- Script pour le graphique -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const thetaHistory = {{ theta_history | tojson }};
+            const correctHistory = {{ correct_history | tojson }};
+            
+            const ctx = document.getElementById('thetaChart').getContext('2d');
+            const labels = thetaHistory.map((_, i) => i === 0 ? 'Départ' : `Q${i}`);
+            
+            const pointColors = correctHistory.map(c => 
+                c === null ? '#3b82f6' : (c === true ? '#22c55e' : '#ef4444')
+            );
+            
+            new Chart(ctx, {
+                type: 'line',
+                data: {
+                    labels: labels,
+                    datasets: [{
+                        label: 'Niveau Évalué',
+                        data: thetaHistory,
+                        borderColor: '#3b82f6',
+                        backgroundColor: 'rgba(59, 130, 246, 0.1)',
+                        borderWidth: 4,
+                        pointBackgroundColor: pointColors,
+                        pointBorderColor: '#ffffff',
+                        pointBorderWidth: 2,
+                        pointRadius: 6,
+                        pointHoverRadius: 8,
+                        fill: true,
+                        tension: 0.4
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: true,
+                    animation: {
+                        duration: 2000,
+                        easing: 'easeOutQuart'
+                    },
+                    plugins: {
+                        legend: { display: false },
+                        tooltip: {
+                            backgroundColor: 'rgba(30, 41, 59, 0.9)',
+                            padding: 12,
+                            titleFont: { size: 14, weight: 'bold' },
+                            bodyFont: { size: 13 },
+                            callbacks: {
+                                label: function(context) {
+                                    let val = context.parsed.y;
+                                    let label = 'Niveau : ';
+                                    if (val < -0.8) label += 'Novice';
+                                    else if (val < 0) label += 'Débutant';
+                                    else if (val < 1) label += 'Intermédiaire';
+                                    else label += 'Avancé';
+                                    return label + ' (' + val.toFixed(3) + ')';
+                                }
+                            }
+                        }
+                    },
+                    scales: {
+                        y: {
+                            min: -3,
+                            max: 3,
+                            ticks: {
+                                callback: function(value) {
+                                    if (value === -3) return 'Novice';
+                                    if (value === -0.8) return 'Débutant';
+                                    if (value === 0) return 'Intermédiaire';
+                                    if (value === 1) return 'Avancé';
+                                    if (value === 3) return 'Expert';
+                                    return null;
+                                },
+                                font: { weight: '600', size: 11 }
+                            },
+                            grid: {
+                                color: function(context) {
+                                    if ([-0.8, 0, 1].includes(context.tick.value)) return 'rgba(0,0,0,0.2)';
+                                    return 'rgba(0,0,0,0.05)';
+                                },
+                                lineWidth: function(context) {
+                                    if ([-0.8, 0, 1].includes(context.tick.value)) return 2;
+                                    return 1;
+                                }
+                            }
+                        },
+                        x: {
+                            grid: { display: false },
+                            ticks: { font: { size: 10 } }
+                        }
+                    }
+                }
+            });
+        });
+    </script>
 </body>
 </html>

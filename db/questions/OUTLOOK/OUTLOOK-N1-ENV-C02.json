@@ -1,0 +1,17 @@
+{
+  "question": "<p>Où trouver l'option pour naviguer entre les modules ?</p>",
+  "reponses": {
+    "A": "<p>Dans les préférences</p>",
+    "B": "<p>Dans le menu concerné</p>",
+    "C": "<p>Dans la barre d'outils</p>",
+    "D": "<p>N'existe pas</p>"
+  },
+  "reponseCorrecte": "B",
+  "feedbackPedagogique": "Votre réponse est correcte. Naviguer entre les modules est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "OUTLOOK-N1-ENV-C02"
+  ],
+  "difficulty": 42,
+  "discrimination": 1.2,
+  "guessing": 0.25
+}

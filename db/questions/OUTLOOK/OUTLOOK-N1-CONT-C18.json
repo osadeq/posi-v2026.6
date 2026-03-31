@@ -1,0 +1,17 @@
+{
+  "question": "<p>Quelle est la bonne méthode pour rechercher un contact ?</p>",
+  "reponses": {
+    "A": "<p>Via le clavier</p>",
+    "B": "<p>Via le menu approprié</p>",
+    "C": "<p>Via la souris uniquement</p>",
+    "D": "<p>Ce n'est pas possible</p>"
+  },
+  "reponseCorrecte": "B",
+  "feedbackPedagogique": "Votre réponse est correcte. Rechercher un contact est une compétence importante à maîtriser.",
+  "competencesCibles": [
+    "OUTLOOK-N1-CONT-C18"
+  ],
+  "difficulty": 41,
+  "discrimination": 1.2,
+  "guessing": 0.25
+}

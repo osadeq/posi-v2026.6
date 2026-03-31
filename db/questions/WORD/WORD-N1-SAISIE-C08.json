@@ -1,0 +1,17 @@
+{
+  "question": "<p>Quel est le raccourci clavier pour sélectionner tout le texte d'un document Word?</p>",
+  "reponses": {
+    "A": "<p>Ctrl+A</p>",
+    "B": "<p>Ctrl+T</p>",
+    "C": "<p>Ctrl+S</p>",
+    "D": "<p>Ctrl+E</p>"
+  },
+  "reponseCorrecte": "A",
+  "feedbackPedagogique": "Votre réponse est correcte. Ctrl+A (Select All) est le raccourci universel pour sélectionner tout le contenu dans la plupart des applications Windows, y compris Word.",
+  "competencesCibles": [
+    "WORD-N1-SAISIE-C08"
+  ],
+  "difficulty": 35,
+  "discrimination": 1.2,
+  "guessing": 0.25
+}
